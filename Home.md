@@ -1,6 +1,10 @@
 ## Welcome to the UA Data Science Initiative Workshops wiki!
 
+Here you will find a collection of getting started Workshops prepared by the staff of the [Data Science Institute](https://datascience.arizona.edu).
 
+
+
+* [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 
 
 ***
