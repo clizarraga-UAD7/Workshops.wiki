@@ -30,7 +30,7 @@ There are several cloud-based options for using Jupyter Notebooks via the web br
 
 ***
 
-**Main general libraries used in Python**.
+## Main general libraries used in Python.
 
 Python has a collection of Libraries that help in data analysis and modeling.
 
