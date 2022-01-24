@@ -65,7 +65,7 @@ Python has a collection of Libraries that help in data analysis and modeling.
 ***
 
 
-Created: 01/22/2022 (C. Lizarraga)
+Created: 01/22/2022 (C. Lizarraga); 
 Last update: 01/23/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
