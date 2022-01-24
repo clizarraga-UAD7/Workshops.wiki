@@ -1,7 +1,7 @@
 
 ![Jupyter Project](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/207px-Jupyter_logo.svg.png)
 
-Welcome to the Jupyter Notebooks Resources Page. 
+## Welcome to the Jupyter Notebooks Resources Page. 
 
 
 ***
@@ -11,6 +11,44 @@ Jupyter Notebooks is a product of the [Jupyter Project](https://jupyter.org), wh
 There are two popular user interfaces of Jupyter that can be used on top of a web browser: 
 * [Jupyter Notebooks](https://jupyter-notebook.readthedocs.io/en/latest/). 
 * [Jupyter Lab](https://jupyterlab.readthedocs.io/en/stable/) (next generation of Jupyter).
+
+
+***
+
+## Available online Jupyter Notebook programming environments. 
+
+There are several cloud-based options for using Jupyter Notebooks via the web browser, which need no installation or configuration.
+
+**Open Platforms Use:**
+* [Google Colab](https://colab.research.google.com). [Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc).
+
+* [MyBinder](https://mybinder.org). [Getting Started](https://github.com/alan-turing-institute/the-turing-way/blob/main/workshops/boost-research-reproducibility-binder/workshop-presentations/zero-to-binder-python.md)
+
+**Reserved to University of Arizona users:**
+* [Cyverse.Org](https://cyverse.org). Cyberinfrastructure support for Life Science research, National Science Foundation. 
+* [UA HPC](https://public.confluence.arizona.edu/display/UAHPC/HPC+Documentation). University of Arizona High Performance Computing.
+
+***
+
+**Main general libraries used in Python**.
+
+Python has a collection of Libraries that help in data analysis and modeling.
+
+* [NumPy](https://numpy.org). Is the basic Library for scientific computing with Python, it includes all mathematical functions, random number generators, linear algebra tools, Fourier transforms, and more. [NumPy Tutorials](https://numpy.org/learn/); [NumPy User Guide](https://numpy.org/doc/stable/user/index.html).
+
+* [Pandas](https://pandas.pydata.org). It is used as a data manipulation and analysis tool. [Pandas Tutorial](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html); [Pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html).
+
+* [Matplotlib](https://matplotlib.org). Is a complete library for creating data visualizations. [Matplotlib Tutorials](https://matplotlib.org/stable/tutorials/index); [Matplotlib User Guide](https://matplotlib.org/stable/users/index.html) ; [Matplotlib Example Gallery](https://matplotlib.org/stable/gallery/index.html).
+
+* [Seaborn](https://seaborn.pydata.org). Is statistical visualization library based on Matplotlib. [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html) ; [Seaborn Example Gallery](https://seaborn.pydata.org/examples/index.html)
+
+* [SciPy](https://scipy.org). Is a collection of algorithms for numerical computing. [SciPy User Guide](https://scipy.github.io/devdocs/tutorial/index.html#user-guide); [SciPy Cookbook](https://scipy-cookbook.readthedocs.io).
+
+* [Scikit-Learn](https://scikit-learn.org/stable/). Is the collection of Machine Learning algorithms in Python. [Scikit-Learn USer Guide](https://scikit-learn.org/stable/user_guide.html) ; [Scikit-Learn Examples](https://scikit-learn.org/stable/auto_examples/index.html).
+
+
+***
+
 
 
 
