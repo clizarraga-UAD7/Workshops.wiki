@@ -46,10 +46,27 @@ Python has a collection of Libraries that help in data analysis and modeling.
 
 * [Scikit-Learn](https://scikit-learn.org/stable/). Is the collection of Machine Learning algorithms in Python. [ [Scikit-Learn User Guide](https://scikit-learn.org/stable/user_guide.html) | [Scikit-Learn Examples](https://scikit-learn.org/stable/auto_examples/index.html) ].
 
+**Other specialized Machine Learning Libraries in Python.**
+
+* [TensorFlow 2](https://www.tensorflow.org). [ [TensorFlow 2 Overview](https://www.tensorflow.org/overview) ].
+* [Keras](https://keras.io). [ [Keras Overview](https://keras.io/about/#keras-amp-tensorflow-2) ].
+* [PyTorch](https://pytorch.org). [ [PyTorch Tutorials](https://pytorch.org/tutorials/) ].
+
+
+
+***
+
+## General References
+
+* [Python for Data Analysis, 3rd. Edition](https://wesmckinney.com/book/). Wes McKinney (O'Reilly Media, 2021).
+* [Python Data Science Handbook.](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas (O'Reilly Media, 2016).
+
 
 ***
 
 
+Created: 01/22/2022 (C. Lizarraga)
+Last update: 01/23/2022 (C. Lizarraga)
 
-
+![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/footer-logo.png)
 
