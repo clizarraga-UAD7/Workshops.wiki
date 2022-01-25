@@ -8,9 +8,28 @@
 
 Jupyter Notebooks is a product of the [Jupyter Project](https://jupyter.org), which is a community dedicated to produce open-source interactive development environment for science and the scientific computing supporting a group of programming languages, mainly [Julia](https://julialang.org), [Python](https://www.python.org) and [R](https://www.r-project.org). Today, there is a community of [150+](https://github.com/jupyter/jupyter/wiki/Jupyter-kernels) options of programming languages that run on Jupyter Notebooks. 
 
-There are two popular user interfaces of Jupyter that can be used on top of a web browser: 
-* [Jupyter Notebooks](https://jupyter-notebook.readthedocs.io/en/latest/). 
-* [Jupyter Lab](https://jupyterlab.readthedocs.io/en/stable/) (next generation of Jupyter).
+
+***
+
+There are multiple scientific programming environments for carrying out data analytics. Python is a [high rated](https://www.tiobe.com/tiobe-index/) general-purpose programming language and widely used in Data Science. Using Python with a Jupyter Notebook, provides an efficient way of presenting the input code and the results, offering a reproducible interactive computing environment as well as an explainable technical document for readers to follow.  In this workshop, participants will use a Python programming environment based on Jupyter Notebooks for performing data analysis and data visualization.  
+
+Learning objectives for this workshop include:
+
+* List of offline and online Jupyter Notebooks that support Python programming. 
+
+* Understand how to run and start a Jupyter Lab session. 
+
+* Describe the Jupyter Notebooks user interface. 
+
+* Identify main Python general Libraries and their purpose.  
+
+* Demonstrate how to read data files into Jupyter using the Pandas Library. 
+
+* Demonstrate the use of NumPy library to use numerical functions. 
+
+* Demonstrate how to use Seaborn to make simple data plots. 
+
+* Demonstrate how to save a Jupyter Notebook and end Jupyter session.  
 
 
 ***
