@@ -27,7 +27,7 @@ Learning objectives for this workshop include:
 
 * Demonstrate how to save a Jupyter Notebook and end Jupyter session. 
 
-[Slides of the Workshop](https:tinyurl.com/UAD7-JupyterNB) 
+[Slides of the Workshop](https://tinyurl.com/UAD7-JupyterNB)
 
 ***
 
