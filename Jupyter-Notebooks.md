@@ -7,25 +7,27 @@
 
 ***
 
-There are multiple scientific programming environments for carrying out data analytics. Python is a [high rated](https://www.tiobe.com/tiobe-index/) general-purpose programming language and widely used in Data Science. Using Python with a Jupyter Notebook, provides an efficient way of presenting the input code and the results, offering a reproducible interactive computing environment as well as an explainable technical document for readers to follow.  In this workshop, participants will use a Python programming environment based on Jupyter Notebooks for performing data analysis and data visualization.  
+There are multiple scientific [programming environment](https://en.wikipedia.org/wiki/Integrated_development_environment) for carrying out [data analysis](https://en.wikipedia.org/wiki/Data_analysis) and [modeling](https://en.wikipedia.org/wiki/Data_modeling). [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) is one of the [top rated](https://www.tiobe.com/tiobe-index/) general-purpose programming language and widely used in Data Science. Using Python with a [Jupyter Notebook](https://en.wikipedia.org/wiki/Project_Jupyter#Jupyter_Notebook), provides an efficient way of presenting the input code and the results, offering a reproducible interactive computing environment as well as an explainable technical document for readers to follow.  In this workshop, participants will use a Python programming environment based on Jupyter Notebooks for performing [data analytics](https://en.wikipedia.org/wiki/Analytics) and [data visualization](https://en.wikipedia.org/wiki/Data_visualization).  
 
 Learning objectives for this workshop include:
 
 * List of offline and online Jupyter Notebooks that support Python programming. 
 
-* Understand how to run and start a Jupyter Lab session. 
+* Understand how to run and start a Jupyter Notebook session. 
 
 * Describe the Jupyter Notebooks user interface. 
 
-* Identify main Python general Libraries and their purpose.  
+* Identify main Python general libraries and their purpose.  
 
-* Demonstrate how to read data files into Jupyter using the Pandas Library. 
+* Demonstrate how to read data files into Jupyter using the [Pandas library](https://en.wikipedia.org/wiki/Pandas_(software)). 
 
-* Demonstrate the use of NumPy library to use numerical functions. 
+* Try out [NumPy library](https://en.wikipedia.org/wiki/NumPy) for numerical/mathematical functions. 
 
-* Demonstrate how to use Seaborn to make simple data plots. 
+* Show the use of [SciPy ](https://en.wikipedia.org/wiki/SciPy) for scientific computing capabilities. 
 
-* Demonstrate how to save a Jupyter Notebook and end Jupyter session. 
+* Exhibit the use of [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) and [Seaborn](https://seaborn.pydata.org) visualization libraries to make simple data plots. 
+
+* Indicate how to save a Jupyter Notebook and end your Jupyter session. 
 
 [Slides of the Workshop](https://tinyurl.com/UAD7-JupyterNB)
 
