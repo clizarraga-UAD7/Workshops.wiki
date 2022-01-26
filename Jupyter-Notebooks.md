@@ -23,7 +23,7 @@ There are multiple scientific [programming environments](https://en.wikipedia.or
 
 * Try out [NumPy library](https://en.wikipedia.org/wiki/NumPy) for numerical/mathematical functions. 
 
-* Show the use of [SciPy ](https://en.wikipedia.org/wiki/SciPy) for scientific computing capabilities. 
+* Show the use of [SciPy library ](https://en.wikipedia.org/wiki/SciPy) for scientific computing capabilities. 
 
 * Exhibit the use of [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) and [Seaborn](https://seaborn.pydata.org) visualization libraries to make simple data plots. 
 
@@ -33,7 +33,7 @@ There are multiple scientific [programming environments](https://en.wikipedia.or
 
 ***
 
-**What are Jupyter Notebooks? **
+**What are Jupyter Notebooks?**
 
 Jupyter Notebooks is a product of the [Jupyter Project](https://jupyter.org), which is a community dedicated to produce open-source interactive development environment for science and the scientific computing supporting a group of programming languages, mainly [Julia](https://julialang.org), [Python](https://www.python.org) and [R](https://www.r-project.org). Today, there is a community of [150+](https://github.com/jupyter/jupyter/wiki/Jupyter-kernels) options of programming languages that run on Jupyter Notebooks. 
 
