@@ -39,6 +39,19 @@ Jupyter Notebooks is a product of the [Jupyter Project](https://jupyter.org), wh
 
 <img src="https://jupyter.org/assets/homepage/labpreview.webp" width="512">
 
+**In what sort of Applications are Jupyter Notebooks being used?**
+
+You can find a wide variety of [scientific applications](https://github.com/jupyter/jupyter/wiki) where Jupyter Notebooks are being used:
+* Artificial Intelligence and Machine Learning
+* Biology, Chemistry and Physics
+* Earth Sciences and Geospatial Analysis
+* Economics and Finance
+* Linguistics, Natural Language Processing and Text Mining
+* Mathematics and Statistics
+* Psychology and Neurosciences
+* Signal, Sound and Video Analysis
+* Many other... 
+
 ***
 
 ## Available online Jupyter Notebook programming environments. 
@@ -58,7 +71,7 @@ There are several cloud-based options for using Jupyter Notebooks via the web br
 
 ## Main general libraries used in Python.
 
-Python has a collection of Libraries that help in data analysis and modeling.
+Python has a collection of Libraries that are used in data analysis and modeling.
 
 * [NumPy](https://numpy.org). Is the basic Library for scientific computing with Python, it includes all mathematical functions, random number generators, linear algebra tools, Fourier transforms, and more. [ [NumPy Tutorials](https://numpy.org/learn/) | [NumPy User Guide](https://numpy.org/doc/stable/user/index.html) ].
 
@@ -74,6 +87,7 @@ Python has a collection of Libraries that help in data analysis and modeling.
 
 **Other specialized Machine Learning Libraries in Python.**
 
+The development of special applications of big data analysis in machine learning modeling, is very dynamic. There is algo a large set of libraries, which we only mention a few. 
 * [TensorFlow 2](https://www.tensorflow.org). [ [TensorFlow 2 Overview](https://www.tensorflow.org/overview) ].
 * [Keras](https://keras.io). [ [Keras Overview](https://keras.io/about/#keras-amp-tensorflow-2) ].
 * [PyTorch](https://pytorch.org). [ [PyTorch Tutorials](https://pytorch.org/tutorials/) ].
