@@ -37,6 +37,7 @@ There are multiple scientific [programming environments](https://en.wikipedia.or
 
 Jupyter Notebooks is a product of the [Jupyter Project](https://jupyter.org), which is a community dedicated to produce open-source interactive development environment for science and the scientific computing supporting a group of programming languages, mainly [Julia](https://julialang.org), [Python](https://www.python.org) and [R](https://www.r-project.org). Today, there is a community of [150+](https://github.com/jupyter/jupyter/wiki/Jupyter-kernels) options of programming languages that run on Jupyter Notebooks. 
 
+<img src="https://jupyter.org/assets/homepage/labpreview.webp" width="512">
 
 ***
 
