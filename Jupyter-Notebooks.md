@@ -60,7 +60,6 @@ There are several cloud-based options for using Jupyter Notebooks via the web br
 
 **Open Platforms Use:**
 * [Google Colab](https://colab.research.google.com). [ [Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc) ].
-
 * [MyBinder](https://mybinder.org). [ [Getting Started](https://github.com/alan-turing-institute/the-turing-way/blob/main/workshops/boost-research-reproducibility-binder/workshop-presentations/zero-to-binder-python.md) ].
 
 **Reserved to University of Arizona users:**
@@ -93,6 +92,14 @@ The development of special applications of big data analysis in machine learning
 * [PyTorch](https://pytorch.org). [ [PyTorch Tutorials](https://pytorch.org/tutorials/) ].
 
 
+***
+
+### Jupyter Notebook Examples.
+
+You can download the following Notebooks to your Google Colab session, to follow the tutorial and do the proposed exercises found there.  
+
+* [NumPy Basic Tutorial](https://github.com/clizarraga-UAD7/JupyterNotebooks/blob/main/NumPy_BasicTutorial.ipynb).
+* 
 
 ***
 
