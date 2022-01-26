@@ -3,13 +3,13 @@
 Here you will find a collection of getting started Workshops prepared by the staff of the [Data Science Institute](https://datascience.arizona.edu).
 
 
-
+* [RStudio](https://github.com/heidiesteiner/intro_rstudio)
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 
 
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 01/23/2022 (C. Lizarraga)
+Last update: 01/26/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
