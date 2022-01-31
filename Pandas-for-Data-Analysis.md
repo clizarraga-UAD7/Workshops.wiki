@@ -14,6 +14,19 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 ***
 
+Learning Objetives
+
+* Introduction to data structures
+* How to create a DataFrame data structure
+* How to read a CSV data file into a DataFrame
+* DataFrame indexing
+* Working with text and categorial variables
+* Basic operations on a DataFrame
+* How to select rows or columns from a DataFrame
+* How to merge, join, concatenate and compare DataFrames
+
+***
+
  **(Under construction)**
 
 ***
