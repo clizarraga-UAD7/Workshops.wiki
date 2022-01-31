@@ -2,7 +2,7 @@
 
 ![Pandas Library](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Pandas_logo.svg/320px-Pandas_logo.svg.png)
 
-(Image source: Wikimedia, CC)
+(Image Credit: Wikimedia Commons, CC)
 
 
 ***
