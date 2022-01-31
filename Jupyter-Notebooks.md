@@ -94,7 +94,7 @@ The development of special applications of big data analysis in machine learning
 
 ***
 
-### Jupyter Notebook Examples.
+## Jupyter Notebook Examples.
 
 You can download the following Notebooks to your Google Colab session, to follow the tutorial and do the proposed exercises found there.  
 
