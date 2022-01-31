@@ -5,11 +5,12 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 * [RStudio](https://github.com/heidiesteiner/intro_rstudio)
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
+* [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
 
 
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 01/26/2022 (C. Lizarraga)
+Last update: 01/30/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
