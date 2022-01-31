@@ -115,4 +115,8 @@ You can download the following Notebooks to your Google Colab session, to follow
 Created: 01/22/2022 (C. Lizarraga); 
 Last update: 01/23/2022 (C. Lizarraga)
 
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
