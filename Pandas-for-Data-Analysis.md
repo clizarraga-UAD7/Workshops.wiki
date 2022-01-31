@@ -20,6 +20,8 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 ## General References.
 
+* [Pandas Tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
+* [Pandas User Guide](https://pandas.pydata.org/docs/user_guide/index.html)
 * [Python for Data Analysis, 3rd. Edition](https://wesmckinney.com/book/). Wes McKinney (O'Reilly Media, 2021).
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas (O'Reilly Media, 2016).
 
