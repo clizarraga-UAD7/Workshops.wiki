@@ -3,9 +3,22 @@
 Here you will find a collection of getting started Workshops prepared by the staff of the [Data Science Institute](https://datascience.arizona.edu).
 
 
+***
+
+**R**
+
 * [RStudio](https://github.com/heidiesteiner/intro_rstudio)
+
+
+***
+
+**Python 4 Data Science**
+
+
+
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
+* [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
 
 
 ***
