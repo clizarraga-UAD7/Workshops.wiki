@@ -1,6 +1,12 @@
+## Workshops Information
 
+Zoom Workshop Meeting ID: 506 132 4945 Code: D7WS22
 
-**Tentative Workshops Schedule**
+[Registration Form](https://docs.google.com/forms/d/e/1FAIpQLSdWC269sSr-OUKk1JrrB6IX9Ihg9Wl4cUNfdkqnqo0GyznOmQ/viewform?usp=pp_url) 
+
+Contact questions: Carlos Lizárraga (clizarraga AT arizona.edu)
+
+**Tentative Python Workshops Spring 2022 Schedule**
 
 |Workshop                               | Date | 
 |---|---|
@@ -19,6 +25,7 @@
 | TS Forecasting Discussion & Practice   | May 3 |
 
 
+***
 
 
 
