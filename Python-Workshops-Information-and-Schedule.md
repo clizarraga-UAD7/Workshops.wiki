@@ -4,9 +4,13 @@
 
 (Image Credit: pngall.com, CC)
 
+**In person:** University of Arizona Main Library, CATALYST Data Studio (Room B201) 
+
 **Zoom Workshop Meeting ID**: 506 132 4945 Code: D7WS22
 
-[**Registration Form**](https://docs.google.com/forms/d/e/1FAIpQLSdWC269sSr-OUKk1JrrB6IX9Ihg9Wl4cUNfdkqnqo0GyznOmQ/viewform?usp=pp_url) 
+**Time:** Tuesdays 12:00-13:30 (Arizona)
+
+[**Please Fill Registration Form**](https://docs.google.com/forms/d/e/1FAIpQLSdWC269sSr-OUKk1JrrB6IX9Ihg9Wl4cUNfdkqnqo0GyznOmQ/viewform?usp=pp_url) 
 
 **Contact/Questions:** Carlos Lizárraga (clizarraga AT arizona.edu)
 
