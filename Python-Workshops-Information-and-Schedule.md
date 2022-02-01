@@ -1,5 +1,7 @@
 ## Workshops Information
 
+<img src="https://www.pngall.com/wp-content/uploads/2016/10/Calendar-Free-Download-PNG.png" width="256">
+
 **Zoom Workshop Meeting ID**: 506 132 4945 Code: D7WS22
 
 [**Registration Form**](https://docs.google.com/forms/d/e/1FAIpQLSdWC269sSr-OUKk1JrrB6IX9Ihg9Wl4cUNfdkqnqo0GyznOmQ/viewform?usp=pp_url) 
