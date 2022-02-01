@@ -2,12 +2,10 @@
 
 **Tentative Workshops Schedule**
 
-Workshop                               | Date.  
----|---
-1. Introduction to Jupyter Notebooks   | Feb. 8.  
----|---
-   Jupyter Discussion & Practice.      | Feb. 15
----|---
+|Workshop                               | Date | 
+|---|---|
+|1. Introduction to Jupyter Notebooks   | Feb. 8. |
+|   Jupyter Discussion & Practice.      | Feb. 15 |
 2. Data Analysis with Pandas.          | Feb. 22
    Pandas Discussion & Practice.       | Mar. 1
 Spring Break 2022.                     | Mar. 5-13
