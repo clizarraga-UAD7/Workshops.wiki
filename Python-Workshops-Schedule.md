@@ -2,8 +2,8 @@
 
 **Tentative Workshops Schedule**
 
-Workshop                             | Column.  
--------------------------------------|-----------
+Workshop                              | Column.  
+:------------------------------------- | :-----------:
 1. Introduction to Jupyter Notebooks | Feb. 8.  
 
    Jupyter Discussion & Practice.    | Feb. 15
@@ -29,7 +29,6 @@ Spring Break 2022.                   | Mar. 5-13
 
 TS Forecasting Discussion & Practice | May 3
 
--------------------------------------|-----------
 
 
  
