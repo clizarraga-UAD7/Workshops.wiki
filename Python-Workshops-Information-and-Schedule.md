@@ -31,8 +31,8 @@
 |Spring Break 2022.                     | Mar. 5-13 |
 |3. Exploratory Data Analysis.          | Mar. 15 |
  |  EDA Discussions & Practice.         | Mar. 22 |
-|4. Matplotlib Graphics.                | Mar. 29 |
-|   Matplotlib Discussion & Practice.   | Apr. 5 |
+|4. Matplotlib and Seaborn Graphics.                | Mar. 29 |
+|   Matplotlib and Seaborn Discussion & Practice.   | Apr. 5 |
 | 5. Time Series Analysis.               | Apr. 12 |
  |  TS Discussion & Practice.           | Apr. 19 |
 | 6. Time Series Forecasting.            | Apr. 26 |
