@@ -4,7 +4,7 @@
 
 (Image Credit: pngall.com, CC)
 
-[**Python for Data Science Workshops**](https://github.com/ua-data7/Workshops/wiki/Python-4-Data-Science)
+[**Python for Data Science Workshops**](https://github.com/ua-data7/Workshops/wiki/Python-for-Data-Science)
 
 **In person:** University of Arizona Main Library, CATALYST Data Studio (Room B201) 
 
