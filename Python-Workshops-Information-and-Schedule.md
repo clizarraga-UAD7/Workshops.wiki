@@ -4,6 +4,8 @@
 
 (Image Credit: pngall.com, CC)
 
+[Python 4 Data Science Workshops](https://github.com/ua-data7/Workshops/wiki/Python-4-Data-Science)
+
 **In person:** University of Arizona Main Library, CATALYST Data Studio (Room B201) 
 
 **Zoom Workshop Meeting ID**: 506 132 4945 Code: D7WS22
@@ -18,7 +20,7 @@
 ***
 
 
-**Tentative Python Workshops Spring 2022 Schedule**
+**Tentative Schedule for Python Workshops Spring 2022**
 
 |Workshop                               | Date | 
 |---|---|
@@ -39,7 +41,7 @@
 
 ***
 
-Last update: 02/01/2022 (C. Lizarraga)
+Last update: 02/02/2022 (C. Lizarraga)
 
 
  
