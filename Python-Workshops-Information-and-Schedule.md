@@ -10,7 +10,7 @@
 
 **Zoom Workshop Meeting ID**: 506 132 4945, Access Code: D7WS22**
 
-[**Join Meeting:**](https://arizona.zoom.us/j/5061324945)
+[**, Link to Meeting**](https://arizona.zoom.us/j/5061324945)
 
 **Time:** Tuesdays 12:00-13:30 (Arizona)
 
