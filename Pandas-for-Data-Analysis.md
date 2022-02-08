@@ -32,6 +32,14 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 ***
 
+## Pandas Cheat Sheets
+
+* [Importing Data](https://datacamp-community-prod.s3.amazonaws.com/72e88aa1-b4f2-4658-9d86-15becf8263df)
+* [Pandas Basic](https://datacamp-community-prod.s3.amazonaws.com/f04456d7-8e61-482f-9cc9-da6f7f25fc9b)
+* [Data Wrangling](https://datacamp-community-prod.s3.amazonaws.com/d4efb29b-f9c6-4f1c-8c98-6f568d88b48f)
+
+***
+
 ## General References.
 
 * [Pandas Tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
@@ -45,7 +53,7 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 
 Created: 01/30/2022 (C. Lizarraga); 
-Last update: 01/30/2022 (C. Lizarraga)
+Last update: 02/08/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
