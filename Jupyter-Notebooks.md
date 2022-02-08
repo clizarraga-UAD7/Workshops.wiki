@@ -107,6 +107,7 @@ You can download the following Notebooks to your Google Colab session, to follow
 ## General References
 
 * [Python NumPy Tutorial](https://cs231n.github.io/python-numpy-tutorial/)
+* [NumPy Illustrated: A visual guide to NumPy. ](https://betterprogramming.pub/numpy-illustrated-the-visual-guide-to-numpy-3b1d4976de1d). Lev Maximov. 
 * [Python for Data Analysis, 3rd. Edition](https://wesmckinney.com/book/). Wes McKinney (O'Reilly Media, 2021).
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas (O'Reilly Media, 2016).
 
