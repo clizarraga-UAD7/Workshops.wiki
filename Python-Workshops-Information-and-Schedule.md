@@ -24,7 +24,7 @@
 
 |Workshop                               | Date | 
 |---|---|
-|1. Introduction to Jupyter Notebooks   | Feb. 8. |
+|1. [Introduction to Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)   | Feb. 8. |
 |   Jupyter Discussion & Practice.      | Feb. 15 |
 |2. Data Analysis with Pandas.          | Feb. 22 |
 |  Pandas Discussion & Practice.       | Mar. 1 |
