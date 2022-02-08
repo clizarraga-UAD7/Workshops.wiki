@@ -26,7 +26,10 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
 * [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
-
+* Data Visualization with Matplotlib & Seaborn
+* Time Series Analysis
+* Time Series Forecasting
+* Introduction to Machine Learning with Scikit-Learn
 
 ***
 
