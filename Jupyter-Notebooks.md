@@ -104,6 +104,15 @@ You can download the following Notebooks to your Google Colab session, to follow
 
 ***
 
+### Python Cheat Sheets.
+
+* [Jupyter Notebook](http://datacamp-community-prod.s3.amazonaws.com/21fdc814-3f08-4aa9-90fa-247eedefd655)
+* [Python Basics](https://datacamp-community-prod.s3.amazonaws.com/0eff0330-e87d-4c34-88d5-73e80cb955f2) 
+* [NumPy](https://datacamp-community-prod.s3.amazonaws.com/ba1fe95a-8b70-4d2f-95b0-bc954e9071b0)
+* [SciPy](https://datacamp-community-prod.s3.amazonaws.com/dfdb6d58-e044-4b38-bab3-5de0b825909b)
+
+***
+
 ## General References
 
 * [Python NumPy Tutorial](https://cs231n.github.io/python-numpy-tutorial/)
