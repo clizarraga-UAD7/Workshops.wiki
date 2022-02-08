@@ -98,6 +98,7 @@ The development of special applications of big data analysis in machine learning
 
 You can download the following Notebooks to your Google Colab session, to follow the tutorial and do the proposed exercises found there.  
 
+* [Basic introduction to Python](https://github.com/clizarraga-UAD7/JupyterNotebooks/blob/main/Intro_to_Python.ipynb)
 * [NumPy Basic Tutorial](https://github.com/clizarraga-UAD7/JupyterNotebooks/blob/main/NumPy_BasicTutorial.ipynb).
 * 
 
@@ -113,7 +114,7 @@ You can download the following Notebooks to your Google Colab session, to follow
 
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 01/23/2022 (C. Lizarraga)
+Last update: 02/08/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
