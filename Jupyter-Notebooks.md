@@ -52,6 +52,8 @@ You can find a wide variety of [scientific applications](https://github.com/jupy
 * Signal, Sound and Video Analysis
 * Many other... 
 
+[**Jupyter Lab Documentation**](https://jupyterlab.readthedocs.io/en/stable/index.html)
+
 ***
 
 ## Available online Jupyter Notebook programming environments. 
