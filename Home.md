@@ -5,8 +5,9 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 ***
 
-**Github**
+**General**
 
+* Basic Linux Command Line 
 * [Basic introduction to Github](https://tinyurl.com/UAD7-Github-Intro)
 
 
