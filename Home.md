@@ -5,10 +5,13 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 ***
 
+**Github**
+
+* [Basic introduction to Github](https://tinyurl.com/UAD7-Github-Intro)
+
 **R**
 
 * [RStudio](https://github.com/heidiesteiner/intro_rstudio)
-
 
 ***
 
@@ -24,7 +27,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 01/30/2022 (C. Lizarraga)
+Last update: 02/08/2022 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
