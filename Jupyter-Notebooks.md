@@ -124,6 +124,7 @@ You can download the following Notebooks to your Google Colab session, to follow
 * [Python for Data Analysis, 3rd. Edition](https://wesmckinney.com/book/). Wes McKinney (O'Reilly Media, 2021).
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas (O'Reilly Media, 2016).
 
+More on the [Data Science Learning Resources Wiki](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 
