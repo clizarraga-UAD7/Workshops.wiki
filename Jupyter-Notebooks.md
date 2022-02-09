@@ -52,7 +52,7 @@ You can find a wide variety of [scientific applications](https://github.com/jupy
 * Signal, Sound and Video Analysis
 * Many other... 
 
-Jupyter Notebooks is composed of two types of cells. A Code cell, where the user inputs segments of code, and a Text cell, where the user can input text segments enhanced with [Markdown Language](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html).  
+Jupyter Notebooks is composed of two types of cells. A **Code cell**, where the user inputs segments of code, and a **Text cell**, where the user can input text segments enhanced with [Markdown Language](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html).  
 
 The next generation of Jupyter Notebooks is named **Jupyter Lab**. (See [**Jupyter Lab Documentation**](https://jupyterlab.readthedocs.io/en/stable/index.html))
 
