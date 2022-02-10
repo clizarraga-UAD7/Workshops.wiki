@@ -102,6 +102,8 @@ Python has a collection of Libraries that are used in data analysis and modeling
 
 * [Scikit-Learn](https://scikit-learn.org/stable/). Is the collection of Machine Learning algorithms in Python. [ [Scikit-Learn User Guide](https://scikit-learn.org/stable/user_guide.html) | [Scikit-Learn Examples](https://scikit-learn.org/stable/auto_examples/index.html) ].
 
+* [Natural Language Toolkit - NLTK](https://www.nltk.org) [[NLTK Examples](https://www.nltk.org/howto.html)]
+
 **Other specialized Machine Learning Libraries in Python.**
 
 The development of special applications of big data analysis in machine learning modeling, is very dynamic. There is algo a large set of libraries, which we only mention a few. 
