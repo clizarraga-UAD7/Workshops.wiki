@@ -84,7 +84,9 @@ There are several cloud-based options for using Jupyter Notebooks via the web br
 
 ***
 
-## Main general libraries used in Python.
+![Python Libraries](https://github.com/clizarraga-UAD7/LearningResources/blob/main/PythonLibraries.png?raw=true)
+
+## Main libraries used in Python.
 
 Python has a collection of Libraries that are used in data analysis and modeling.
 
