@@ -64,7 +64,7 @@ The next generation of Jupyter Notebooks has been named **Jupyter Lab**, which i
 
 There are other Notebooks that are used for more special programming environments:
 * [BeakerX](http://beakerx.com). BeakerX is a collection of kernels and extensions to the Jupyter interactive computing environment.
-* [Apache Zeppelin](https://zeppelin.apache.org). Is web-based multipurpose notebook designed for big data computing environments. It supports programming languages: [Apache Spark](https://spark.apache.org), [Apache Flink](https://flink.apache.org), [Python](https://www.python.org), [R](https://www.r-project.org), [JDBC](https://www.ibm.com/docs/en/informix-servers/12.10?topic=started-what-is-jdbc), Markdown and Shell 
+* [Apache Zeppelin](https://zeppelin.apache.org). Is web-based multipurpose notebook designed for big data computing environments. It supports programming languages: [Apache Spark](https://spark.apache.org), [Apache Flink](https://flink.apache.org), [Python](https://www.python.org), [R](https://www.r-project.org), [JDBC](https://www.ibm.com/docs/en/informix-servers/12.10?topic=started-what-is-jdbc), [Markdown Language](https://about.gitlab.com/handbook/markdown-guide/) and [Shell Scripts](https://www.howtogeek.com/67469/the-beginners-guide-to-shell-scripting-the-basics/).
 
 
 ***
