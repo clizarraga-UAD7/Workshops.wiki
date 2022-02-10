@@ -60,7 +60,7 @@ The next generation of Jupyter Notebooks has been named **Jupyter Lab**, which i
 
 ## Jupyter Notebook origins. 
 
-[Jupyter Notebooks](https://jupyter.org) started as [IPython Notebooks](https://ipython.org/notebook.html) back in 2011. Initially was designed by [Fernando Perez](http://fperez.org) from UC Berkeley around 2001, when he tried to replicate a [Wolfram Mathematica Notebook](https://www.wolfram.com/featureset/notebooks/) from Wolfram ([Mathematica Notebook Examples](https://notebookarchive.org)).
+[Jupyter Notebooks](https://jupyter.org) started as [IPython Notebooks](https://ipython.org/notebook.html) back in 2011, and became the [Jupyter Project](https://jupyter.org) in 2015. Initially it was designed by [Fernando Perez](http://fperez.org) from UC Berkeley around 2001, when he tried to replicate a [Wolfram Mathematica Notebook](https://www.wolfram.com/featureset/notebooks/) from Wolfram ([Mathematica Notebook Examples](https://notebookarchive.org)).
 
 There are other Notebooks that are used for more special programming environments:
 * [BeakerX](http://beakerx.com). BeakerX is a collection of kernels and extensions to the Jupyter interactive computing environment.
