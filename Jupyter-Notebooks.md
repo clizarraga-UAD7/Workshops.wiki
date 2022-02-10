@@ -54,7 +54,18 @@ You can find a wide variety of [scientific applications](https://github.com/jupy
 
 Jupyter Notebooks is composed of two types of cells. A **Code cell**, where the user inputs segments of code, and a **Text cell**, where the user can input text segments enhanced with [Markdown Language](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html).  
 
-The next generation of Jupyter Notebooks is named **Jupyter Lab**. (See [**Jupyter Lab Documentation**](https://jupyterlab.readthedocs.io/en/stable/index.html))
+The next generation of Jupyter Notebooks has been named **Jupyter Lab**, which is the one used now, even when people refer to it as a Jupyter Notebook (See [**Jupyter Lab Documentation**](https://jupyterlab.readthedocs.io/en/stable/index.html))
+
+***
+
+## Jupyter Notebook origins. 
+
+[Jupyter Notebooks](https://jupyter.org) started as [IPython Notebooks](https://ipython.org/notebook.html) back in 2011. Initially was designed by [Fernando Perez](http://fperez.org) from UC Berkeley around 2001, when he tried to replicate a [Wolfram Mathematica Notebook](https://www.wolfram.com/featureset/notebooks/) from Wolfram ([Mathematica Notebook Examples](https://notebookarchive.org)).
+
+There are other Notebooks that are used for more special programming environments:
+* [BeakerX](http://beakerx.com). BeakerX is a collection of kernels and extensions to the Jupyter interactive computing environment.
+* [Apache Zeppelin](https://zeppelin.apache.org). Is web-based multipurpose notebook designed for big data computing environments. It supports programming languages: [Apache Spark](https://spark.apache.org), [Apache Flink](https://flink.apache.org), [Python](https://www.python.org), [R](https://www.r-project.org), [JDBC](https://www.ibm.com/docs/en/informix-servers/12.10?topic=started-what-is-jdbc), Markdown and Shell 
+
 
 ***
 
