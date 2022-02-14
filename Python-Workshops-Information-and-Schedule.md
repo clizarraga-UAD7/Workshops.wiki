@@ -33,15 +33,15 @@
  |  EDA Discussions & Practice.         | Mar. 22 |
 |4. Matplotlib and Seaborn Graphics.                | Mar. 29 |
 |   Matplotlib and Seaborn Discussion & Practice.   | Apr. 5 |
-| 5. Time Series Analysis.               | Apr. 12 |
- |  TS Discussion & Practice.           | Apr. 19 |
-| 6. Time Series Forecasting.            | Apr. 26 |
-| TS Forecasting Discussion & Practice   | May 3 |
+| 5. Introduction to Machine Learning.               | Apr. 12 |
+ |  ML Intro Discussion & Practice.           | Apr. 19 |
+| 6. Machine Learning Modeling.            | Apr. 26 |
+| ML Modeling Discussion & Practice   | May 3 |
 
 
 ***
 
-Last update: 02/02/2022 (C. Lizarraga)
+Last update: 02/14/2022 (C. Lizarraga)
 
 
  
