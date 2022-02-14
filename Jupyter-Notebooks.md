@@ -120,6 +120,7 @@ You can download the following Notebooks to your Google Colab session, to follow
 
 * [Basic introduction to Python](https://github.com/clizarraga-UAD7/JupyterNotebooks/blob/main/Intro_to_Python.ipynb)
 * [NumPy Basic Tutorial](https://github.com/clizarraga-UAD7/JupyterNotebooks/blob/main/NumPy_BasicTutorial.ipynb).
+* [Examples from Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook/tree/master/notebooks). Jake VanderPlas.
 * [More examples](https://github.com/jupyter/jupyter/wiki#introductory-tutorials)
 
 ***
