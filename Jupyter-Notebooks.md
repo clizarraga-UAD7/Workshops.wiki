@@ -124,6 +124,17 @@ You can download the following Notebooks to your Google Colab session, to follow
 * [More examples](https://github.com/jupyter/jupyter/wiki#introductory-tutorials)
 
 ***
+## Known datasets.
+
+There are many sources of popular datasets used for learning Data Analysis in Python. 
+
+* [Kaggle datasets](https://www.kaggle.com/datasets)
+* [Data.gov](https://www.data.gov)
+
+These datasets can be loaded into Python by using the Pandas Library. 
+
+
+***
 
 ### Python Cheat Sheets.
 
