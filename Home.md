@@ -9,6 +9,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 * Basic Linux Command Line 
 * [Basic introduction to Github](https://tinyurl.com/UAD7-Github-Intro)
+* [Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Pages)
 
 
 ***
@@ -28,9 +29,9 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
 * [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
 * Data Visualization with Matplotlib & Seaborn
+* Introduction to Machine Learning with Scikit-Learn
 * Time Series Analysis
 * Time Series Forecasting
-* Introduction to Machine Learning with Scikit-Learn
 
 ***
 
