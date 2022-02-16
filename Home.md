@@ -1,4 +1,4 @@
-## Welcome to the UA Data Science Initiative Workshops wiki!
+## Welcome to the UA Data Science Institute Workshops wiki!
 
 ![UA Data Science Institute ](https://github.com/clizarraga-UAD7/LearningResources/raw/main/BSRL%20UofA.png)
 
