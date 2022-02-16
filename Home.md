@@ -1,5 +1,9 @@
 ## Welcome to the UA Data Science Initiative Workshops wiki!
 
+![UA Data Science Institute ](https://github.com/clizarraga-UAD7/LearningResources/raw/main/BSRL%20UofA.png)
+
+(UA Biosciences Research Labs. Image by author, CC)
+
 Here you will find a collection of getting started Workshops prepared by the staff of the [Data Science Institute](https://datascience.arizona.edu).
 
 
