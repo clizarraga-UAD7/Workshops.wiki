@@ -16,15 +16,11 @@ Welcome to the Github Pages Tutorial wiki!
 
 ## General References
 
+* [Github Pages](https://pages.github.com)
 * [Github Pages Documentation](https://docs.github.com/en/pages)
 * [Basic Writing and Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [Writing Documents on Github](https://docs.github.com/en/get-started/writing-on-github)
 * [Jekyll Markdown](https://www.markdownguide.org/tools/jekyll/)
-
-More on the [Data Science Learning Resources Wiki](https://github.com/ua-data7/LearningResources/wiki)
-
-
-
 
 
 ***
