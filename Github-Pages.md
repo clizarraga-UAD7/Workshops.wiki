@@ -4,6 +4,7 @@ Welcome to the Github Pages Tutorial wiki!
 
 (Credit: girliemac.com, CC)
 
+[Github Pages](https://docs.github.com/en/pages) uses [Jekyll](https://www.markdownguide.org/tools/jekyll/) for generating [Markdown Language code](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that is later converted into HTML for creating static web pages. 
 
 
 
