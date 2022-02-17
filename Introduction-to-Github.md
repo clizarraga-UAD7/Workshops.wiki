@@ -2,7 +2,7 @@
 
 <img src="https://github.githubassets.com/images/modules/logos_page/Octocat.png" alt="Github Octocat" width='512'>
 
-(Image Credit: [Github.com](https://github.com/logos))
+(Octocat. Image Credit: [Github.com](https://github.com/logos))
 
 ***
 ### Learning goals
