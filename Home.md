@@ -12,7 +12,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 **General**
 
 * Basic Linux Command Line 
-* [Basic introduction to Github](https://tinyurl.com/UAD7-Github-Intro)
+* [introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 * [Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Pages)
 
 
