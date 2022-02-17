@@ -7,8 +7,12 @@
 ***
 ### Learning goals
 
-* Illustrate the use of Github Repositories.
+* Illustrate the use of [Github Repositories](https://docs.github.com/en/repositories) for storing and collaborating in project code files .
 * Show the advantages of using Github as a [Version Control System](https://en.wikipedia.org/wiki/Version_control) for text/code files.
+* Contrast the different options for synchronizing files between local and remote repositories (vía the [Command Line Interface](https://en.wikipedia.org/wiki/Command-line_interface) - CLI, via a [Web browser](https://en.wikipedia.org/wiki/Web_browser) and via Github Desktop).
+* Demonstrate how to Create and Manage Repositories using [CLI Git](https://docs.github.com/en/github-cli) and [Github Desktop](https://docs.github.com/en/get-started/using-github/github-desktop). 
+* Make use of Github Desktop to create, update and maintain a Documentation Project. 
+* Illustrate how to clone, rename, delete and restore deleted repositories. 
 
 [**Slides for Workshop**](https://tinyurl.com/UAD7-Github-Intro)
 ***
@@ -16,6 +20,7 @@
 ## Basic References
 
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
+* [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/)
 
 
 ***
