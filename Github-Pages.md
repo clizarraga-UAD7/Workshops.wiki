@@ -1,4 +1,4 @@
-Welcome to the Github Pages Tutorial wiki!
+## Welcome to the Github Pages Tutorial wiki!
 
 ![girkliemac](https://girliemac.com/assets/images/articles/2013/12/jekyll.png)
 
@@ -9,17 +9,18 @@ Welcome to the Github Pages Tutorial wiki!
 
 
 
-## Markdown Language
+### Markdown Language
 
 ![Markdown Language](https://mdg.imgix.net/assets/images/markdown-flowchart.png?auto=format&fit=clip&q=40&w=1080)
 
 
-## General References
+### General References
 
 * [Github Pages](https://pages.github.com)
 * [Github Pages Documentation](https://docs.github.com/en/pages)
 * [Basic Writing and Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [Writing Documents on Github](https://docs.github.com/en/get-started/writing-on-github)
+* [Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax)
 * [Jekyll Markdown](https://www.markdownguide.org/tools/jekyll/)
 
 
