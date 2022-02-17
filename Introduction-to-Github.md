@@ -17,7 +17,7 @@
 [**Slides for Workshop**](https://tinyurl.com/UAD7-Github-Intro)
 ***
 
-## Basic References
+### Basic References
 
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
 * [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/)
