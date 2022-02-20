@@ -24,9 +24,17 @@ There are other known markup languages that we may be unaware they are markup la
 
 Github supports a [class of markup languages](https://gist.github.com/ChrisTollefson/a3af6d902a74a0afd1c2d79aadc9bb3f) besides Markup, with its own [Markdown flavor syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
+Google Colab uses [marked.js](https://marked.js.org), similar but not quite identical to the Markdown used by Jupyter and Github. Colab supports ([MathJax](https://www.mathjax.org))  [LaTeX](https://en.m.wikibooks.org/wiki/LaTeX)  equations like Jupyter, but does not allow HTML tags in the Markdown. Colab does not support some GitHub additions like emojis and to-do checkboxes.
+
+[RStudio](https://www.rstudio.com) uses [R Markdown](https://bookdown.org/yihui/rmarkdown/). 
+
+![R Markdown](https://olearydj.github.io/antisimplistic/images/rmd-process.png)
+
+RStudio files .Rmd are converted to Markdown via [knitr](https://yihui.org/knitr/), then [Pandoc](https://pandoc.org) translates the Markdown file .md into a desired output format. 
+
 ### Github Wikis
 
-Every Repository created in Github includes a Wiki Tab for writing code/project documentation. It includes an Editor (Write Tab) with a basic set of most frequently used functions and a Preview Tab.
+Every Repository created in Github includes a **Wiki Tab** for writing code/project documentation. It includes an Editor (**Write Tab**) with a basic set of most frequently used functions and a **Preview Tab** for monitoring formatted output.
 
 Frequent [basic edition](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github) options:
 * Header sizes: h1 (large), h2 (medium), h3 (small).
