@@ -54,6 +54,14 @@ But the editor does not exclude other [advanced markup functions](https://docs.g
 
 or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML), it can be inserted directly. 
 
+File edition, preview and saving is very straightforward. 
+
+## Github Pages 
+
+On the other hand, it is possible for a user to create a [Github Page](https://docs.github.com/en/pages), hosted on Github. Only one page is allowed per account, but there can be as many project pages, one per repository. There is a 1GB disk space limit per page. See [Github Pages Quick Start](https://docs.github.com/en/pages/quickstart), for instructions or select [Project Site in this Menu](https://pages.github.com) and follow the instructions.
+
+
+
  
 
 
