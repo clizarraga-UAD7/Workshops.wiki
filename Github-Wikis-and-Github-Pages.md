@@ -1,4 +1,4 @@
-## Welcome to the Github Pages Tutorial wiki!
+## Welcome to the Github Wikis and Github Pages Tutorial.
 
 ![girkliemac](https://girliemac.com/assets/images/articles/2013/12/jekyll.png)
 
@@ -7,9 +7,7 @@
 ***
 
 
-[Github Pages](https://docs.github.com/en/pages) uses [Jekyll](https://www.markdownguide.org/tools/jekyll/) for generating [Markdown Language code](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that is later converted into HTML for creating static web pages. 
-
-
+[Github Pages](https://docs.github.com/en/pages) uses [Jekyll](https://www.markdownguide.org/tools/jekyll/) for generating [Markdown Language code](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that is later converted into HTML for creating static web pages. Markdown files end with the extension _.md_, like _Readme.md_. 
 
 
 ### Github Markdown Language
@@ -26,7 +24,27 @@ There are other known markup languages that we may be unaware they are markup la
 
 Github supports a [class of markup languages](https://gist.github.com/ChrisTollefson/a3af6d902a74a0afd1c2d79aadc9bb3f) besides Markup, with its own [Markdown flavor syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
+### Github Wikis
 
+Every Repository created in Github includes a Wiki Tab for writing code/project documentation. It includes an Editor (Write Tab) with a basic set of most frequently used functions and a Preview Tab.
+
+Frequent [basic edition](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github) options:
+* Header sizes: h1 (large), h2 (medium), h3 (small).
+* The hyperlink editor
+* Image insert option
+* Typesetting: bold, italics and HTML code insert.
+* Lists: Bullets, numbered lists
+* Blockquote 
+* Horizontal rule 
+
+But the editor does not exclude other [advanced markup functions](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting) for:
+
+* Table editions
+* Formatted code cells 
+* Footnotes
+* More...
+
+or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML), it can be inserted directly. 
 
  
 
