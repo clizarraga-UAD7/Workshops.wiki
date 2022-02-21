@@ -13,7 +13,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 * Basic Linux Command Line 
 * [introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
-* [Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Pages)
+* [Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Wikis-and-Github-Pages)
 
 
 ***
@@ -40,7 +40,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 02/08/2022 (C. Lizarraga)
+Last update: 02/21/2022 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
