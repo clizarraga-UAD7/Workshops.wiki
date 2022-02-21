@@ -175,7 +175,7 @@ Please use again the text generator [Lorem Ipsum Text Generator](https://www.lip
 
 ### Ready to publish
 
-After some edits and you are satisfied with edit changes, you can start synchronizing files in your local repository with the remote repository using Github Desktop.
+After some edits and you are satisfied with edit changes, you can start synchronizing files from your local repository with the remote repository using Github Desktop.
 
 After file synchronization, you can check the GitHub.io URL address corresponding to your Github page or project.
 
