@@ -26,6 +26,8 @@
 
 ![Markdown Language](https://mdg.imgix.net/assets/images/markdown-flowchart.png?auto=format&fit=clip&q=40&w=1080)
 
+(Image credit: Matt Cone, Markdownguide.org, CC)
+
 [Markdown](https://en.wikipedia.org/wiki/Markdown) is a lightweight [Markup Language](https://en.wikipedia.org/wiki/Markup_language) for creating formatted text using a plain-text editor. [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) and [Aaron Swartz](https://en.wikipedia.org/wiki/Aaron_Swartz) created Markdown in 2004 as a markup language that is appealing to human readers in its source code form.
 
 There are other known markup languages that we may be unaware they are markup languages:
@@ -42,11 +44,14 @@ Google Colab uses [marked.js](https://marked.js.org), similar but not quite iden
 
 ![R Markdown](https://olearydj.github.io/antisimplistic/images/rmd-process.png)
 
+(Image credit: Dan O'Leary, Antisimplistic Blog, CC) 
+
 RStudio files .Rmd are converted to Markdown via [knitr](https://yihui.org/knitr/), then [Pandoc](https://pandoc.org) translates the Markdown file .md into a desired output format. 
 
 ***
 
-**Exercise 1:** Please create a new Repository in Github.com for this Workshop. We will use it to replicate some of the activities shown here. 
+#### Exercise 1.
+Please create a new Repository in Github.com for this Workshop. We will use it to replicate some of the activities shown here. 
 
 ***
 
@@ -72,11 +77,14 @@ But the editor does not exclude other [advanced markup functions](https://docs.g
 
 or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML), it can be inserted directly. 
 
-File edition, preview and saving is very straightforward. 
+Github Wikis will allow you to build a rich documentation site, organized by sections within a document and laying out a structured collection of documents which makes it easy to navigate. 
+
+File organization, creation, edition, preview and saving is very straightforward. 
 
 ***
 
-**Exercise 2:** As a proof of concept, please use the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com) to help you fill in text in your Repository Wiki. 
+#### Exercise 2.
+As a proof of concept, please use the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com) to help you fill in text in your Repository Wiki. 
 
 ***
 
@@ -104,6 +112,8 @@ Next, it is **recommended** to use a text editor for creating/editing the web pa
 
 ### Atom Editor 
 
+![Atom Editor](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Icon_Atom.svg/246px-Icon_Atom.svg.png)
+
 The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive editor part of the Github software tools ecosystem, just like Github Desktop.
 
 Once we have installed it, we need to [configure Atom for editing markdown files](https://www.portent.com/blog/content/atom-markdown.htm).  The following three packages need to be installed:
@@ -118,7 +128,7 @@ After the installations have been completed, we can start editing the Github Pag
 
 ### Basic Atom Command Keys 
 
-Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html) (Same command keys are included in the Github Markup Editor).
+Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html) (Same command keys are included in the **Github Markup Editor** and in the [Linux Bash Command Line Interface](https://mehmandarov.com/navigating-and-editing-the-command-line/)).
 
 <table>
   <tr> 
@@ -151,11 +161,15 @@ Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/o
   </tr>
 </table>
 
+
+
+
 Explore the Atom Menu to see [all available accessibility key shortcuts ](https://atomtexteditor.com).
 
 ***
 
-**Exercise 3:** Please use again the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com), to generate text and compose the Readme.md or index.md file contents.
+#### Exercise 3.
+Please use again the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com), to generate text and compose the Readme.md or index.md file contents.
  
 ***
 
@@ -169,7 +183,13 @@ After file synchronization, you can check the GitHub.io URL address correspondin
 
 ***
 
-### General References
+### Useful edition resources
+* [Lorem Ipsum - Text Generator](https://www.lipsum.com)
+* [Wikimedia Commons - CC Images](https://commons.wikimedia.org/wiki/Main_Page)
+* [Unsplash - CC Images](https://unsplash.com)
+
+
+### Basic References
 
 * [Github Pages](https://pages.github.com)
 * [Github Pages Documentation](https://docs.github.com/en/pages)
@@ -177,13 +197,15 @@ After file synchronization, you can check the GitHub.io URL address correspondin
 * [Writing Documents on Github](https://docs.github.com/en/get-started/writing-on-github)
 * [Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax)
 * [Jekyll Markdown](https://www.markdownguide.org/tools/jekyll/)
+* [Working with Tables in Github Markdown](https://www.pluralsight.com/guides/working-tables-github-markdown)
+* [An Introduction to Publishing with R Markdown](https://olearydj.github.io/antisimplistic/r/2020/12/08/rmd-intro.html)
 * [Atom Tutorial for Beginners](https://flight-manual.atom.io/getting-started/sections/atom-basics/)
-* [Lorem Ipsum Text Generator](https://www.lipsum.com)
+
 
 ***
 
 Created: 02/15/2022 (C. Lizarraga); 
-Last update: 02/20/2022 (C. Lizarraga)
+Last update: 02/21/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
