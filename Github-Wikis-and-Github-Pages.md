@@ -94,18 +94,14 @@ After the installations have been completed, we can start editing the Github Pag
 
 Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html).
 
-| **Command** | **Action** |
-| :___: | :___ |
-| Ctrl-F | Move cursor one character **Forward** |
-| Ctrl-B | Move cursos one character **Backward** |
-| Ctrl-N | Move cursos to the **Next** line |
-| Ctrl-P | Move the cursos to the **Previous** line |
 
-
-
-
-
-Ctrl-A | Beginning of line
+| **Command** | **Action** | 
+| :___:       | :___       |
+| Ctrl-F      | Move cursor one character **Forward** |
+| Ctrl-B      | Move cursos one character **Backward** |
+| Ctrl-N      | Move cursos to the **Next** line |
+| Ctrl-P      | Move the cursos to the **Previous** line |
+| Ctrl-A      | Beginning of line                        |
 
 
 ### Ready to publish
