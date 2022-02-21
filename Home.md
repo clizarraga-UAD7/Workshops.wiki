@@ -9,25 +9,23 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 ***
 
-**General**
+## General
 
 * Basic Linux Command Line 
 * [introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
-* [Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Wikis-and-Github-Pages)
+* [Github Wikis and Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Wikis-and-Github-Pages)
 
 
 ***
 
 
-**R**
+## R 
 
 * [RStudio](https://github.com/heidiesteiner/intro_rstudio)
 
 ***
 
-**Python 4 Data Science**
-
-
+## Python for Data Science
 
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
