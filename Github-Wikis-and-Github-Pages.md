@@ -68,25 +68,52 @@ And you are almost done, and ready for editing the content of either the _Readme
 
 The following method and tips are suggested for editing the page content. 
 
-* First, clone the Github user/Repository web page on your local computer using Github Desktop.
-* Locate the markup file you will be editing, predefined by the selected theme.
+* First, **clone** the Github user/Repository web page on your local computer using Github Desktop.
+* In your computer **locate** the markup file you will be editing, predefined by the selected theme.
 * I will assume it is inside the _/doc_ directory. 
-* Plan to create subdirectories below _/doc_ for auxiliary files like for example: images, data, pdf, ... that your project page will store, for a well structured repository. 
-* Create empty markup files from the terminal or editor that will be subpages part of your web page. For example: CV.md, Infrastructure.md, Experiments.md, ...
+* **Plan to create subdirectories** under _/doc_ for auxiliary files like for example: images, data, pdf, ... that your project page will store, for a well structured repository. 
+* **Create empty markup files** from the terminal or editor that will be subpages part of your web page. For example: CV.md, Infrastructure.md, Experiments.md, ... (it can be done later).
 
-Next, it is recommended to use a text editor for creating/editing the web page content.
+Next, it is **recommended** to use a text editor for creating/editing the web page content.
 
-The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive, and has been created by Github.
+### Atom Editor 
 
-```mermaid!
-Flowchart Atom;
-    A[Github Page] --> B[Github Desktop];
-    B -- Synch --> C[Edit];
-    B -- Synch --> D[Commit];
-    C ----> E[Atom Edit];
-    D ----> E[Atom Edit];
-```
+The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive, and has been created by Github, just like Github Desktop.
 
+Once we have installed it, we need to [configure Atom for editing markdown files](https://www.portent.com/blog/content/atom-markdown.htm).  The following three packages need to be installed:
+
+* language-markdown
+* markdown-writer
+* markdown-viewer
+
+To install packages in Atom from Menu open: **Atom -> Preferences -> Packages -> +Install**, search and install the above 3 packages. 
+
+After the installations have been completed, we can start editing the Github Pages index file: _index.md_ or _Readme.md_. Within Atom, you can use the command _CTRL+SHIFT+M_ to preview file changes. 
+
+### Basic Atom Commands Keys 
+
+Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html).
+
+| **Command** | **Action** |
+| :___: | :___ |
+| Ctrl-F | Move cursor one character **Forward** |
+| Ctrl-B | Move cursos one character **Backward** |
+| Ctrl-N | Move cursos to the **Next** line |
+| Ctrl-P | Move the cursos to the **Previous** line |
+
+
+
+
+
+Ctrl-A | Beginning of line
+
+
+### Ready to publish
+After some edits and you are satisfied with edit changes, you can start synchronizing files in your local repository with the remote repository using Github Desktop.
+
+After file synchronization, you can check the GitHub.io URL address corresponding to your Github page or project.
+
+![Atom-Github](https://github.com/clizarraga-UAD7/Workshops/blob/main/GithubAtomEdition.png?raw=true)
 
 
     
@@ -106,6 +133,7 @@ Flowchart Atom;
 * [Writing Documents on Github](https://docs.github.com/en/get-started/writing-on-github)
 * [Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax)
 * [Jekyll Markdown](https://www.markdownguide.org/tools/jekyll/)
+* [Atom Tutorial for Beginners](https://flight-manual.atom.io/getting-started/sections/atom-basics/)
 
 
 ***
