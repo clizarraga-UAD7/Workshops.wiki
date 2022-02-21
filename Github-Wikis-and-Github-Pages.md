@@ -80,11 +80,11 @@ The [Atom Editor](https://atom.io) is recommended to be used for this purpose, p
 
 ```mermaid
 Flowchart Atom;
-    A[Github Page]-->B[Github Desktop];
-    B--Synchronize-->C[Edit];
-    B--Synchronize-->D[Commit];
-    C---->E[Atom Edit];
-    D---->E[Atom Edit];
+    A[Github Page] --> B[Github Desktop];
+    B -- Synch --> C[Edit];
+    B -- Synch --> D[Commit];
+    C ----> E[Atom Edit];
+    D ----> E[Atom Edit];
 ```
 
 
