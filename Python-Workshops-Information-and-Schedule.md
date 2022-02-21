@@ -26,7 +26,7 @@
 |---|---|
 |1. [Introduction to Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks).   | Feb. 8. |
 |   Jupyter Discussion & Practice.      | Feb. 15 |
-|2. Data Analysis with Pandas.          | Feb. 22 |
+|2. [Data Analysis with Pandas](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis).| Feb. 22 |
 |  Pandas Discussion & Practice.       | Mar. 1 |
 |Spring Break 2022.                     | Mar. 5-13 |
 |3. Exploratory Data Analysis.          | Mar. 15 |
