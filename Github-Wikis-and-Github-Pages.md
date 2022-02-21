@@ -78,7 +78,7 @@ Next, it is recommended to use a text editor for creating/editing the web page c
 
 The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive, and has been created by Github.
 
-```mermaid
+```mermaid!
 Flowchart Atom;
     A[Github Page] --> B[Github Desktop];
     B -- Synch --> C[Edit];
