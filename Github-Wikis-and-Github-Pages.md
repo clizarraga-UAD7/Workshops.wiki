@@ -74,7 +74,11 @@ or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs
 
 File edition, preview and saving is very straightforward. 
 
+***
+
 **Exercise 2:** As a proof of concept, please use the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com) to help you fill in text in your Repository Wiki. 
+
+***
 
 ### Github Pages 
 
@@ -112,9 +116,9 @@ To install packages in Atom from Menu open: **Atom -> Preferences -> Packages ->
 
 After the installations have been completed, we can start editing the Github Pages index file: _index.md_ or _Readme.md_. Within Atom, you can use the command _CTRL+SHIFT+M_ to preview file changes. 
 
-### Basic Atom Commands Keys 
+### Basic Atom Command Keys 
 
-Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html) (Same short keys are included in the Github Markup Editor).
+Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html) (Same command keys are included in the Github Markup Editor).
 
 <table>
   <tr> 
@@ -149,13 +153,19 @@ Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/o
 
 Explore the Atom Menu to see [all available accessibility key shortcuts ](https://atomtexteditor.com).
 
+***
+
+**Exercise 3:** Please use again the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com), to generate text and compose the Readme.md or index.md file contents.
+ 
+***
+
 ### Ready to publish
+
 After some edits and you are satisfied with edit changes, you can start synchronizing files in your local repository with the remote repository using Github Desktop.
 
 After file synchronization, you can check the GitHub.io URL address corresponding to your Github page or project.
 
 ![Atom-Github](https://github.com/clizarraga-UAD7/Workshops/blob/main/GithubAtomEdition.png?raw=true)
-
 
 ***
 
