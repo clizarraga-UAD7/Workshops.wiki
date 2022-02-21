@@ -2,7 +2,7 @@
 
 ![girkliemac](https://girliemac.com/assets/images/articles/2013/12/jekyll.png)
 
-(Credit: girliemac.com, CC)
+(Image credit: girliemac.com, CC)
 
 ***
 
