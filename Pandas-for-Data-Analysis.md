@@ -30,7 +30,9 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
  **(Under construction)**
 
-| Function | Actions |
+## Basic operations on a Pandas DataFrame _df_. 
+
+| Function | Action |
 | :-: | :-- |
 | [df.head()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.head.html)   | Shows the first 5 rows by default. If you wish to print _n_ rows use df.head(n) |
 | [df.tail()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.tail.html)   | Shows the last 5 rows by default |
@@ -50,6 +52,7 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 | [df.fillna(x_mean, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
 | [df.corr()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
 
+### Selecting information from a Pandas DataFrame
 
 
 ***
