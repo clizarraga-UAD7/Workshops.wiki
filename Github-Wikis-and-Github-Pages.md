@@ -6,6 +6,16 @@
 
 ***
 
+### Learning goals
+
+* Identify the different options in Github for writing Documentation projects.
+* Recognize the different Markdown Languages used in each online documentation option.
+* Visualize the different available edition tools.
+* Construct a document in Github Wikis.
+* Use the Atom Editor in Github documents preparation.
+* Reproduce the process of preparation in Github Pages with the help of the Atom Editor + Github Desktop. 
+
+***
 
 [Github Pages](https://docs.github.com/en/pages) uses [Jekyll](https://www.markdownguide.org/tools/jekyll/) for generating [Markdown Language code](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that is later converted into HTML for creating static web pages. Markdown files end with the extension _.md_, like _Readme.md_. 
 
@@ -92,17 +102,40 @@ After the installations have been completed, we can start editing the Github Pag
 
 ### Basic Atom Commands Keys 
 
-Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html).
+Atom inherits many of the commands from the [Emacs Editor](https://ftp.gnu.org/old-gnu/Manuals/emacs-20.7/html_chapter/emacs_8.html) (Same short keys are included in the Github Markup Editor).
 
+<table>
+  <tr> 
+    <td>Ctrl-F</td>
+    <td>Move cursor Forward</td>
+  </tr>
+  <tr> 
+    <td>Ctrl-B</td>
+    <td>Move cursor Backward</td>
+  </tr>
+  <tr> 
+    <td>Ctrl-N</td>
+    <td>Move cursor to Next line</td>
+  </tr>
+  <tr> 
+    <td>Ctrl-P</td>
+    <td>Move cursor to Previous line</td>
+  </tr>
+  <tr> 
+    <td>Ctrl-E</td>
+    <td>Move cursor to End of Line</td>
+  </tr>
+  <tr> 
+    <td>Ctrl-A</td>
+    <td>Move cursor to Beginning of Line</td>
+  </tr>
+  <tr> 
+    <td>Ctrl-k</td>
+    <td>Send contents to memory buffer</td>
+  </tr>
+</table>
 
-| **Command** | **Action** | 
-| :___:       | :___       |
-| Ctrl-F      | Move cursor one character **Forward** |
-| Ctrl-B      | Move cursos one character **Backward** |
-| Ctrl-N      | Move cursos to the **Next** line |
-| Ctrl-P      | Move the cursos to the **Previous** line |
-| Ctrl-A      | Beginning of line                        |
-
+Explore the Atom Menu to see [all available accessibility key shortcuts ](https://atomtexteditor.com).
 
 ### Ready to publish
 After some edits and you are satisfied with edit changes, you can start synchronizing files in your local repository with the remote repository using Github Desktop.
@@ -112,14 +145,7 @@ After file synchronization, you can check the GitHub.io URL address correspondin
 ![Atom-Github](https://github.com/clizarraga-UAD7/Workshops/blob/main/GithubAtomEdition.png?raw=true)
 
 
-    
- 
-
-
-
- 
-
-
+***
 
 ### General References
 
@@ -130,12 +156,12 @@ After file synchronization, you can check the GitHub.io URL address correspondin
 * [Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax)
 * [Jekyll Markdown](https://www.markdownguide.org/tools/jekyll/)
 * [Atom Tutorial for Beginners](https://flight-manual.atom.io/getting-started/sections/atom-basics/)
-
+* [Lorem Ipsum Text Generator](https://www.lipsum.com)
 
 ***
 
 Created: 02/15/2022 (C. Lizarraga); 
-Last update: 02/15/2022 (C. Lizarraga)
+Last update: 02/20/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
