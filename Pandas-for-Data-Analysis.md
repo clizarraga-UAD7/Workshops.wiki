@@ -32,22 +32,22 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 | Function | Actions |
 | :-: | :-- |
-| df.head()   | Shows the first 5 rows by default. If you wish to print _n_ rows use df.head(n) |
-| df.tail()   | Shows the last 5 rows by default |
-| df.shape    | Prints the dataframe dimensions (rows, columns) |
-| df.info()   | Prints out dataframe information: number of rows, columns, names, data types, number of non null entries and more |
-| df.describe()  | Returns a statistical analysis of float variables |
-| df['categorical variable'].describe() | Describes how many they are and how many are different |
-| df['categorical variable'].value_counts().head(10)  | Counts the number of occurrences of each categorial variable and shows the first 10 |
-| df.columns |  Prints the names of the columns |
-| df.columns = ['col1','col2','col3'] | It names the columns according to list | 
-| df.rename(columns={'Old1' : 'New1', 'Old2' : 'New2'}, inplace=True) | Renames some of the columns |
-| df.drop_duplicates(inplace=True) | Eliminates repeated rows |
-| df.isnull().sum() | Returns the sum of missing values in each variable |
-| df.dropna() | Will eliminate rows having at least one null value |
-| df.dropna(axis=1) | Will eliminate columns having at least one null value |
-| df.mean() | Computes the arithmetic mean of the dataframe |
-| df.fillna(x_mean, inplace=True) |  Will replace missing values with given mean value |
+| [df.head()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.head.html)   | Shows the first 5 rows by default. If you wish to print _n_ rows use df.head(n) |
+| [df.tail()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.tail.html)   | Shows the last 5 rows by default |
+| [df.shape](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.shape.html)    | Prints the dataframe dimensions (rows, columns) |
+| [df.info()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.info.html)   | Prints out dataframe information: number of rows, columns, names, data types, number of non null entries and more |
+| [df.describe()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html)  | Returns a statistical analysis of float variables |
+| [df['categorical variable'].describe()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html) | Describes how many they are and how many are different |
+| [df['categorical variable'].value_counts().head(10)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.value_counts.html)  | Counts the number of occurrences of each categorial variable and shows the first 10 |
+| [df.columns](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) |  Prints the names of the columns |
+| [df.columns = ['col1','col2','col3']](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) | It names the columns according to list | 
+| [df.rename(columns={'Old1' : 'New1', 'Old2' : 'New2'}, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.rename.html) | Renames some of the columns |
+| [df.drop_duplicates(inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.drop_duplicates.html) | Eliminates repeated rows |
+| [df.isnull().sum()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.isnull.html) | Returns the sum of missing values in each variable |
+| [df.dropna()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate rows having at least one null value |
+| [df.dropna(axis=1)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate columns having at least one null value |
+| [df.mean()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.mean.html) | Computes the arithmetic mean of the dataframe |
+| [df.fillna(x_mean, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
 | [df.corr()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
 
 
