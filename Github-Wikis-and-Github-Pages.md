@@ -15,6 +15,8 @@
 * Use the Atom Editor in Github documents preparation.
 * Reproduce the process of preparation in Github Pages with the help of the Atom Editor + Github Desktop. 
 
+**Prerequisites:** [Introduction to Github Repositories](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
+
 ***
 
 [Github Pages](https://docs.github.com/en/pages) uses [Jekyll](https://www.markdownguide.org/tools/jekyll/) for generating [Markdown Language code](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) that is later converted into HTML for creating static web pages. Markdown files end with the extension _.md_, like _Readme.md_. 
