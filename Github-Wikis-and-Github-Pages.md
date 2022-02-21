@@ -77,7 +77,7 @@ But the editor does not exclude other [advanced markup functions](https://docs.g
 
 or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML), it can be inserted directly. 
 
-Github Wikis will allow you to build a rich documentation site, organized by sections within a document and laying out a structured collection of documents which makes it easy to navigate. 
+Github Wikis will allow you to build a rich documentation site, organized by sections within a document and laying out a structured collection of documents which makes them easy to navigate. 
 
 File organization, creation, edition, preview and saving is very straightforward. 
 
