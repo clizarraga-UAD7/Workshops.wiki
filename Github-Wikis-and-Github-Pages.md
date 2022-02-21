@@ -58,7 +58,39 @@ File edition, preview and saving is very straightforward.
 
 ## Github Pages 
 
-On the other hand, it is possible for a user to create a [Github Page](https://docs.github.com/en/pages), hosted on Github. Only one page is allowed per account, but there can be as many project pages, one per repository. There is a 1GB disk space limit per page. See [Github Pages Quick Start](https://docs.github.com/en/pages/quickstart), for instructions or select [Project Site in this Menu](https://pages.github.com) and follow the instructions.
+On the other hand, it is possible for a user to create a [Github Page](https://docs.github.com/en/pages), hosted on Github. Only one page is allowed per account, but there can be as many project pages, one per repository. There is a 1GB disk space limit per page. See [Github Pages Quick Start](https://docs.github.com/en/pages/quickstart), for instructions or select [Project Site in this Menu](https://pages.github.com) for a Repository and follow the instructions.
+
+A Github Page for a user account will have the URL: https://user.github.io. On the other hand a user Repository Project Site will have URL: https://user.github.io/repository_name.
+
+The above menu will ask you to select a web page theme from a menu (recommended). Any theme can later be enriched. The menu  
+
+And you are almost done, and ready for editing the content of either the _Readme.md_ file or an _index.md_ file.
+
+The following method and tips are suggested for editing the page content. 
+
+* First, clone the Github user/Repository web page on your local computer using Github Desktop.
+* Locate the markup file you will be editing, predefined by the selected theme.
+* I will assume it is inside the _/doc_ directory. 
+* Plan to create subdirectories below _/doc_ for auxiliary files like for example: images, data, pdf, ... that your project page will store, for a well structured repository. 
+* Create empty markup files from the terminal or editor that will be subpages part of your web page. For example: CV.md, Infrastructure.md, Experiments.md, ...
+
+Next, it is recommended to use a text editor for creating/editing the web page content.
+
+The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive, and has been created by Github.
+
+```mermaid
+Flowchart Atom;
+    A[Github Page]-->B[Github Desktop];
+    B--Synchronize-->C[Edit];
+    B--Synchronize-->D[Commit];
+    C---->E[Atom Edit];
+    D---->E[Atom Edit];
+```
+
+
+
+    
+ 
 
 
 
