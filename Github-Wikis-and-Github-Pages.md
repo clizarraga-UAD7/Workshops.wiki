@@ -44,6 +44,8 @@ Google Colab uses [marked.js](https://marked.js.org), similar but not quite iden
 
 RStudio files .Rmd are converted to Markdown via [knitr](https://yihui.org/knitr/), then [Pandoc](https://pandoc.org) translates the Markdown file .md into a desired output format. 
 
+***
+
 ### Github Wikis
 
 Every Repository created in Github includes a **Wiki Tab** for writing code/project documentation. It includes an Editor (**Write Tab**) with a basic set of most frequently used functions and a **Preview Tab** for monitoring formatted output.
@@ -68,7 +70,7 @@ or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs
 
 File edition, preview and saving is very straightforward. 
 
-## Github Pages 
+### Github Pages 
 
 On the other hand, it is possible for a user to create a [Github Page](https://docs.github.com/en/pages), hosted on Github. Only one page is allowed per account, but there can be as many project pages, one per repository. There is a 1GB disk space limit per page. See [Github Pages Quick Start](https://docs.github.com/en/pages/quickstart), for instructions or select [Project Site in this Menu](https://pages.github.com) for a Repository and follow the instructions.
 
@@ -87,6 +89,8 @@ The following method and tips are suggested for editing the page content.
 * **Create empty markup files** from the terminal or editor that will be subpages part of your web page. For example: CV.md, Infrastructure.md, Experiments.md, ... (it can be done later).
 
 Next, it is **recommended** to use a text editor for creating/editing the web page content.
+
+***
 
 ### Atom Editor 
 
