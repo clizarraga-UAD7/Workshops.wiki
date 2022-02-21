@@ -46,6 +46,10 @@ RStudio files .Rmd are converted to Markdown via [knitr](https://yihui.org/knitr
 
 ***
 
+**Exercise 1:** Please create a new Repository in Github.com for this Workshop. We will use it to replicate some of the activities shown here. 
+
+***
+
 ### Github Wikis
 
 Every Repository created in Github includes a **Wiki Tab** for writing code/project documentation. It includes an Editor (**Write Tab**) with a basic set of most frequently used functions and a **Preview Tab** for monitoring formatted output.
@@ -69,6 +73,8 @@ But the editor does not exclude other [advanced markup functions](https://docs.g
 or if you know [how to write HTML code](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML), it can be inserted directly. 
 
 File edition, preview and saving is very straightforward. 
+
+**Exercise 2:** As a proof of concept, please use the text generator [Lorem Ipsum Text Generator](https://www.lipsum.com) to help you fill in text in your Repository Wiki. 
 
 ### Github Pages 
 
@@ -94,7 +100,7 @@ Next, it is **recommended** to use a text editor for creating/editing the web pa
 
 ### Atom Editor 
 
-The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive, and has been created by Github, just like Github Desktop.
+The [Atom Editor](https://atom.io) is recommended to be used for this purpose, please download it on your local computer. Atom is a very customizable and intuitive editor part of the Github software tools ecosystem, just like Github Desktop.
 
 Once we have installed it, we need to [configure Atom for editing markdown files](https://www.portent.com/blog/content/atom-markdown.htm).  The following three packages need to be installed:
 
