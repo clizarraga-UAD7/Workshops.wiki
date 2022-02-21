@@ -30,7 +30,23 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
  **(Under construction)**
 
-## Basic operations on a Pandas DataFrame _df_. 
+The [Pandas Python Library](https://en.wikipedia.org/wiki/Pandas_(software)) was developed in 2008 by [Wes McKinney](https://en.wikipedia.org/wiki/Wes_McKinney), for performing data manipulation and analysis. Pandas uses data structures and functions for manipulating numerical tables and time series. 
+
+
+***What is a DataFrame?***. It is a two-dimensional, size-mutable, potentially heterogeneous tabular data.
+
+![dataframe](https://user-images.githubusercontent.com/97635720/155039557-4ab98001-917a-45ea-b74b-31c057a8a4d0.png)
+ 
+We will again use Google Colab where the Pandas is included in the available software libraries like [NumPy](https://en.wikipedia.org/wiki/NumPy) and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) used in the previous two weeks. 
+  
+
+
+
+
+
+
+
+#### Some basic operations on a Pandas DataFrame _df_. 
 
 | Function | Action |
 | :-: | :-- |
@@ -52,9 +68,31 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 | [df.fillna(x_mean, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
 | [df.corr()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
 
-### Selecting information from a Pandas DataFrame
+#### Selecting information from a Pandas DataFrame
 
+| Function | Action |
+| :-: | :-- |
+| df['B'] | Selects column 'B' | 
+| df\[ \['A','B'\] \] | Selects columns 'A' and 'B' |
+| df_new =  df\[ \['A','B'\] \] | Creates a new dataframe _df_new_ composed by two selected columns of _df_ |
+| df['C'] = df['A'] + df['B']  |  Creates a new column in _df_, being the sum of columns 'A' and 'B' |
+| df_copy = df.copy() | Creates a new dataframe copy of existing _df_ |   
+| df.drop('D', axis=1, inplace=True) | Eliminates column 'D' and redefines _df_ |   
+| df.loc['2'] | Returns _df_ row with index '2' |
+| df.loc['2','C'] | Returns the specific value of _df_, with index=2, and column='C' |
+| df.iloc[2] |  Returns row with index=2 | 
+| df.loc['2':'4'] | Returns rows with index '2','3', and '4' |
+| df.iloc[2:4] | Returns rows with index '2' and '3', excludes '4' |
+| df[df['B'] == 5.0]  | Selects rows where the condition _df['B']_ equals 5.0 |
+| df[(df['B'] == 5.0) & (df['D'] <= 2.0)]  | Selects rows that satisfy both conditions simultaneously | 
 
+The standard operators for comparing two values and conditional clauses. 
+
+| Operators |   |
+| --- | --- |
+| Comparison | '<', '<=', '==', '!=', '>=', '>' |
+| Conditional | & (and), \| (or) |   
+ 
 ***
 
 ## Pandas Cheat Sheets
