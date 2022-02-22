@@ -95,15 +95,29 @@ The standard operators for comparing two values and conditional clauses.
  
 ***
 
-## Pandas Cheat Sheets
+
+***
+
+## Available resources 
+
+### Datasets
+
+We list a small collection of repositories having available datasets for practicing data analysis.
+ 
+* [Google Dataset Search](https://datasetsearch.research.google.com)
+* [Kaggle](https://www.kaggle.com/datasets)
+* [Papers with Code](https://paperswithcode.com/datasets)
+* [University of California at Irvine](https://archive-beta.ics.uci.edu/ml/datasets)
+* [US Census Bureau](https://www.census.gov/data/datasets.html)
+* [US Data.Gov](https://www.data.gov)
+
+### Pandas Cheat Sheets
 
 * [Importing Data](https://datacamp-community-prod.s3.amazonaws.com/72e88aa1-b4f2-4658-9d86-15becf8263df)
 * [Pandas Basic](https://datacamp-community-prod.s3.amazonaws.com/f04456d7-8e61-482f-9cc9-da6f7f25fc9b)
 * [Data Wrangling](https://datacamp-community-prod.s3.amazonaws.com/d4efb29b-f9c6-4f1c-8c98-6f568d88b48f)
 
-***
-
-## General References.
+### General References.
 
 * [Pandas Tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
 * [Pandas Cookbook](https://pandas.pydata.org/pandas-docs/stable/user_guide/cookbook.html)
@@ -116,7 +130,7 @@ The standard operators for comparing two values and conditional clauses.
 
 
 Created: 01/30/2022 (C. Lizarraga); 
-Last update: 02/08/2022 (C. Lizarraga)
+Last update: 02/21/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
