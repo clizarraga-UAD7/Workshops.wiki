@@ -183,6 +183,8 @@ After file synchronization, you can check the GitHub.io URL address correspondin
 
 ***
 
+Please see the [Mockup Github Documentation Project Example](https://github.com/clizarraga-UAD7/ProjectX).
+
 ### Useful edition resources
 * [Lorem Ipsum - Text Generator](https://www.lipsum.com)
 * [Wikimedia Commons - CC Images](https://commons.wikimedia.org/wiki/Main_Page)
