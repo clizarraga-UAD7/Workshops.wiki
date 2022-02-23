@@ -29,7 +29,7 @@
 |2. [Data Analysis with Pandas](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis).| Feb. 22 |
 |  Pandas Discussion & Practice.       | Mar. 1 |
 | **No Session: Spring Break 2022**.                     | Mar. 5-13 |
-|3. Exploratory Data Analysis.          | Mar. 15 |
+|3. [Exploratory Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis).          | Mar. 15 |
  |  EDA Discussions & Practice.         | Mar. 22 |
 |4. Matplotlib and Seaborn Graphics.                | Mar. 29 |
 |   Matplotlib and Seaborn Discussion & Practice.   | Apr. 5 |
