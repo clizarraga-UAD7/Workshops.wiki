@@ -50,10 +50,10 @@ We will again use Google Colab where the Pandas is included in the available sof
 
 | Function | Action |
 | :-: | :-- |
-| [df.read_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html?highlight=read_csv) | Reads a CSV (comma separated values) file |
-| [df.read_excel(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_excel.html) | Read an Excel file |
+| [pd.read_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html?highlight=read_csv) | Reads a CSV (comma separated values) file |
+| [pd.read_excel(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_excel.html) | Read an Excel file |
 |    | [Reading other file formats](https://pandas.pydata.org/pandas-docs/stable/user_guide/io.html) | 
-| [df.to_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_csv.html?highlight=to_csv) | Write the dataframe to a file |
+| [pd.to_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_csv.html?highlight=to_csv) | Write the dataframe to a file |
 | [df.head()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.head.html)   | Shows the first 5 rows by default. If you wish to print _n_ rows use df.head(n) |
 | [df.tail()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.tail.html)   | Shows the last 5 rows by default |
 | [df.shape](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.shape.html)    | Prints the dataframe dimensions (rows, columns) |
