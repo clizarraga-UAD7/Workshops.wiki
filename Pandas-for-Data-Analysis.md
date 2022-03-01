@@ -99,7 +99,7 @@ The standard operators for comparing two values and conditional clauses.
  
 ***
 
-**Download Jupyter Notebook:** [Introduction to Pandas](https://github.com/clizarraga-UAD7/Notebooks/blob/main/PandasIntro.ipynb) 
+**Download Jupyter Notebook or open it in Google Colab:** [Introduction to Pandas](https://github.com/clizarraga-UAD7/Notebooks/blob/main/PandasIntro.ipynb) 
 
 ***
 
