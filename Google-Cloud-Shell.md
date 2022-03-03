@@ -45,18 +45,26 @@ The URL for launching a Google Cloud Shell is: https://shell.cloud.google.com
 
 Also, it is important that you read this [Basic Tutorial about Google Cloud Shell Setup](https://github.com/clizarraga-UAD7/Workshops/blob/main/Google_cloudshell_setup.pdf) by Dianne K. Patterson.
  
-
-
-
- 
 ***
 
+
+## UNIX Shell
 
 <img src="https://i.imgur.com/AXSgkHC.png" width="384" alt="Unix Shell">
 
 <a href="https://i.imgur.com/AXSgkHC.png">Open full image</a>
 
 
+
+
+***
+
+## Resources
+
+* [Introduction to HPC Workshop](https://ua-researchcomputing-hpc.github.io/Intro-to-HPC/). [Training Video. Chris Ready.](https://public.confluence.arizona.edu/download/attachments/86409282/IntroToHPC.mp4?version=1&modificationDate=1641485380000&api=v2) UofA Research Computing. 
+
+* [Neuro Imaging Workshop](https://bitbucket.org/dpat/neuro4rii/src/main/). Dianne K. Patterson, UofA
+ 
 
 
 
