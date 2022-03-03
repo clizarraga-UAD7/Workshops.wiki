@@ -32,11 +32,13 @@ We enlist some functions which are useful in a EDA. We will find some function p
 | :-: | :-- |
 | [df.columns](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.columns.html?highlight=columns#pandas.DataFrame.columns)  |  Prints column names of dataframe   |
 | [df.compare()](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.compare.html?highlight=compare#pandas.DataFrame.compare)    | Compare one dataframe with another and show differences    |
+| [df.dropna](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dropna.html?highlight=dropna#pandas.DataFrame.dropna) |   Removes row or column with missing values |
 | [df.head()](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html?highlight=head#pandas.DataFrame.head) | Prints first n=5 rows os a dataframe |
 |   [df.info()](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.info.html?highlight=info#pandas.DataFrame.info)  |   Print summary of dataframe  |
 |    [df.isnull().sum()](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isnull.html?highlight=isnull#pandas.DataFrame.isnull) |   Sums the number of missing data  |
 |  [df.shape](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html?highlight=shape#pandas.DataFrame.shape)   | Prints the dimensions of a dataframe (rows, columns)   |
 |  [df.types](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dtypes.html?highlight=dtypes#pandas.DataFrame.dtypes)   | Prints data types of each column    |  
+| [pd.Series.unique()](https://pandas.pydata.org/docs/reference/api/pandas.Series.unique.html?highlight=unique) | Returns unique values from the series |
 
 
 | Pandas Tools | Situations |
@@ -46,6 +48,11 @@ We enlist some functions which are useful in a EDA. We will find some function p
 | [Group by - split, apply, combine](https://pandas.pydata.org/pandas-docs/stable/user_guide/groupby.html) | Pandas objects can be split on any of their axes |
 
 
+*** 
+
+## General References
+
+* [Pandas Cookbook](https://pandas.pydata.org/docs/user_guide/cookbook.html?highlight=scaling)
 
 
 ***
