@@ -54,6 +54,9 @@ We enlist some functions which are useful in a EDA. We will find some function p
 | [Working with missing data](https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html) | Posible available options when missing data | 
 | [Group by - split, apply, combine](https://pandas.pydata.org/pandas-docs/stable/user_guide/groupby.html) | Pandas objects can be split on any of their axes |
 
+***
+
+Open or download the [Exploratory Data Analysis Jupyter Notebook](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysisExample.ipynb). 
 
 *** 
 
