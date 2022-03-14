@@ -28,6 +28,10 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 ***
 
+**Please see Slides:** [tinyurl.com/UAD7-PythonDataAnalysis](https://tinyurl.com/UAD7-PythonDataAnalysis)
+
+***
+
 The [Pandas Python Library](https://en.wikipedia.org/wiki/Pandas_(software)) was developed in 2008 by [Wes McKinney](https://en.wikipedia.org/wiki/Wes_McKinney), for performing data manipulation and analysis. Pandas uses data structures and functions for manipulating numerical tables and time series. 
 
 
