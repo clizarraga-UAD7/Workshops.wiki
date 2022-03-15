@@ -13,7 +13,6 @@
 * Visualize data distributions: bar charts, histograms, box plots.
 * Calculate and visualize correlations (relationships) between variables with the help of a heat map.
 
-
 ***
 
 ### What is Exploratory Data Analysis (EDA)?
@@ -22,7 +21,13 @@ Exploratory Data Analysis is a Statistics approach of analyzing data sets in ord
 
 [John W. Tukey](https://en.wikipedia.org/wiki/John_Tukey) wrote the book Exploratory Data Analysis in 1977, where he held that too much emphasis in statistics was placed on statistical hypothesis testing and more emphasis needed to be placed on using data to suggest hypotheses to test. Exploratory Data Analysis does not need any previous assumption on the statistical distribution of the underlying data.
 
-Tukey suggested computing the five number summary of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution. Turkey also gives a criteria for defining outlier data.1 
+Tukey suggested computing the five number summary of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution. 
+
+Turkey also gives a criteria for defining outlier data. If _Q<sub>1_, and _Q<sub>3_ are the first and third quartile positions, the interquartile range _IQR = Q<sub>3</sub> - Q<sub>1</sub>_ , then an outlier value will fall below  _Q<sub>1</sub> - 1.5 IQR_ or above _Q<sub>3</sub> + 1.5 IQR_.
+
+![Tuckey Outlier Criteria](https://phhp-faculty-cantrell.sites.medinfo.ufl.edu/files/2012/07/images-mod1-spread10.gif)
+
+(Image credit: [UF Biostatistics Open Learning Textbook, CC](https://bolt.mph.ufl.edu/6050-6052/unit-1/one-quantitative-variable-introduction/understanding-outliers/))
 
 ***
 
@@ -68,7 +73,7 @@ Open or download the [Exploratory Data Analysis Jupyter Notebook](https://github
 ***
 
 Created: 01/30/2022 (C. Lizarraga); 
-Last update: 03/11/2022 (C. Lizarraga)
+Last update: 03/15/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
