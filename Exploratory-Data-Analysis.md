@@ -64,6 +64,8 @@ We enlist some functions which are useful in a EDA. We will find some function p
 
 ## The Seaborn Visualization Library
 
+[**Please see Slides**](https://tinyurl.com/UAD7-EDA).
+
 The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based on the general visualization library [Matplotlib](https://matplotlib.org/stable/gallery/index). Seaborn makes visualization of a dataset statistical properties more easier to use.
 
 There are [several types of graphics that we can produce with Seaborn](https://seaborn.pydata.org/api.html), we will only show a small set of them, that can be used in performing an Exploratory Data Analysis.
