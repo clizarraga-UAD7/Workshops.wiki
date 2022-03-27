@@ -50,7 +50,7 @@ Also, it is important that you read this [Basic Tutorial about Google Cloud Shel
 
 ## UNIX Shell
 
-<img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/UNiXShell.png?raw=true" width="860" alt="Unix Shell">
+<img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/UNIXShell_image.png?raw=true" width="2000" alt="Unix Shell">
 
 
 
