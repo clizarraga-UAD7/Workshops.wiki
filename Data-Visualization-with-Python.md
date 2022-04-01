@@ -8,7 +8,7 @@
 
 ### Introduction
 
-There are many options for doing [Data Visualization](https://en.wikipedia.org/wiki/Data_visualization) in Python. The main visualization Library is [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib). 
+There are many options for doing [Data Visualization](https://en.wikipedia.org/wiki/Data_visualization) in Python. [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) visualization library is among the most widely used plotting library and first choice for many data scientists and machine learning researchers and practitioners.
 
 [Matplotlib](https://matplotlib.org/stable/gallery/index.html) includes the Pyplot module which provides a MATLAB-like interface. Matplotlib is designed to be as usable as [MATLAB](https://en.wikipedia.org/wiki/MATLAB), with the ability to use Python, and the advantage of being free and open-source.
 
