@@ -31,17 +31,17 @@
 | **No Session: Spring Break 2022**.                     | Mar. 5-13 |
 |3. [Exploratory Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis).          | Mar. 15 |
  |  EDA Discussions & Practice.         | Mar. 22 |
-|4. Matplotlib and Seaborn Graphics.                | Mar. 29 |
-|   Matplotlib and Seaborn Discussion & Practice.   | Apr. 5 |
-| 5. Introduction to Machine Learning.               | Apr. 12 |
- |  ML Intro Discussion & Practice.           | Apr. 19 |
-| 6. Machine Learning Modeling.            | Apr. 26 |
-| ML Modeling Discussion & Practice.   | May 3 |
+|4. Data Visualization with Pandas.                | Apr. 5 |
+|   Data Visualization with Pandas Discussion & Practice.   | Apr. 12 |
+| 5. Introduction to Machine Learning with Scikit-Learn.               | Apr. 19 |
+ |  Introduction to ML Discussion & Practice.           | Apr. 26 |
+| 6. Machine Learning Modeling.            | May 3 |
+| ML Modeling Discussion & Practice.   | May 10 |
 
 
 ***
 
-Last update: 02/14/2022 (C. Lizarraga)
+Last update: 03/31/2022 (C. Lizarraga)
 
 
  
