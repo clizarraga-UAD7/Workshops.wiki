@@ -67,6 +67,36 @@ Some basic Matplotlib Pyplot functions:
 
 ### Seaborn
 
+The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based on the general visualization library [Matplotlib](https://matplotlib.org/stable/gallery/index). Seaborn makes visualization of a dataset statistical properties more easier to use.
+
+There are [several types of graphics that we can produce with Seaborn](https://seaborn.pydata.org/api.html), we will only show a small set of them, that can be used in performing an Exploratory Data Analysis.
+
+| Function | Description |
+| :-:      | :--         |
+| **Relational Plots** |     |
+| [sns.scatterplot()](https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot) | Basic relational plot between variables |
+| [sns.lineplot()](https://seaborn.pydata.org/generated/seaborn.lineplot.html#seaborn.lineplot) | Plot lines between values |
+| **Distribution Plots** |  |
+|  [sns.histplot()](https://seaborn.pydata.org/generated/seaborn.histplot.html#seaborn.histplot) | Basic frequency distribution plot |
+|  [sns.kdeplot()](https://seaborn.pydata.org/generated/seaborn.kdeplot.html#seaborn.kdeplot) | The kernel density estimation plot |
+| **Categorical Plots** |  |
+|  [sns.stripplot()](https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot)| Basic distribution categorical plot |
+|  [sns.swarmplot](https://seaborn.pydata.org/generated/seaborn.swarmplot.html#seaborn.swarmplot) | Categorical plot without overlapping points |
+|  [sns.boxplot()](https://seaborn.pydata.org/generated/seaborn.boxplot.html#seaborn.boxplot) | Categorical box plots |
+|  [sns.violinplot()](https://seaborn.pydata.org/generated/seaborn.violinplot.html#seaborn.violinplot) | Categorical violin plots |
+|  [sns.boxenplot()](https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot) | Enhanced boxplot for larger datasets |
+|  [sns.pointplot()](https://seaborn.pydata.org/generated/seaborn.pointplot.html#seaborn.pointplot) | Point estimates and confidence intervals using scatter plot glyphs |
+|  [sns.barplot()](https://seaborn.pydata.org/generated/seaborn.barplot.html#seaborn.barplot) |  Point estimates and confidence intervals as rectangular bars |
+|  [sns.countplot()](https://seaborn.pydata.org/generated/seaborn.countplot.html#seaborn.countplot) |  Counts of observations in each categorical bin using bars |
+| **Regression Plots** | |
+| [sns.lmplot()](https://seaborn.pydata.org/generated/seaborn.lmplot.html#seaborn.lmplot) | Plot data and regression model fits | 
+| **Matrix Plots** | |
+| [sns.heatmap()](https://seaborn.pydata.org/generated/seaborn.heatmap.html#seaborn.heatmap) | Plot rectangular data as a color-encoded matrix |
+| **Multiplot grids** |  |
+| [sns.FacetGrid()](https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid) | Multi-plot grid for plotting conditional relationships |
+| [sns.pairplot()](https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot) | Plot pairwise relationships in a dataset |
+| [sns.joint.plot()](https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot) | Draw a plot of two variables with bivariate and univariate graphs |
+
 
 ***
 
