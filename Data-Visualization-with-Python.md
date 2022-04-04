@@ -77,7 +77,7 @@ Useful resources:
 * [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html)
 * [Seaborn Documentation](https://seaborn.pydata.org/api.html)
 
-To load Seaborn into our working memory, we 
+To load Seaborn into our working memory, we include the following command into the beginning of the code:
 
 **import seaborn as sns**<br>
 
