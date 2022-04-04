@@ -33,6 +33,8 @@ Useful resources:
 * [Matplotlib Examples](https://matplotlib.org/stable/gallery/index.html)
 * [Matplotlib Basics](https://matplotlib.org/stable/tutorials/introductory/usage.html)]
 * [Pyplot Tutorial](https://matplotlib.org/stable/tutorials/introductory/pyplot.html)
+* [Matplotlib documentation](https://matplotlib.org/stable/api/index.html)
+* [Matplotlib Pyplot Module documentation](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.html#module-matplotlib.pyplot)
 
 
 There are essentially two ways to use Matplotlib:
@@ -69,7 +71,17 @@ Some basic Matplotlib Pyplot functions:
 
 The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based on the general visualization library [Matplotlib](https://matplotlib.org/stable/gallery/index). Seaborn makes visualization of a dataset statistical properties more easier to use.
 
-There are [several types of graphics that we can produce with Seaborn](https://seaborn.pydata.org/api.html), we will only show a small set of them, that can be used in performing an Exploratory Data Analysis.
+Useful resources:
+
+* [Seaborn Examples](https://seaborn.pydata.org/examples/index.html)
+* [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html)
+* [Seaborn Documentation](https://seaborn.pydata.org/api.html)
+
+To load Seaborn into our working memory, we 
+
+**import seaborn as sns**<br>
+
+There are [several types of graphics that we can produce with Seaborn](https://seaborn.pydata.org/api.html), we will only show a small set of them.
 
 | Function | Description |
 | :-:      | :--         |
