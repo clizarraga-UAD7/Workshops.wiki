@@ -51,17 +51,22 @@ To load Matplotlib and Pyplot, we enter the following import commands in a code 
 Some basic Matplotlib Pyplot functions: 
 | Functions | Description |
 | :-: | :-- |
-| [plt.bar](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.bar.html) | Make a bar plot |
-| [plt.boxplot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.boxplot.html) | Draw a box and whisker plot |
-| [plt.hist](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hist.html) | Plot a histogram |
-| [plt.hlines](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hlines.html) | Plot horizontal lines |
-| [plt.plot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html) | Plotting _y vs. x_, as lines or markers |
-| [plt.savefig](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html) | Save a figure to a file |
+| **Relational Plots** |  |
 | [plt.scatter](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.scatter.html) | Plotting  _y vs. x_ as scatter plot with varying markers size/color. |
-| [plt.subplots](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html) | Creates a figure and a set of subplots |
-| [plt.violinplot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.violinplot.html) | Make a violinplot |
+| [plt.plot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html) | Plotting _y vs. x_, as lines or markers |
+| [plt.hlines](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hlines.html) | Plot horizontal lines |
 | [plt.vlines](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.vlines.html) | Plot vertical lines |
-
+| **Distribution Plot** |   |
+| [plt.hist](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hist.html) | Plot a histogram |
+| [pd.df.plot.kde](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.kde.html) | Generate Kernel Density Estimate plot using Gaussian kernels. |
+| **Categorical Plots** |   |
+| [plt.boxplot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.boxplot.html) | Draw a box and whisker plot |
+| [plt.bar](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.bar.html) | Make a bar plot |
+| [plt.violinplot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.violinplot.html) | Make a violinplot |
+| **Regression Plots** |   |
+| **Matrix Plots**  |   |
+| **Multiplot Grids** |    |
+| [plt.subplots](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html) | Creates a figure and a set of subplots |
 
 [See Pyplot full list of functions](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.html).
 
@@ -107,8 +112,9 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 | **Multiplot grids** |  |
 | [sns.FacetGrid()](https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid) | Multi-plot grid for plotting conditional relationships |
 | [sns.pairplot()](https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot) | Plot pairwise relationships in a dataset |
-| [sns.joint.plot()](https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot) | Draw a plot of two variables with bivariate and univariate graphs |
+| [sns.jointplot()](https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot) | Draw a plot of two variables with bivariate and univariate graphs |
 
+[More information about Seaborn functions](https://seaborn.pydata.org/api.html)
 
 ***
 
