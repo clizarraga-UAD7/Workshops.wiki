@@ -25,6 +25,43 @@ Among all visualization libraries for Python, we enlist some of the most popular
 
 ### Matplotlib
 
+<img src="https://raw.githubusercontent.com/clizarraga-UAD7/ProjectX/main/Images/anatomy.webp" width="840">
+
+**Anatomy of a Matplotlib figure.** (Image credit Matplotlib.org)
+
+Useful resources: 
+* [Matplotlib Examples](https://matplotlib.org/stable/gallery/index.html)
+* [Matplotlib Basics](https://matplotlib.org/stable/tutorials/introductory/usage.html)]
+* [Pyplot Tutorial](https://matplotlib.org/stable/tutorials/introductory/pyplot.html)
+
+
+There are essentially two ways to use Matplotlib:
+
+* Explicitly create _Figures_ and _Axes_, and call methods on them (the "object-oriented (OO) style").
+* Rely on _pyplot_ to automatically create and manage the _Figures_ and _Axes_, and use _pyplot_ functions for plotting.
+
+To load Matplotlib and Pyplot, we enter the following import commands in a code cell:
+
+**import numpy as np**<br>
+**import matplotlib as mpl**<br>
+**import matplotlib.pyplot as plt** 
+
+Some basic Matplotlib Pyplot functions: 
+| Functions | Description |
+| :-: | :-- |
+| [plt.bar](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.bar.html) | Make a bar plot |
+| [plt.boxplot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.boxplot.html) | Draw a box and whisker plot |
+| [plt.hist](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hist.html) | Plot a histogram |
+| [plt.hlines](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hlines.html) | Plot horizontal lines |
+| [plt.plot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html) | Plotting _y vs. x_, as lines or markers |
+| [plt.savefig](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html) | Save a figure to a file |
+| [plt.scatter](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.scatter.html) | Plotting  _y vs. x_ as scatter plot with varying markers size/color. |
+| [plt.subplots](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html) | Creates a figure and a set of subplots |
+| [plt.violinplot](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.violinplot.html) | Make a violinplot |
+| [plt.vlines](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.vlines.html) | Plot vertical lines |
+
+
+[See Pyplot full list of functions](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.html).
 
 ***
 
