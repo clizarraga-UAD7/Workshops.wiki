@@ -170,8 +170,8 @@ Please explore the possible text editors included in your system:
 
 ***
 
-Created: 02/24/2022, C. Lizarraga
-Updated: 03/27/2022, C. Lizarraga
+Created: 02/24/2022 (C. Lizárraga); 
+Updated: 03/27/2022 (C. Lizárraga).
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
