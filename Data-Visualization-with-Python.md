@@ -67,6 +67,7 @@ Useful resources:
 * [Pyplot Tutorial](https://matplotlib.org/stable/tutorials/introductory/pyplot.html)
 * [Matplotlib documentation](https://matplotlib.org/stable/api/index.html)
 * [Matplotlib Pyplot Module documentation](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.html#module-matplotlib.pyplot)
+* [Matplotlib Cheat Sheets](https://matplotlib.org/cheatsheets/)
 
 
 There are essentially two ways to use Matplotlib:
@@ -117,6 +118,8 @@ Useful resources:
 * [Seaborn Examples](https://seaborn.pydata.org/examples/index.html)
 * [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html)
 * [Seaborn Documentation](https://seaborn.pydata.org/api.html)
+* [Seaborn Cheat Sheet - Kaggle](https://www.kaggle.com/code/nageshsingh/cheat-sheet-seaborn-charts/notebook)
+* [Seaborn Cheat Sheet](http://datacamp-community-prod.s3.amazonaws.com/263130e2-2c92-4348-a356-9ed9b5034247)
 
 To load Seaborn into our working memory, we include the following command into the beginning of the code:
 
