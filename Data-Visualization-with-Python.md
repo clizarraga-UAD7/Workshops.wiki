@@ -23,6 +23,27 @@ Among all visualization libraries for Python, we enlist some of the most popular
 
 ***
 
+### Pandas Plot
+
+Pandas does include some basic plot functions for analyzing a dataframe. So far we may have come across some basic Pandas plot functions: 
+| Functions | Description |
+| :-: | :-- |
+| **Relational Plots** |  |
+| [pd.df.plot.line](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.line.html) | Simple (x,y) plot  |
+| [pd.df.plot.scatter()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.scatter.html) | Plotting  _y vs. x_ as scatter plot  |
+| **Distribution Plot** |   |
+| [pd.df.plot.hist()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.hist.html) | Plot a histogram |
+| [pd.df.hist() |   |
+| [pd.df.plot.kde()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.kde.html) | Generate Kernel Density Estimate plot using Gaussian kernels. |
+| [pd.df.plot.hexbin()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.hexbin.html#) | Hexagonal bin distribution plot |
+| **Categorical Plots** |   |
+| [pd.df.plot.box](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.box.html) | Draw a box and whisker plot |
+| [pd.df.boxplot()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.boxplot.html) |   |
+| [pd.plotting.boxplot()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.plotting.boxplot.html) |  |
+| [pd.df.plot.bar()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.bar.html) | Make a bar plot |
+| **Multiplot Grids** |    |
+| [pd.plotting.scatter_matrix](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.plotting.scatter_matrix.html) | A matrix of scatter plots |
+
 ### Matplotlib
 
 <img src="https://raw.githubusercontent.com/clizarraga-UAD7/ProjectX/main/Images/anatomy.webp" width="840">
@@ -69,8 +90,6 @@ Some basic Matplotlib Pyplot functions:
 | [plt.bar()](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.bar.html) | Make a bar plot |
 | [pd.df.plot.bar()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.bar.html) | |
 | [plt.violinplot()](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.violinplot.html) | Make a violinplot |
-| **Regression Plots** |   |
-| **Matrix Plots**  |   |
 | **Multiplot Grids** |    |
 | [plt.subplots()](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html) | Creates a figure and a set of subplots |
 
