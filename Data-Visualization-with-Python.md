@@ -203,6 +203,10 @@ Plotnine has several plotting functions, we will only mention some.
 
 ***
 
+[**Jupyter Notebook related with this workshop**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python.ipynb)  
+
+***
+
 ### General References
 
 * [Altair documentation](https://altair-viz.github.io/user_guide/API.html)
