@@ -25,7 +25,14 @@ Among all visualization libraries for Python, we enlist some of the most popular
 
 ### Pandas Plot
 
-Pandas does include some basic plot functions for analyzing a dataframe. So far we may have come across some basic Pandas plot functions: 
+Pandas does include a set of basic plot functions for analyzing a dataframe. We will show more options to supplement our graphics, 
+
+Please remember that, we need to load the Pandas Library before using it by including the command in a code cell:
+
+**import pandas as pd**<br>
+
+So far we may have come across some of these: 
+
 | Functions | Description |
 | :-: | :-- |
 | **Relational Plots** |  |
@@ -43,6 +50,10 @@ Pandas does include some basic plot functions for analyzing a dataframe. So far 
 | [pd.df.plot.bar()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.bar.html) | Make a bar plot |
 | **Multiplot Grids** |    |
 | [pd.plotting.scatter_matrix](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.plotting.scatter_matrix.html) | A matrix of scatter plots |
+
+[Please see more plotting information with Pandas](https://pandas.pydata.org/pandas-docs/stable/reference/plotting.html)
+ 
+***
 
 ### Matplotlib
 
@@ -147,6 +158,46 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 
 The Plotnine library 
 
+[Plotnine](https://plotnine.readthedocs.io/en/stable/gallery.html) is a Python data visualizations library that mimics the [ggplot2](https://ggplot2.tidyverse.org) library of R programming. It was designed to keep R programming users in mind to let them use the same interface to develop charts in Python. The ggplot2 is based on the concept of grammar of graphics.
+
+Useful resources:
+
+* [Plotnine Gallery](https://plotnine.readthedocs.io/en/stable/gallery.html)
+* [Plotnine Tutorials](https://plotnine.readthedocs.io/en/stable/tutorials.html)
+* [Plotnine documentation](https://plotnine.readthedocs.io/en/stable/api.html)
+* [Ggplot2 Cheat Sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization-2.1.pdf)
+
+
+To load the Plotnine library to the working memory environment, insert the following command in a code cell. 
+
+**import plotting as p9**<br>
+
+Plotnine has several plotting functions, we will only mention some.
+
+
+| Function | Description |
+| :-:      | :--         |
+| **Relational Plots** |     |
+| [p9.geoms.geom_jitter()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_jitter.html#plotnine.geoms.geom_jitter) | Scatter plot with points jittered to reduce overplotting |
+| [p9.geoms.geom_point()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_point.html#plotnine.geoms.geom_point) | Plot points (Scatter plot) |
+| [p9.geoms.geom_line()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_line.html#plotnine.geoms.geom_line) | Connected points |
+| [p9.geoms.geom_hline()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_hline.html#plotnine.geoms.geom_hline) | Horizontal line |
+| [p9.geoms.geom_vline()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_vline.html#plotnine.geoms.geom_vline) | Vertical line |
+| **Distribution Plots** |  |
+| [p9.geoms.geom_histogram()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_histogram.html#plotnine.geoms.geom_histogram) | Histogram |
+| [p9.geoms.geom_density()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_density.html#plotnine.geoms.geom_density) | Smooth density estimate | 
+| **Categorical Plots** |  |
+| [p9.geoms.geom_boxplot()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_boxplot.html#plotnine.geoms.geom_boxplot) |  Box and whiskers plot | 
+| [p9.geoms.geom_violin()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_violin.html#plotnine.geoms.geom_violin) | Violin plot |
+| [p9.geoms.geom_bar()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_bar.html#plotnine.geoms.geom_bar) | Bar plot |
+| [p9.geoms.geom_col()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_col.html#plotnine.geoms.geom_col) | Bar plot based on the x-axis |
+| **Matrix Plots** | |
+| [p9.geoms.geom_bin2d()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.geoms.geom_bin2d.html#plotnine.geoms.geom_bin2d) | 2D-bins counts Heatmap |
+| **Multiplot grids** |  |
+| [p9.facets.facet_grid()](https://plotnine.readthedocs.io/en/stable/generated/plotnine.facets.facet_grid.html#plotnine.facets.facet_grid) | Wrap 1D Panels onto 2D surface  |
+
+[More information about Plotnine functions](https://plotnine.readthedocs.io/en/stable/api.html#).
+
 ***
 
 ### General References
@@ -158,4 +209,15 @@ The Plotnine library
 * [Plotly Documentation](https://plotly.com/python-api-reference/)
 * [Plotnine documentation](https://plotnine.readthedocs.io/en/stable/api.html)
 * [Seaborn Documentation](https://seaborn.pydata.org/api.html) 
+
+***
+
+Created: 04/04/2022 (C. Lizárraga);
+Last Update: 04/04/2022 (C. Lizárraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+
+<img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
 
