@@ -23,6 +23,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ## R 
 
 * [RStudio](https://github.com/heidiesteiner/intro_rstudio)
+* [R Markdown for Reproducible Reports](https://arizona.app.box.com/s/pcva5iy7gsc6vg25qhg0is2wdsb1tcyg/file/942796199449). 
 
 ***
 
@@ -38,7 +39,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 03/31/2022 (C. Lizarraga)
+Last update: 04/09/2022 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
