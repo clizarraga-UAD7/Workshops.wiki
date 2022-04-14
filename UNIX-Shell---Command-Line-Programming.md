@@ -58,8 +58,43 @@ The Shell includes at least the following tools for text processing:
 
 In this tutorial we will focus on: _grep, sed_ and _AWK_ only.
 
+*** 
+
+For this purpose, we will download a free text file from the [Gutenberg Project](https://www.gutenberg.org/ebooks/11):[Alice’s Adventures in Wonderland](https://www.gutenberg.org/files/11/11-0.txt), by Lewis Carroll. 
+
+*** 
+
+#### Grep (global search for regular expression and print out)
+
+The grep filter searches file contents for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched is referred to as the _regular expression_ (grep stands for global search for regular expression and print out). 
+
+[**man grep**](https://www.linuxcommand.org/lc3_man_pages/grep1.html)
+```
+ Syntax: 
+ grep [options] pattern [files]
+ 
+ Options Description <br>
+ -c : This prints only a count of the lines that match a pattern. <br>
+ -h : Display the matched lines, but do not display the filenames. <br>
+ -i : Ignores, case for matching. <br>
+ -l : Displays list of a filenames only. <br>
+ -n : Display the matched lines and their line numbers. <br>
+ -v : This prints out all the lines that do not matches the pattern. <br>
+ -e exp : Specifies expression with this option. Can use multiple times. <br>
+ -f file : Takes patterns from file, one per line. <br>
+ -E : Treats pattern as an extended regular expression (ERE) <br>
+ -w : Match whole word. <br>
+ -o : Print only the matched parts of a matching line, <br>
+      with each such part on a separate output line.<br>
+
+ -A n : Prints searched line and nlines after the result. <br>
+ -B n : Prints searched line and n line before the result. <br>
+ -C n : Prints searched line and n lines after before the result. <br>
+```
 
 
+Text here
+ 
 ***
 
 
