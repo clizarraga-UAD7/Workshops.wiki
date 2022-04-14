@@ -29,10 +29,11 @@ For completeness we [summarize these commands](https://ccrma.stanford.edu/guides
 
 | Command | Action |
 | :--     | :--    |
+| **Positioning** |   | 
 | **Ctrl+f**  | Moves the cursor one character **forward** |
-| **ESC, f    | Moves the cursor one word **Forward** |
+| **ESC, f**    | Moves the cursor one word **Forward** |
 | **Ctrl+b**  | Moves the cursor one character **backward** |
-| **ESC, b    | Moves the cursor one word **Backward** |
+| **ESC, b**    | Moves the cursor one word **Backward** |
 | **Ctrl+a**  | Moves the cursor to the **beginning of line** |
 | **Ctrl+e**  | Moves the cursor to the **end of line** |
 | **Ctrl+p**  | Moves the cursor to the **previous line** in commands history|
@@ -47,7 +48,15 @@ Also, take advantage of the word completion capability offered by the Shell, for
 
 ***
 
+### Text processing in the Shell
 
+The Shell includes at least the following tools for text processing:
+* [grep](https://en.wikipedia.org/wiki/Grep). A command-line utility for searching plain data texts for [regular expressions](https://en.wikipedia.org/wiki/Regular_expression)
+* [sed](https://en.wikipedia.org/wiki/Sed). It is a stream editor command-line tool, that parses and transforms text.  
+* [AWK](https://en.wikipedia.org/wiki/AWK). Is a programming language for text processing and data extraction. 
+* [Perl](https://en.wikipedia.org/wiki/Perl). Is a general-purpose UNIX [scripting language](https://en.wikipedia.org/wiki/Scripting_language) for making reporting easier. 
+
+In this tutorial we will focus on: _grep, sed_ and _AWK_ only.
 
 
 
