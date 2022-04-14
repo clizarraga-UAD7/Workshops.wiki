@@ -121,9 +121,14 @@ We list a small collection of repositories having available datasets for practic
 
 ### Pandas Cheat Sheets
 
-* [Importing Data](https://datacamp-community-prod.s3.amazonaws.com/72e88aa1-b4f2-4658-9d86-15becf8263df)
+* [Pandas Cheat Sheet](https://www.dataquest.io/blog/pandas-cheat-sheet/)
 * [Pandas Basic](https://datacamp-community-prod.s3.amazonaws.com/f04456d7-8e61-482f-9cc9-da6f7f25fc9b)
-* [Data Wrangling](https://datacamp-community-prod.s3.amazonaws.com/d4efb29b-f9c6-4f1c-8c98-6f568d88b48f)
+* [Data Wrangling 1](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf) 
+* [Data Wrangling 2](https://datacamp-community-prod.s3.amazonaws.com/d4efb29b-f9c6-4f1c-8c98-6f568d88b48f)
+* [Importing Data](https://datacamp-community-prod.s3.amazonaws.com/72e88aa1-b4f2-4658-9d86-15becf8263df)
+
+
+
 
 ### General References.
 
