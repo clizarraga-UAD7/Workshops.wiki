@@ -66,35 +66,77 @@ For this purpose, we will download a free text file from the [Gutenberg Project]
 
 #### Grep (global search for regular expression and print out)
 
-The grep filter searches file contents for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched is referred to as the _regular expression_ (grep stands for global search for regular expression and print out). 
+The _grep_ filter searches file contents for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched is referred to as the _regular expression_. 
 
-[**man grep**](https://www.linuxcommand.org/lc3_man_pages/grep1.html)
+We can check the Man Pages: [**man grep**](https://www.linuxcommand.org/lc3_man_pages/grep1.html)
 ```
  Syntax: 
  grep [options] pattern [files]
  
- Options Description <br>
- -c : This prints only a count of the lines that match a pattern. <br>
- -h : Display the matched lines, but do not display the filenames. <br>
- -i : Ignores, case for matching. <br>
- -l : Displays list of a filenames only. <br>
- -n : Display the matched lines and their line numbers. <br>
- -v : This prints out all the lines that do not matches the pattern. <br>
- -e exp : Specifies expression with this option. Can use multiple times. <br>
- -f file : Takes patterns from file, one per line. <br>
- -E : Treats pattern as an extended regular expression (ERE) <br>
- -w : Match whole word. <br>
- -o : Print only the matched parts of a matching line, <br>
-      with each such part on a separate output line.<br>
+ Options Description: 
+ -c : This prints only a count of the lines that match a pattern. 
+ -h : Display the matched lines, but do not display the filenames. 
+ -i : Ignores, case for matching. 
+ -l : Displays list of a filenames only. 
+ -n : Display the matched lines and their line numbers. 
+ -v : This prints out all the lines that do not matches the pattern. 
+ -e exp : Specifies expression with this option. Can use multiple times. 
+ -f file : Takes patterns from file, one per line. 
+ -E : Treats pattern as an extended regular expression (ERE) 
+ -w : Match whole word. 
+ -o : Print only the matched parts of a matching line, 
+      with each such part on a separate output line.
 
- -A n : Prints searched line and nlines after the result. <br>
- -B n : Prints searched line and n line before the result. <br>
- -C n : Prints searched line and n lines after before the result. <br>
+ -A n : Prints searched line and nlines after the result. 
+ -B n : Prints searched line and n line before the result. 
+ -C n : Prints searched line and n lines after before the result. 
+
 ```
 
+##### Learning common regex metacharacters
 
-Text here
- 
+
+Square brackets can be used to define a list or range of characters to be found. So:
+
+`[ABC]` matches A or B or C.<br>
+`[A-Z]` matches any upper case letter. <br>
+`[A-Za-z]` matches any upper or lower case letter. <br>
+`[A-Za-z0-9]` matches any upper or lower case letter or any digit. <br>
+
+Then there are:
+
+`.` matches any character. <br>
+`\d` matches any single digit. <br>
+`\w` matches any part of word character (equivalent to `[A-Za-z0-9]`). <br>
+`\s` matches any space, tab, or newline. <br>
+`\` used to escape the following character when that character is a special character. So, for example, a regular expression that found `.com` would be `\.com` because `.` is a special character that matches any character. <br>
+`^` is an “anchor” which asserts the position at the start of the line. So what you put after the caret will only match if they are the first characters of a line. The caret is also known as a circumflex. <br>
+`$` is an “anchor” which asserts the position at the end of the line. So what you put before it will only match if they are the last characters of a line. <br>
+`\b` asserts that the pattern must match at a word boundary. Putting this either side of a word stops the regular expression matching longer variants of words. So:
+- the regular expression `mark` will match not only _mark_ but also find _marking_, _market_, _unremarkable_, and so on. <br>
+- the regular expression `\bword` will match _word_, _wordless_, and _wordlessly_.
+- the regular expression `comb\b` will match _comb_ and _honeycomb_ but not _combine_.
+- the regular expression `\brespect\b` will match _respect_ but not _respectable_ or _disrespectful_.
+
+Other useful special characters are:
+
+`*` matches the preceding element zero or more times. For example, `ab*c` matches _ac_, _abc_, _abbbc_, etc. <br>
+`+` matches the preceding element one or more times. For example, `ab+c` matches _abc_, _abbbc_ but not _ac_. <br>
+`?` matches when the preceding character appears zero or one time. <br>
+`{VALUE}` matches the preceding character the number of times defined by VALUE; ranges, say, 1-6, can be specified with the syntax `{VALUE,VALUE}`, e.g. `\d{1,9}` will match any number between one and nine digits in length. <br>
+`|` means or. <br>
+`/i` renders an expression case-insensitive (equivalent to `[A-Za-z]`).<br>
+
+***
+
+### Sed (stream editor). 
+
+The _sed_ command in UNIX stands for stream editor and it can perform many functions on file like searching, find and replace, insertion or deletion. 
+
+We can check the Man Pages: [**man sed**](https://www.linuxcommand.org/lc3_man_pages/sed1.html)
+
+
+
 ***
 
 
