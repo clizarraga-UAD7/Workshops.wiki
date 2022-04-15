@@ -64,9 +64,17 @@ For this purpose, we will download a free text file from the [Gutenberg Project]
 
 *** 
 
-#### Grep (global search for regular expression and print out)
+#### Pipes and redirecting output
 
-The _grep_ filter searches file contents for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched is referred to as the _regular expression_. 
+| Command | Action  |
+| :--     | :--     |
+| cat file | less   |
+
+***
+
+#### Grep - print lines that match patterns 
+
+The _grep_ filter searches file contents for a particular pattern of characters, and displays all lines that contain that pattern. The pattern that is searched is referred to as the _regular expression_. (grep = "global search for regular expression and print out")
 
 We can check the Man Pages: [**man grep**](https://www.linuxcommand.org/lc3_man_pages/grep1.html)
 ```
@@ -135,7 +143,14 @@ The _sed_ command in UNIX stands for stream editor and it can perform many funct
 
 We can check the Man Pages: [**man sed**](https://www.linuxcommand.org/lc3_man_pages/sed1.html)
 
+***
 
+### References
+
+* [man grep](https://www.linuxcommand.org/lc3_man_pages/grep1.html)
+
+* [16 grep Command Examples to Help You in Real-World](https://geekflare.com/grep-command-examples/). Abhishek Nair. GeekFlare.com.
+* [How to Use the grep Command on Linux](https://www.howtogeek.com/496056/how-to-use-the-grep-command-on-linux/). Dave McKay. HowToGeek.com. 
 
 ***
 
