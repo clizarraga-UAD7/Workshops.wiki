@@ -188,13 +188,13 @@ Other useful special characters are:
 
 
 | Examples | Description |
-| :--      |             |
+| :--      | :--            |
 | `grep -i Raven TheRaven.txt` | Print lines having the string `Raven` ignoring case  |
 | `grep -n '^The' TheRaven.txt`| Print line number and lines beginning with `The`  |
-| `grep 'en!$' TheRaven.txt | Print lines ending with `en!` |
-| `grep -in '\bsmil' TheRaven.txt` | Print the line number and line starting with word 'smil' | 
-| `grep '\bthe\b' TheRaven.txt \| wc | Count the number of lines that include the word ' the ' |
-| `grep 'ing\b' TheRaven.txt \| wc | Count the number of lines that include a word ending with 'ing' |
+| `grep 'en!$' TheRaven.txt` | Print lines ending with `en!` |
+| `grep -in '\bsmil' TheRaven.txt` | Print the line number and line starting with word `smil` | 
+| `grep '\bthe\b' TheRaven.txt \| wc` | Count the number of lines that include the word ` the ` |
+| `grep 'ing\b' TheRaven.txt \| wc` | Count the number of lines that include a word ending with `ing` |
 
  
 
