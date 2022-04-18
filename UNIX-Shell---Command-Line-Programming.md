@@ -79,9 +79,6 @@ For this purpose, we will download a free text file from the [Gutenberg Project]
 
 *** 
 
-
-***
-
 #### Cut - A command-line utility for extracting sections of a line.
 
 Reading the [Man Pages](https://www.linuxcommand.org/lc3_man_pages/man1.html): : [`man cut`](https://www.linuxcommand.org/lc3_man_pages/cut1.html)
