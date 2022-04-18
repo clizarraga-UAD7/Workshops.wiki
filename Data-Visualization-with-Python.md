@@ -16,10 +16,21 @@ Among all visualization libraries for Python, we enlist some of the most popular
 
 * [**Altair**](https://altair-viz.github.io). Altair is a declarative statistical visualization library for Python, based on [Vega](https://vega.github.io/vega/) and [Vega-Lite](https://vega.github.io/vega-lite/). 
 * [**Bokeh**](https://bokeh.org). Bokeh is a Python library for creating interactive visualizations for modern web browsers.
+* [**Ggplot**](https://github.com/yhat/ggpy). Ggplot is a Python implementation of the grammar of graphics Ggplot2. It is not necessary a feature by feature, but have some overlap.  
 * [**Matplotlib**](https://matplotlib.org/stable/index.html). Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.
 * [**Plotly**](https://plotly.com/python/). Plotly's Python graphing library makes interactive, publication-quality graphs.
 * [**Plotnine**](https://plotnine.readthedocs.io/en/stable/index.html). plotnine is an implementation of a grammar of graphics in Python, it is based on [ggplot2](https://ggplot2.tidyverse.org) used in R programming language.
 * [**Seaborn**](https://seaborn.pydata.org). Seaborn is a Python data visualization library based on Matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
+
+***
+
+### Matplotlib Color Tables and Color Maps
+
+Matplotlib comes with a series of [color tables](https://matplotlib.org/stable/gallery/color/named_colors.html) and [colormap options](https://matplotlib.org/stable/tutorials/colors/colormaps.html). You can try different options and select one that suits your needs. 
+
+You can also use different online color map tools, like [Colorbrewer2.org](https://colorbrewer2.org/) to guide you in selecting a color map.
+
+You could also enhance your plots by adding different line types, data markers or shapes.
 
 ***
 
