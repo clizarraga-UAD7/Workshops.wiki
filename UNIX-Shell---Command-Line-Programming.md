@@ -190,13 +190,14 @@ Other useful special characters are:
 | Examples | Description |
 | :--      | :--            |
 | `grep -i Raven TheRaven.txt` | Print lines having the string `Raven` ignoring case  |
+| `grep -ivc Raven TheRaven.txt`| Find the lines not containing the string `Raven` ignoring case and count lines, words and characters  |
 | `grep -n '^The' TheRaven.txt`| Print line number and lines beginning with `The`  |
 | `grep 'en!$' TheRaven.txt` | Print lines ending with `en!` |
 | `grep -in '\bsmil' TheRaven.txt` | Print the line number and line starting with word `smil` | 
-| `grep '\bthe\b' TheRaven.txt \| wc` | Count the number of lines that include the word ` the ` |
-| `grep 'ing\b' TheRaven.txt \| wc` | Count the number of lines that include a word ending with `ing` |
+| `grep -c '\bthe\b' TheRaven.txt` | Count the number of lines that include the word ` the ` |
+| `grep -c 'ing\b' TheRaven.txt` | Count the number of lines that include a word ending with `ing` |
+| `grep -E -w -i 'Raven|night' TheRaven.txt`| Does a multiple search for lines that contain the word _Raven_ and _night_ |
 
- 
 
 ***
 
@@ -206,6 +207,52 @@ The `sed` command in UNIX stands for stream editor and it can perform many funct
 
 We can check the [Man Pages](https://www.linuxcommand.org/lc3_man_pages/man1.html): [`man sed`](https://www.linuxcommand.org/lc3_man_pages/sed1.html)
 
+```
+Syntax:
+sed OPTIONS... [SCRIPT] [INPUTFILE...] 
+
+-n, --quiet, --silent. Suppress automatic printing of pattern space
+-e script, --expression=script. Add the script to the commands to be executed
+-f script-file, --file=script-file. Add the contents of script-file to the commands to be executed
+--follow-symlinks. Follow symlinks when processing in place
+-i[SUFFIX], --in-place[=SUFFIX]. Edit files in place (makes backup if extension supplied)
+-l N, --line-length=N. Specify the desired line-wrap length for the `l' command
+--posix. Disable all GNU extensions.
+-r, --regexp-extended. Use extended regular expressions in the script.
+-s, --separate. Consider files as separate rather than as a single continuous long stream.
+-u, --unbuffered. Load minimal amounts of data from the input files and flush the output buffers more often
+
+```
+
+If no `-e`, `--expression`, `-f`, or `--file` option is given, then the first non-option argument is taken as the sed script to interpret.  All remaining arguments are names  of  input  files;  if  no  input  files  are specified, then the standard input is read.
+
+
+| Examples | Description |
+| :--      | :--         |
+|  `sed -n 's/raven/omen/' TheRaven.txt` | Substitute the first occurrence of word _raven_ with _omen_. |
+|  | `-n`suppresses printing lines that do not match  | 
+| `sed -n 's/floor/ground/gp' TheRaven.txt` | Do a global substitute of word _floor_ with _ground_ |
+| `sed -n 's/[Ff]loor/ground/gp' TheRaven.txt` | Do a global substitute of word _Floor_ or _floor_ with _ground_ |
+| `sed -n 's/floor/ground/gip' TheRaven.txt` | Do a global case insensitive substitute of word _floor_ with _ground_  | 
+| `sed -n 's/floor/ground/gip;s/raven/omen/gip' TheRaven.txt` | Do a double global case insensitive substitutions (using `;`) |
+|  `sed -n '5,9p' TheRaven.txt`       | Print lines 5 thru 9. | 
+| `sed -n -e '5,10p' -e '19,24p' TheRaven.txt` | Prints lines 5-9 and 19-24 |
+|                                     | `-e`allows adding multiple selections |
+| `sed -n '1~3p' TheRaven.txt` |  Starting from line 1, print every third line | 
+| `sed -n '/^And /p' TheRaven.txt` | Prints all lines that begin with the word _And _ |
+| `sed 's/^\(.*\),\(.*\)$/\2,\1 /g' poets.txt` | Will invert word order on a _last name, first name_ file | 
+| `gsed '/Di/a --> Inserted!' poets.txt`       | Will append a line with text `--> Inserted!` if the line contains the expression _Di_ |
+| `sed 's/.*/--> Inserted &/' poets.txt`  | Will insert `--> Inserted!` before matched text | 
+| `sed 'G' poets.txt` | Will insert a blank line after each line of text |
+| `sed '3d' poets.txt` | Will delete the 3rd. line | 
+| `sed '4,5d' poets.txt` | Will delete a range of lines |
+| `sed -i'.bak' '/^.*Di.*$/d' poets.txt` | Will delete all lines with expression _Di_ and create a backup of original file |
+| `sed -i'.bak' '/^.*Di.*$/d' poets.txt > new_poets.txt` | Similar as above, but the modified file is _new_poets.txt_ | 
+                                
+
+
+**Note on MacOS sed:** Since `/bin/bash` in MacOS is `/bin/zsh`, the MacOS `sed` is not 100% the same as Linux `sed`. Use [Brew](https://brew.sh) to install [gnu-sed](https://formulae.brew.sh/formula/gnu-sed#default), then use `gsed`.
+
 ***
 
 ### AWK (pattern scanning and processing language)
@@ -214,6 +261,51 @@ AWK is a full scripting language, as well as a complete text manipulation toolki
 
 Check the [Man Pages](https://www.linuxcommand.org/lc3_man_pages/man1.html): [`man awk`](https://www.linuxcommand.org/lc3_man_pages/awk1.html). 
 
+What is possible to do with AWK.
+1. AWK Operations: <br>
+ (a) Scans a file line by line  <br>
+ (b) Splits each input line into fields  <br>
+ (c) Compares input line/fields to pattern  <br>
+ (d) Performs action(s) on matched lines  <br>
+
+2. Useful For:  <br>
+ (a) Transform data files  <br>
+ (b) Produce formatted reports  <br>
+
+3. Programming Constructs:  <br>
+ (a) Format output lines  <br>
+ (b) Arithmetic and string operations  <br>
+ (c) Conditionals and loops  <br> 
+
+```
+Syntax:
+awk options 'selection _criteria {action }' input-file > output-file
+
+Options:  
+-f program-file : Reads the AWK program source from the file 
+                  program-file, instead of from the 
+                  first command line argument.
+-F fs : Use fs for the input field separator
+
+```
+
+| Examples | Description |
+| :--  | :-- |
+| `who \| awk '{print $3, $4, $5}'`| Prints fields 3, 4 and 5 of 'who' command output |
+|      | Field `$0` represents whole line, and `$NF`is the number of fields and it represents the last one |
+| `date \| awk '{print $2,$3,$NF}'`| Extracts the day, month and year of `date` command | 
+| `date \| awk 'OFS="/" {print$2,$3,$6}'` | Will insert an _output field separator_ in `date` command output |
+| `awk 'BEGIN {print "The Dickinson Family of Poets"} {print $0}' poets.txt` | Adds a text at the beginning |
+| `date \| awk 'BEGIN {print "Today is:"} {print $2,$3, $NF}'` | Prints Today is ... date |
+| `awk -F, '{print $1,$2}' poets.txt` | Prints the two fields of the file, with field separator `,` |
+| `awk 'BEGIN { print sqrt(625)}'`  | AWK can compute mathematical expressions | 
+
+
+
+ 
+
+
+***
 
 ### References
 
@@ -231,7 +323,7 @@ Check the [Man Pages](https://www.linuxcommand.org/lc3_man_pages/man1.html): [`m
 
 
 Created: 04/13/2022 (C. Lizárraga); 
-Last update: 04/14/2022 (C. Lizárraga)
+Last update: 04/17/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
