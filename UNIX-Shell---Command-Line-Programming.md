@@ -75,7 +75,9 @@ In this tutorial we will focus on: `cut`, `grep`, `sed` and `awk` only. Perl is 
 
 ##### Downloading a common text file. 
 
-For this purpose, we will download a free text file from the [Gutenberg Project](https://www.gutenberg.org/ebooks/17192):[The Raven](https://www.gutenberg.org/cache/epub/17192/pg17192.txt), a Poem by Edgar Allan Poe. (Please download [this short text file from Github](https://github.com/clizarraga-UAD7/Datasets/blob/main/TheRaven.txt))
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48">
+
+For this purpose, we will download a free text file from the [Gutenberg Project](https://www.gutenberg.org/ebooks/17192): [The Raven](https://www.gutenberg.org/cache/epub/17192/pg17192.txt), a Poem by Edgar Allan Poe. (Please download [this short text file from Github](https://github.com/clizarraga-UAD7/Datasets/blob/main/TheRaven.txt))
 
 *** 
 
@@ -195,7 +197,7 @@ Other useful special characters are:
 | `grep -c 'ing\b' TheRaven.txt` | Count the number of lines that include a word ending with `ing` |
 | `grep -E -w -i 'Raven|night' TheRaven.txt`| Does a multiple search for lines that contain the word _Raven_ and _night_ |
 
-You can try this [regular expressions online tool](https://grep.js.org) or [this other](https://regex101.com) 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48"> You can try this [regular expressions online tool](https://grep.js.org) or [this other](https://regex101.com) 
 
 ***
 
@@ -247,7 +249,7 @@ If no `-e`, `--expression`, `-f`, or `--file` option is given, then the first no
 | `sed -i'.bak' '/^.*Di.*$/d' poets.txt` | Will delete all lines with expression _Di_ and create a backup of original file |
 | `sed -i'.bak' '/^.*Di.*$/d' poets.txt > new_poets.txt` | Similar as above, but the modified file is _new_poets.txt_ | 
                                 
-Try this [sed (stream editor) online tool](https://sed.js.org). 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48"> Try this [sed (stream editor) online tool](https://sed.js.org). 
 
 **Note on MacOS sed:** Since `/bin/bash` in MacOS is `/bin/zsh`, the MacOS `sed` is not 100% the same as Linux `sed`. Use [Brew](https://brew.sh) to install [gnu-sed](https://formulae.brew.sh/formula/gnu-sed#default), then use `gsed`. [Brew.sh](https://brew.sh) is a [GNU software package](https://www.gnu.org/software/) installation system for MacOS and Linux. 
 
@@ -300,17 +302,14 @@ Options:
 | `awk '/^And/ {print $0}' TheRaven.txt`| Print all lines starting with the word `And` |
 | `awk '/eyes/{print}' TheRaven.txt` | Print all lines containing the word `eyes`|
 | `awk 'NR==5, NR==11 {print NR ".- ",$0}' TheRaven.txt` | Prints from line 5 thru 11, with line number followed with ".- " |
+| `awk 'BEGIN { for(i=1;i<=6;i++) print "square of", i, "is",i*i; }'` | Prints the squares of 1 thru 6 |
 
 
-
-
-
- 
-Try this [awk online interpreter](https://awk.js.org). 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48"> Try this [awk online interpreter](https://awk.js.org). 
 
 ***
 
-### References
+### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48"> References
 
 * [`man cut`](https://www.linuxcommand.org/lc3_man_pages/cut1.html)
 * [`man grep`](https://www.linuxcommand.org/lc3_man_pages/grep1.html)
