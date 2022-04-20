@@ -214,7 +214,7 @@ Plotnine has several plotting functions, we will only mention some.
 
 ***
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48">[**Jupyter Notebook related with this workshop**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python.ipynb)  | [Additional Jupyter Notebook](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Info_black.png/240px-Info_black.png" width="48">[**Jupyter Notebook related with this workshop**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb)
 
 ***
 
