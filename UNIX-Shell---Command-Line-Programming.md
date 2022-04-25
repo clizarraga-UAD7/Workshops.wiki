@@ -23,6 +23,12 @@ The Z Shell has backward compatibility with the Bash Shell have similar function
 
 > `echo $SHELL` (ENTER)
 
+Or to find if `bash` is in your predefined PATHs, you can type `which bash` to see if you have available from your environment variables. 
+
+You could use the command `find` to locate a program:
+
+`find / -name bash -print`, which translates to _find from where, what filename and then print_. 
+
 One of the advantages of working with these Shells is that, they inherit the some editing commands from the [GNU Emacs Editor](https://en.wikipedia.org/wiki/GNU_Emacs). This allows us to move our cursor to move and "edit" the command line text.
 
 For completeness we [summarize these commands](https://ccrma.stanford.edu/guides/package/emacs/emacs.html), because we will be using them extensively:
