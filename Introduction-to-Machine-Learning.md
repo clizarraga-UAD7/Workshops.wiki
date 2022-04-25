@@ -105,6 +105,35 @@ Reinforcement learning focus is on finding a balance between exploration (of unc
 <p><img = src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Reinforcement_learning_diagram.svg/497px-Reinforcement_learning_diagram.svg.png", width=480)
 
 
+### Decision Tree Learning
+
+[Decision Tree learning](https://en.wikipedia.org/wiki/Decision_tree_learning)
+
+### Ensemble Learning
+
+[Ensemble learning](https://en.wikipedia.org/wiki/Ensemble_learning) uses a combination of algorithms to improve its  prediction performance. 
+Examples of Ensemble learning algorithms:
+* [Random Forest](https://en.wikipedia.org/wiki/Random_forest) is an ensemble learning algorithm used for classification and regression. 
+
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Random_forest_diagram_complete.png", width=480>
+
+* [Boostrap aggregating or Bagging](https://en.wikipedia.org/wiki/Bootstrap_aggregating)
+
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Ensemble_Bagging.svg/640px-Ensemble_Bagging.svg.png", width=480)
+
+* [Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)) <br>
+> [Adaptive Boosting - AdaBoost](https://en.wikipedia.org/wiki/AdaBoost)  <br>
+> [Gradient Boosting](https://en.wikipedia.org/wiki/Gradient_boosting) <br>
+> [XGBoost - eXtreme Gradient Boosting](https://en.wikipedia.org/wiki/XGBoost) <br>
+> [LightGBM - Light Gradient Boosting Machine](https://en.wikipedia.org/wiki/LightGBM) <br>
+
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ensemble_Boosting.svg/640px-Ensemble_Boosting.svg.png", width=480>
+
+
+
+
+
+
 
 ***
 
@@ -117,8 +146,8 @@ Reinforcement learning focus is on finding a balance between exploration (of unc
 
 ***
 
-Created: 04/24/2022 (C. Lizarraga); 
-Last update: 04/26/2022 (C. Lizarraga)
+Created: 04/24/2022 (C. Lizárraga); 
+Last update: 04/26/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
