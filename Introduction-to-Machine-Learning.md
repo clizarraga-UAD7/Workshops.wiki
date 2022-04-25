@@ -1,4 +1,4 @@
-<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/ML_Landscape.png?raw=true", width=1024>
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/ML_Landscape.png?raw=true", width=840>
 
 A brief Machine Learning Landscape
 
@@ -11,15 +11,31 @@ A brief Machine Learning Landscape
 
 Machine learning can be seen as a part of [Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence). And within Machine learning there is a whole other field of knowledge called [Deep learning (DL)](https://en.wikipedia.org/wiki/Deep_learning). 
 
-![Machine Learning ](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg/640px-Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg)
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg/640px-Fig-y_Part_of_ML_as_subfield_of_AI_or_AI_as_subfield_of_ML.jpg", width=480>
 
 With Machine learning algorithms, models are built based on sample data, known as training data. The goal of these models is to make predictions or decisions without being explicitly programmed to perform this. 
 
-Machine learning algorithms are used in a wide variety of current applications.
+Machine learning algorithms are used in a wide variety of current applications, for example they can be used for:
+* [Object Recognition](https://en.wikipedia.org/wiki/Outline_of_object_recognition), a [computer vision](https://en.wikipedia.org/wiki/Computer_vision) task to automatically identify objects form a digital image or video.
+* [Automatic Summarization](https://en.wikipedia.org/wiki/Automatic_summarization), for extracting the most relevant information form a text document.  
+* [Prediction](https://en.wikipedia.org/wiki/Predictive_analytics), which form analyzing current or historical data a future event can be predicted.
+* [Classification](https://en.wikipedia.org/wiki/Statistical_classification), which is used to identify an object based on its main features and assign it to a set of similar objets.  
+* [Clustering](https://en.wikipedia.org/wiki/Cluster_analysis), being the action of grouping objects with similar characteristics. 
+* [Recommender systems](https://en.wikipedia.org/wiki/Recommender_system), generalized application in digital platforms that seeks to predict the "rating" or "preference" a user will sign to a specific item. 
+* and more.
 
 ***
 
-Major **Classical Supervised Machine Learning Algorithms**:
+## Classical Machine Learning Algorithms
+
+Classical Machine Learning Methods can be classified into 3 major classes:
+* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). The algorithms contracts a function from input-output examples, and then it will predict the outcome given an unlabeled input. 
+* [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). These type of algorithms learn to detect regularity or patterns from untagged data.  
+* [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data. 
+
+### Supervised Machine Learning Algorithms
+
+
 
 1. **Classification**. Classification are algorithms for predicting to which set of items’, class or category an object belongs to.
 > Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
@@ -30,6 +46,9 @@ Major **Classical Supervised Machine Learning Algorithms**:
 > [Random Forest](https://en.wikipedia.org/wiki/Random_forest)  <br>
 > [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine)  <br>
 
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
+
+
 2. **Regression (Prediction)**. Regression algorithms are used for predicting continuous values.
 > Some examples of [Regression algorithms](https://en.wikipedia.org/wiki/Regression_analysis):<br>
 > [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)<br>
@@ -38,64 +57,62 @@ Major **Classical Supervised Machine Learning Algorithms**:
 > [Nonlinear Regression](https://en.wikipedia.org/wiki/Nonlinear_regression)<br>
 > [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)<br>
 
+<p><img src="Linear Regression](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/438px-Linear_regression.svg.png", width=480>
 
-Major **Classical Unsupervised Machine Learning Algorithms**:
+### Unsupervised Machine Learning Algorithms
 
-3. Dimension Reduction:
+3. **Dimensionality reduction**, is a transformation of data set from a high-dimensional space into a low-dimensional space, so that this representation preserves the meaningful properties of the original data. Dimensionality reduction is common in fields that deal with large numbers of observations and/or large numbers of variables, such as [signal processing](https://en.wikipedia.org/wiki/Signal_processing), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [neuroinformatics](https://en.wikipedia.org/wiki/Neuroinformatics), and [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics).
+> Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction):
+> [Linear Discriminant Analysis - LDA](https://en.wikipedia.org/wiki/Linear_discriminant_analysis) <br>
+> [Latent Semantic Analysis - LSA](https://en.wikipedia.org/wiki/Latent_semantic_analysis)  <br>
+> [Principal Component Analysis - PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)  <br>
+> [Singular Value Decomposition - SVD](https://en.wikipedia.org/wiki/Singular_value_decomposition)  <br>
+> [t-distribuited Stochastic Neighbor Embedding - t-SNE](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding)  <br>
 
-> LDA
-> LSA
-> PCA
-> SVD
-> t-SNE
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/GaussianScatterPCA.svg/480px-GaussianScatterPCA.svg.png", width=480>
 
-4. Pattern Search:
+4. **Association Rule Learning**, is a [rule-based machine learning](https://en.wikipedia.org/wiki/Rule-based_machine_learning) method meant to discover the rules that determine how or why certain items are connected.
+> Some examples of [Association Rule Learning Algorithms](https://en.wikipedia.org/wiki/Association_rule_learning#FP-growth_algorithm): <br>
+> [Apriori](https://en.wikipedia.org/wiki/Association_rule_learning#Apriori_algorithm)  <br>
+> [Equivalent Class Transformation - Eclat](https://en.wikipedia.org/wiki/Association_rule_learning#Eclat_algorithm)  <br>
+> [Frequent Pattern - FP-Growth](https://en.wikipedia.org/wiki/Association_rule_learning#FP-growth_algorithm)  <br>
 
-> Euclat
-> Apriori
-> FP-Growth
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/FrequentItems.png", width=480>
 
+5. **Clustering** is the action of defining groups of objects (clusters) that are very similar to each other, compared with objects from other groups.  
+> Some examples of [Clustering algorithms](https://en.wikipedia.org/wiki/Cluster_analysis):  <br>
+> _Connectivity models_: for example, [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) builds models based on distance connectivity.  <br>
+> _Centroid models_: for example, the [k-means algorithm](https://en.wikipedia.org/wiki/K-means_clustering) represents each cluster by a single mean vector.  <br>
+> _Distribution models_: clusters are modeled using statistical distributions, such as the [multivariate normal distributions](https://en.wikipedia.org/wiki/Multivariate_normal_distribution).  <br>
+> _Density models_: for example, the [Density-based spatial clustering of applications with noise - DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) and the [Ordering Points to Identify the Clustering Structure - OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm), which defines clusters as connected dense regions in the data space.  <br>
+> _Soft Clustering_: Each object belongs to each cluster to a certain degree, example [Fuzzy Clustering](https://en.wikipedia.org/wiki/Fuzzy_clustering).  <br>
+> There is a large collection of [Cluster Analysis Algorithms](https://en.wikipedia.org/wiki/Category:Cluster_analysis_algorithms).  <br>
 
-5. Clustering
-We use clustering algorithms for summarization or to structure data.
-Clustering algorithms:
-
-> Agglomerative
-> DBSCAN
-> Fuzzy C-Means
-> K-means
-> Mean Shift
-
-Hierarchical
-
-
-
-----
-
-4. Association
-We use association algorithms for associating co-occurring items or events.
-Association algorithms:
-Apriori
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/KMeans-Gaussian-data.svg/446px-KMeans-Gaussian-data.svg.png", width=480>
 
 
+### Reinforcement Learning
 
-5. Anomaly Detection
-We use anomaly detection for discovering abnormal activities and unusual cases like fraud detection.
+**Reinforcement learning** is third Machine Learning paradigm, alongside supervised learning and unsupervised learning.
+
+Reinforcement learning focus is on finding a balance between exploration (of uncharted territory) and exploitation (of current knowledge).
+
+> Some examples of [Reinforcement Learning Algorithms](https://en.wikipedia.org/wiki/Reinforcement_learning):  <br>
+> [Monte Carlo method](https://en.wikipedia.org/wiki/Monte_Carlo_method)   <br> 
+> [Q-learning](https://en.wikipedia.org/wiki/Q-learning)   <br>
+> [State-action-reward-state-action - SARSA](https://en.wikipedia.org/wiki/State–action–reward–state–action)   <br>
+
+<p><img = src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Reinforcement_learning_diagram.svg/497px-Reinforcement_learning_diagram.svg.png", width=480)
 
 
-6. Sequence Pattern Mining
-We use sequential pattern mining for predicting the next data events between data examples in a sequence.
 
+***
 
-7. Dimensionality Reduction
-We use dimensionality reduction for reducing the size of data to extract only useful features from a dataset.
+### References
 
-8. Recommendation Systems
-We use recommenders algorithms to build recommendation engines.
-Examples:
-Netflix recommendation system.
-A book recommendation system.
-A product recommendation system on Amazon.
+* Wikipedia.org
+* Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
+
 
 
 ***
