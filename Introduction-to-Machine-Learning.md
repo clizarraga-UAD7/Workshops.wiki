@@ -24,6 +24,10 @@ Machine learning algorithms are used in a wide variety of current applications, 
 * [Recommender systems](https://en.wikipedia.org/wiki/Recommender_system), generalized application in digital platforms that seeks to predict the "rating" or "preference" a user will sign to a specific item. 
 * and more.
 
+## The Scikit-Learn Library
+
+In Python there is [Scikit-Learn](https://scikit-learn.org/stable/) Library for solving machine learning problems. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case. 
+
 ***
 
 ## Classical Machine Learning Algorithms
@@ -58,6 +62,15 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 > [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)<br>
 
 <p><img src="Linear Regression](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/438px-Linear_regression.svg.png", width=480>
+
+#### Supervised Learning Evaluation
+
+**Classifier evaluation metrics**:
+* [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall)
+* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics)
+* [F1-score](https://en.wikipedia.org/wiki/F-score)
+* [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
+*  
 
 ### Unsupervised Machine Learning Algorithms
 
@@ -139,7 +152,8 @@ Examples of Ensemble learning algorithms:
 
 ### References
 
-* Wikipedia.org
+* [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.org.
+* [Scikit-Learn Library](https://scikit-learn.org/stable/index.html) | [User guide](https://scikit-learn.org/stable/user_guide.html) | [API](https://scikit-learn.org/stable/modules/classes.html)
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
 
 
