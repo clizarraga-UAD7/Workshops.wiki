@@ -26,40 +26,38 @@ Machine learning algorithms are used in a wide variety of current applications, 
 
 ## The Scikit-Learn Library
 
-In Python there is [Scikit-Learn](https://scikit-learn.org/stable/) Library for solving machine learning problems. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case. 
+In Python there is [Scikit-Learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org). There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case. 
 
 ***
 
 ## Classical Machine Learning Algorithms
 
 Classical Machine Learning Methods can be classified into 3 major classes:
-* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). The algorithms contracts a function from input-output examples, and then it will predict the outcome given an unlabeled input. 
-* [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). These type of algorithms learn to detect regularity or patterns from untagged data.  
+* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input. 
+* [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). In [unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html), the algorithms learn to detect regularity or patterns from untagged data.  
 * [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data. 
 
 ### Supervised Machine Learning Algorithms
 
-
-
 1. **Classification**. Classification are algorithms for predicting to which set of items’, class or category an object belongs to.
 > Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
-> [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning)  <br>
-> [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) <br>
-> [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)  <br>
-> [Perceptron](https://en.wikipedia.org/wiki/Perceptron) <br> 
-> [Random Forest](https://en.wikipedia.org/wiki/Random_forest)  <br>
-> [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine)  <br>
+> [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning) | [Examples](https://scikit-learn.org/stable/modules/tree.html)  <br>
+> [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) | [Examples](https://scikit-learn.org/stable/modules/neighbors.html) <br>
+> [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) | [Examples](https://scikit-learn.org/stable/modules/naive_bayes.html) <br>
+> [Perceptron](https://en.wikipedia.org/wiki/Perceptron) | [Examples](https://scikit-learn.org/stable/modules/neural_networks_supervised.html) <br> 
+> [Random Forest](https://en.wikipedia.org/wiki/Random_forest) | [Example](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) <br>
+> [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine) | [Examples](https://scikit-learn.org/stable/modules/svm.html) <br>
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
 
 
 2. **Regression (Prediction)**. Regression algorithms are used for predicting continuous values.
 > Some examples of [Regression algorithms](https://en.wikipedia.org/wiki/Regression_analysis):<br>
-> [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)<br>
-> [Least Squares](https://en.wikipedia.org/wiki/Least_squares)<br>
-> [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression)<br>
-> [Nonlinear Regression](https://en.wikipedia.org/wiki/Nonlinear_regression)<br>
-> [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)<br>
+> [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression) | [Examples](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html?highlight=linear%20regression#sklearn.linear_model.LinearRegression)<br>
+> [Least Squares](https://en.wikipedia.org/wiki/Least_squares) | [Examples](https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares)<br>
+> [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression) | [Examples](https://scikit-learn.org/stable/modules/linear_model.html#polynomial-regression-extending-linear-models-with-basis-functions)<br>
+> [Nonlinear Regression](https://en.wikipedia.org/wiki/Nonlinear_regression) <br>
+> [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression) | [Examples](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html?highlight=logistic%20regression#) <br>
 
 <p><img src="Linear Regression](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/438px-Linear_regression.svg.png", width=480>
 
@@ -70,15 +68,15 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 * [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics)
 * [F1-score](https://en.wikipedia.org/wiki/F-score)
 * [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
-*  
+ 
 
 ### Unsupervised Machine Learning Algorithms
 
 3. **Dimensionality reduction**, is a transformation of data set from a high-dimensional space into a low-dimensional space, so that this representation preserves the meaningful properties of the original data. Dimensionality reduction is common in fields that deal with large numbers of observations and/or large numbers of variables, such as [signal processing](https://en.wikipedia.org/wiki/Signal_processing), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [neuroinformatics](https://en.wikipedia.org/wiki/Neuroinformatics), and [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics).
 > Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction):
-> [Linear Discriminant Analysis - LDA](https://en.wikipedia.org/wiki/Linear_discriminant_analysis) <br>
-> [Latent Semantic Analysis - LSA](https://en.wikipedia.org/wiki/Latent_semantic_analysis)  <br>
-> [Principal Component Analysis - PCA](https://en.wikipedia.org/wiki/Principal_component_analysis)  <br>
+> [Linear Discriminant Analysis - LDA](https://en.wikipedia.org/wiki/Linear_discriminant_analysis) | [Examples](https://scikit-learn.org/stable/modules/lda_qda.html) <br>
+> [Latent Semantic Analysis - LSA](https://en.wikipedia.org/wiki/Latent_semantic_analysis) | [Examples](https://scikit-learn.org/stable/modules/decomposition.html#truncated-singular-value-decomposition-and-latent-semantic-analysis) <br>
+> [Principal Component Analysis - PCA](https://en.wikipedia.org/wiki/Principal_component_analysis) | [Examples](https://scikit-learn.org/stable/modules/decomposition.html#principal-component-analysis-pca) <br>
 > [Singular Value Decomposition - SVD](https://en.wikipedia.org/wiki/Singular_value_decomposition)  <br>
 > [t-distribuited Stochastic Neighbor Embedding - t-SNE](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding)  <br>
 
@@ -93,11 +91,11 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/FrequentItems.png", width=480>
 
 5. **Clustering** is the action of defining groups of objects (clusters) that are very similar to each other, compared with objects from other groups.  
-> Some examples of [Clustering algorithms](https://en.wikipedia.org/wiki/Cluster_analysis):  <br>
-> _Connectivity models_: for example, [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) builds models based on distance connectivity.  <br>
-> _Centroid models_: for example, the [k-means algorithm](https://en.wikipedia.org/wiki/K-means_clustering) represents each cluster by a single mean vector.  <br>
+> Some examples of [Clustering algorithms](https://en.wikipedia.org/wiki/Cluster_analysis) [Comparison](https://scikit-learn.org/stable/modules/clustering.html#clustering):  <br>
+> _Connectivity models_: for example, [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) builds models based on distance connectivity. | [Examples](https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering) <br>
+> _Centroid models_: for example, the [k-means algorithm](https://en.wikipedia.org/wiki/K-means_clustering) represents each cluster by a single mean vector. | [Examples](https://scikit-learn.org/stable/modules/clustering.html#k-means) <br>
 > _Distribution models_: clusters are modeled using statistical distributions, such as the [multivariate normal distributions](https://en.wikipedia.org/wiki/Multivariate_normal_distribution).  <br>
-> _Density models_: for example, the [Density-based spatial clustering of applications with noise - DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) and the [Ordering Points to Identify the Clustering Structure - OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm), which defines clusters as connected dense regions in the data space.  <br>
+> _Density models_: for example, the [Density-based spatial clustering of applications with noise - DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) and the [Ordering Points to Identify the Clustering Structure - OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm), which defines clusters as connected dense regions in the data space. | [DBSCAN Examples](https://scikit-learn.org/stable/modules/clustering.html#dbscan) | [OPTICS Examples](https://scikit-learn.org/stable/modules/clustering.html#optics) <br>
 > _Soft Clustering_: Each object belongs to each cluster to a certain degree, example [Fuzzy Clustering](https://en.wikipedia.org/wiki/Fuzzy_clustering).  <br>
 > There is a large collection of [Cluster Analysis Algorithms](https://en.wikipedia.org/wiki/Category:Cluster_analysis_algorithms).  <br>
 
