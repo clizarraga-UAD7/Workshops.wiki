@@ -24,9 +24,12 @@ Machine learning algorithms are used in a wide variety of current applications, 
 * [Recommender systems](https://en.wikipedia.org/wiki/Recommender_system), generalized application in digital platforms that seeks to predict the "rating" or "preference" a user will sign to a specific item. 
 * and more.
 
-## The Scikit-Learn Library
+## The Scikit-learn Library
 
-In Python there is [Scikit-Learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org).  It features a lot of machine learning algorithms such as support vector machines, random forests, as well as a lot of utilities for general pre- and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
+In Python there is [Scikit-learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org).  It features a lot of machine learning algorithms such as support vector machines, random forests, as well as a lot of utilities for general pre- and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
+
+Scikit-learn's implementation of [neural networks](https://en.wikipedia.org/wiki/Neural_network) is limited. Unlike scikit-learn, [TensorFlow](https://www.tensorflow.org) and [PyTorch](https://pytorch.org) allow you to use a custom architecture, and they support [GPUs](https://en.wikipedia.org/wiki/Graphics_processing_unit) for a massive training scale.
+
 
 ***
 
