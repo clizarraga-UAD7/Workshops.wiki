@@ -26,10 +26,13 @@ Machine learning algorithms are used in a wide variety of current applications, 
 
 ## The Scikit-learn Library
 
-In Python there is [Scikit-learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org).  It features a lot of machine learning algorithms such as support vector machines, random forests, as well as a lot of utilities for general pre- and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
+![Scikit-learn](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/260px-Scikit_learn_logo_small.svg.png)
+
+In Python there is [Scikit-learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org) and [SciPy](https://scipy.org/).  It features a lot of machine learning algorithms such as support vector machines, random forests, as well as a lot of utilities for general pre- and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
 
 Scikit-learn's implementation of [neural networks](https://en.wikipedia.org/wiki/Neural_network) is limited. Unlike scikit-learn, [TensorFlow](https://www.tensorflow.org) and [PyTorch](https://pytorch.org) allow you to use a custom architecture, and they support [GPUs](https://en.wikipedia.org/wiki/Graphics_processing_unit) for a massive training scale.
 
+There is also a well known specialized Python library dedicated to [digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing) called [scikit-image](https://scikit-image.org/). It includes algorithms for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation), [geometric transformations](https://en.wikipedia.org/wiki/Geometric_transformation), color space manipulation, [image analysis](https://en.wikipedia.org/wiki/Image_analysis), [filtering](https://en.wikipedia.org/wiki/Filter_(signal_processing)), morphology, [feature detection](https://en.wikipedia.org/wiki/Feature_(computer_vision)), and more.
 
 ***
 
@@ -176,6 +179,7 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 * [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.org.
 * [Scikit-Learn Library](https://scikit-learn.org/stable/index.html) | [User guide](https://scikit-learn.org/stable/user_guide.html) | [API](https://scikit-learn.org/stable/modules/classes.html)
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
+* Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code)
 
 
 
