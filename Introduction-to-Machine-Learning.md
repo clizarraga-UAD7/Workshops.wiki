@@ -26,7 +26,7 @@ Machine learning algorithms are used in a wide variety of current applications, 
 
 ## The Scikit-Learn Library
 
-In Python there is [Scikit-Learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org). There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case. 
+In Python there is [Scikit-Learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org).  It features a lot of machine learning algorithms such as support vector machines, random forests, as well as a lot of utilities for general pre- and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
 
 ***
 
@@ -61,6 +61,13 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 
 <p><img src="Linear Regression](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/438px-Linear_regression.svg.png", width=480>
 
+***
+
+Open: [**Jupyter Notebook Regression Examples**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/machine_learning_regression_algorithms_for_beginners.ipynb)
+
+***
+
+
 #### Supervised Learning Evaluation
 
 **Classifier evaluation metrics**:
@@ -68,6 +75,12 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 * [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics)
 * [F1-score](https://en.wikipedia.org/wiki/F-score)
 * [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
+
+**Regression Learning Evaluation**:
+* [Mean Absolute Error](https://en.wikipedia.org/wiki/Mean_absolute_error)
+* [Mean Square Error](https://en.wikipedia.org/wiki/Mean_squared_error)
+
+More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/modules/classes.html?highlight=metrics#module-sklearn.metrics).
  
 
 ### Unsupervised Machine Learning Algorithms
@@ -101,6 +114,13 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/KMeans-Gaussian-data.svg/446px-KMeans-Gaussian-data.svg.png", width=480>
 
+#### Unsupervised Learning Evaluation (Clustering)
+
+* [Silhouette](https://en.wikipedia.org/wiki/Silhouette_(clustering)) ([Examples](https://scikit-learn.org/stable/modules/clustering.html#silhouette-coefficient))
+* [Davies-Boulding Index](https://en.wikipedia.org/wiki/Davies–Bouldin_index) ([Examples](https://scikit-learn.org/stable/modules/clustering.html#davies-bouldin-index))
+* [More examples](https://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation)
+
+
 
 ### Reinforcement Learning
 
@@ -123,18 +143,18 @@ Reinforcement learning focus is on finding a balance between exploration (of unc
 ### Ensemble Learning
 
 [Ensemble learning](https://en.wikipedia.org/wiki/Ensemble_learning) uses a combination of algorithms to improve its  prediction performance. 
-Examples of Ensemble learning algorithms:
-* [Random Forest](https://en.wikipedia.org/wiki/Random_forest) is an ensemble learning algorithm used for classification and regression. 
+Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modules/ensemble.html):
+* [Random Forest](https://en.wikipedia.org/wiki/Random_forest) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#forests-of-randomized-trees)) is an ensemble learning algorithm used for classification and regression. 
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Random_forest_diagram_complete.png", width=480>
 
-* [Boostrap aggregating or Bagging](https://en.wikipedia.org/wiki/Bootstrap_aggregating)
+* [Boostrap aggregating or Bagging](https://en.wikipedia.org/wiki/Bootstrap_aggregating) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#bagging-meta-estimator))
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Ensemble_Bagging.svg/640px-Ensemble_Bagging.svg.png", width=480)
 
-* [Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)) <br>
-> [Adaptive Boosting - AdaBoost](https://en.wikipedia.org/wiki/AdaBoost)  <br>
-> [Gradient Boosting](https://en.wikipedia.org/wiki/Gradient_boosting) <br>
+* [Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#gradient-tree-boosting)) <br>
+> [Adaptive Boosting - AdaBoost](https://en.wikipedia.org/wiki/AdaBoost) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#adaboost)) <br>
+> [Gradient Boosting](https://en.wikipedia.org/wiki/Gradient_boosting) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#gradient-tree-boosting)) <br>
 > [XGBoost - eXtreme Gradient Boosting](https://en.wikipedia.org/wiki/XGBoost) <br>
 > [LightGBM - Light Gradient Boosting Machine](https://en.wikipedia.org/wiki/LightGBM) <br>
 
