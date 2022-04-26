@@ -24,6 +24,8 @@ Machine learning algorithms are used in a wide variety of current applications, 
 * [Recommender systems](https://en.wikipedia.org/wiki/Recommender_system), generalized application in digital platforms that seeks to predict the "rating" or "preference" a user will sign to a specific item. 
 * and more.
 
+***
+
 ## The Scikit-learn Library
 
 ![Scikit-learn](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/260px-Scikit_learn_logo_small.svg.png)
@@ -34,6 +36,7 @@ Scikit-learn's implementation of [neural networks](https://en.wikipedia.org/wiki
 
 There is also a well known specialized Python library dedicated to [digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing) called [scikit-image](https://scikit-image.org/). It includes algorithms for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation), [geometric transformations](https://en.wikipedia.org/wiki/Geometric_transformation), color space manipulation, [image analysis](https://en.wikipedia.org/wiki/Image_analysis), [filtering](https://en.wikipedia.org/wiki/Filter_(signal_processing)), morphology, [feature detection](https://en.wikipedia.org/wiki/Feature_(computer_vision)), and more.
 
+[Machine Learning Process - Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%201.jpg)
 ***
 
 ## Classical Machine Learning Algorithms
@@ -48,22 +51,22 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 1. **Classification**. Classification are algorithms for predicting to which set of items’, class or category an object belongs to.
 > Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
 > [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning) | [Examples](https://scikit-learn.org/stable/modules/tree.html)  <br>
-> [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) | [Examples](https://scikit-learn.org/stable/modules/neighbors.html) <br>
+> [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) | [Examples](https://scikit-learn.org/stable/modules/neighbors.html) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%207.jpg))<br>
 > [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) | [Examples](https://scikit-learn.org/stable/modules/naive_bayes.html) <br>
 > [Perceptron](https://en.wikipedia.org/wiki/Perceptron) | [Examples](https://scikit-learn.org/stable/modules/neural_networks_supervised.html) <br> 
 > [Random Forest](https://en.wikipedia.org/wiki/Random_forest) | [Example](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) <br>
-> [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine) | [Examples](https://scikit-learn.org/stable/modules/svm.html) <br>
+> [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine) | [Examples](https://scikit-learn.org/stable/modules/svm.html) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2012.jpg)) <br>
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
 
 
 2. **Regression (Prediction)**. Regression algorithms are used for predicting continuous values.
 > Some examples of [Regression algorithms](https://en.wikipedia.org/wiki/Regression_analysis):<br>
-> [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression) | [Examples](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html?highlight=linear%20regression#sklearn.linear_model.LinearRegression)<br>
+> [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression) | [Examples](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html?highlight=linear%20regression#sklearn.linear_model.LinearRegression) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%202.jpg))<br>
 > [Least Squares](https://en.wikipedia.org/wiki/Least_squares) | [Examples](https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares)<br>
-> [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression) | [Examples](https://scikit-learn.org/stable/modules/linear_model.html#polynomial-regression-extending-linear-models-with-basis-functions)<br>
+> [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression) | [Examples](https://scikit-learn.org/stable/modules/linear_model.html#polynomial-regression-extending-linear-models-with-basis-functions) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%203.jpg))<br>
 > [Nonlinear Regression](https://en.wikipedia.org/wiki/Nonlinear_regression) <br>
-> [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression) | [Examples](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html?highlight=logistic%20regression#) <br>
+> [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression) | [Examples](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html?highlight=logistic%20regression#) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%204.jpg))<br>
 
 <p><img src="Linear Regression](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/438px-Linear_regression.svg.png", width=480>
 
@@ -83,8 +86,9 @@ Open: [**Jupyter Notebook Regression Examples**](https://github.com/clizarraga-U
 * [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
 
 **Regression Learning Evaluation**:
-* [Mean Absolute Error](https://en.wikipedia.org/wiki/Mean_absolute_error)
-* [Mean Square Error](https://en.wikipedia.org/wiki/Mean_squared_error)
+* [Mean Absolute Error - MAE](https://en.wikipedia.org/wiki/Mean_absolute_error)
+* [Mean Square Error - MSE](https://en.wikipedia.org/wiki/Mean_squared_error)
+* [R squared or the coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination)
 
 More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/modules/classes.html?highlight=metrics#module-sklearn.metrics).
  
@@ -111,8 +115,8 @@ More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/mod
 
 5. **Clustering** is the action of defining groups of objects (clusters) that are very similar to each other, compared with objects from other groups.  
 > Some examples of [Clustering algorithms](https://en.wikipedia.org/wiki/Cluster_analysis) [Comparison](https://scikit-learn.org/stable/modules/clustering.html#clustering):  <br>
-> _Connectivity models_: for example, [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) builds models based on distance connectivity. | [Examples](https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering) <br>
-> _Centroid models_: for example, the [k-means algorithm](https://en.wikipedia.org/wiki/K-means_clustering) represents each cluster by a single mean vector. | [Examples](https://scikit-learn.org/stable/modules/clustering.html#k-means) <br>
+> _Connectivity models_: for example, [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) builds models based on distance connectivity. | [Examples](https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2054.jpg))<br>
+> _Centroid models_: for example, the [k-means algorithm](https://en.wikipedia.org/wiki/K-means_clustering) represents each cluster by a single mean vector. | [Examples](https://scikit-learn.org/stable/modules/clustering.html#k-means) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2043.jpg)) <br>
 > _Distribution models_: clusters are modeled using statistical distributions, such as the [multivariate normal distributions](https://en.wikipedia.org/wiki/Multivariate_normal_distribution).  <br>
 > _Density models_: for example, the [Density-based spatial clustering of applications with noise - DBSCAN](https://en.wikipedia.org/wiki/DBSCAN) and the [Ordering Points to Identify the Clustering Structure - OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm), which defines clusters as connected dense regions in the data space. | [DBSCAN Examples](https://scikit-learn.org/stable/modules/clustering.html#dbscan) | [OPTICS Examples](https://scikit-learn.org/stable/modules/clustering.html#optics) <br>
 > _Soft Clustering_: Each object belongs to each cluster to a certain degree, example [Fuzzy Clustering](https://en.wikipedia.org/wiki/Fuzzy_clustering).  <br>
@@ -127,8 +131,9 @@ More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/mod
 * [More examples](https://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation)
 
 
+***
 
-### Reinforcement Learning
+## Reinforcement Learning
 
 **Reinforcement learning** is third Machine Learning paradigm, alongside supervised learning and unsupervised learning.
 
@@ -144,13 +149,15 @@ Reinforcement learning focus is on finding a balance between exploration (of unc
 
 ### Decision Tree Learning
 
-[Decision Tree learning](https://en.wikipedia.org/wiki/Decision_tree_learning)
+[Decision Tree learning](https://en.wikipedia.org/wiki/Decision_tree_learning) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2023.jpg))
 
-### Ensemble Learning
+***
+
+## Ensemble Learning
 
 [Ensemble learning](https://en.wikipedia.org/wiki/Ensemble_learning) uses a combination of algorithms to improve its  prediction performance. 
 Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modules/ensemble.html):
-* [Random Forest](https://en.wikipedia.org/wiki/Random_forest) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#forests-of-randomized-trees)) is an ensemble learning algorithm used for classification and regression. 
+* [Random Forest](https://en.wikipedia.org/wiki/Random_forest) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#forests-of-randomized-trees)) is an ensemble learning algorithm used for classification and regression ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2033.jpg)).
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Random_forest_diagram_complete.png", width=480>
 
@@ -168,18 +175,14 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 
 
 
-
-
-
-
 ***
 
-### References
+## References
 
 * [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.org.
 * [Scikit-Learn Library](https://scikit-learn.org/stable/index.html) | [User guide](https://scikit-learn.org/stable/user_guide.html) | [API](https://scikit-learn.org/stable/modules/classes.html)
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
-* Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code)
+* Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code).
 
 
 
