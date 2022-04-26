@@ -235,7 +235,7 @@ If no `-e`, `--expression`, `-f`, or `--file` option is given, then the first no
 
 | Examples | Description |
 | :--      | :--         |
-|  `sed -n 's/raven/omen/' TheRaven.txt` | Substitute the first occurrence of word _raven_ with _omen_. |
+|  `sed -n 's/raven/omen/p' TheRaven.txt` | Substitute the first occurrence of word _raven_ with _omen_. |
 |  | `-n`suppresses printing lines that do not match  | 
 | `sed -n 's/floor/ground/gp' TheRaven.txt` | Do a global substitute of word _floor_ with _ground_ |
 | `sed -n 's/[Ff]loor/ground/gp' TheRaven.txt` | Do a global substitute of word _Floor_ or _floor_ with _ground_ |
