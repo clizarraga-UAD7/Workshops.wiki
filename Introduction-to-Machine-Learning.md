@@ -24,6 +24,10 @@ Machine learning algorithms are used in a wide variety of current applications, 
 * [Recommender systems](https://en.wikipedia.org/wiki/Recommender_system), generalized application in digital platforms that seeks to predict the "rating" or "preference" a user will sign to a specific item. 
 * and more.
 
+<p><img src="https://d1m75rqqgidzqn.cloudfront.net/wp-data/2020/09/15184900/march-15-infographic-13.png", height=840>
+
+(Image Credit: mygreatlearning.com)
+
 ***
 
 ## The Scikit-learn Library
@@ -181,6 +185,7 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 
 * [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.org.
 * [Scikit-Learn Library](https://scikit-learn.org/stable/index.html) | [User guide](https://scikit-learn.org/stable/user_guide.html) | [API](https://scikit-learn.org/stable/modules/classes.html)
+* [Machine Learning Tutorial for Complete Beginners](https://www.mygreatlearning.com/blog/machine-learning-tutorial/). Great Learning Team. mygreatlearning.com.  
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
 * Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code).
 
