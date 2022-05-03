@@ -185,6 +185,8 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 
 * [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.org.
 * [Scikit-Learn Library](https://scikit-learn.org/stable/index.html) | [User guide](https://scikit-learn.org/stable/user_guide.html) | [API](https://scikit-learn.org/stable/modules/classes.html)
+* Andreas C. Müller, Sarah Guido. [Introduction to Machine Learning with Python - Code Repository](https://github.com/amueller/introduction_to_ml_with_python)
+* Bernd Klein. [Intro to Machine Learning with Python](https://python-course.eu/machine-learning/). Python-course.eu. 
 * [Machine Learning Tutorial for Complete Beginners](https://www.mygreatlearning.com/blog/machine-learning-tutorial/). Great Learning Team. mygreatlearning.com.  
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
 * Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code).
