@@ -39,6 +39,10 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 ***
 
+[More Digital Learning Resources ...](https://github.com/ua-data7/LearningResources/wiki)
+
+***
+
 Created: 01/22/2022 (C. Lizarraga); 
 Last update: 05/02/2022 (C. Lizarraga)
 
