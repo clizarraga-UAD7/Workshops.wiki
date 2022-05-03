@@ -107,6 +107,7 @@ More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/mod
 #### Jupyter Notebook Regression Examples
 
 * [Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Notebooks/blob/main/machine_learning_algorithms_for_beginners.ipynb)
+* [ML Classification](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ML_Classification.ipynb)
 
 
 ***
