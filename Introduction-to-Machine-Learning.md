@@ -40,7 +40,10 @@ Scikit-learn's implementation of [neural networks](https://en.wikipedia.org/wiki
 
 There is also a well known specialized Python library dedicated to [digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing) called [scikit-image](https://scikit-image.org/). It includes algorithms for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation), [geometric transformations](https://en.wikipedia.org/wiki/Geometric_transformation), color space manipulation, [image analysis](https://en.wikipedia.org/wiki/Image_analysis), [filtering](https://en.wikipedia.org/wiki/Filter_(signal_processing)), morphology, [feature detection](https://en.wikipedia.org/wiki/Feature_(computer_vision)), and more.
 
+Scikit-Learn also provides a collection of datasets for learning machine learning, that can be accessed thru the function [`sklearn.datasets`](https://scikit-learn.org/stable/datasets.html). 
+
 [Machine Learning Process - Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%201.jpg)
+
 ***
 
 ## Classical Machine Learning Algorithms
@@ -49,6 +52,8 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input. 
 * [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). In [unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html), the algorithms learn to detect regularity or patterns from untagged data.  
 * [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data. 
+
+***
 
 ### Supervised Machine Learning Algorithms
 
@@ -76,18 +81,18 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 
 ***
 
-Open: [**Jupyter Notebook Regression Examples**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/machine_learning_regression_algorithms_for_beginners.ipynb)
-
-***
-
-
 #### Supervised Learning Evaluation
 
 **Classifier evaluation metrics**:
-* [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall)
-* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics)
-* [F1-score](https://en.wikipedia.org/wiki/F-score)
+* [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall). 
+* Precision = TP/(TP + FP), is the ratio of the correctly identified positive cases to all the predicted positive cases. 
+* Recall = TP/(TP + FN), also known as sensitivity, is the ratio of the correctly identified positive cases to all the actual positive cases.
+* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics).  Accuracy is a statistical measure which is defined as the quotient of correct predictions (both True positives (TP) and True negatives (TN)) made by a classifier divided by the sum of all predictions made by the classifier, including False positves (FP) and False negatives (FN). Accuracy = (TP + TN)/(TP + TN + FP + FN).
+* [F1-score](https://en.wikipedia.org/wiki/F-score). F1 = 2(Precision * Recall)/(Precision + Recall) = 2TP/(2TP + FP + FN).
 * [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
+* The [Confusion Matrix](https://en.wikipedia.org/wiki/Confusion_matrix), is a specific table layout that allows visualization of the performance of an algorithm
+
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/ConfusionMatrix.png?raw=true", width=480>
 
 **Regression Learning Evaluation**:
 * [Mean Absolute Error - MAE](https://en.wikipedia.org/wiki/Mean_absolute_error)
@@ -96,6 +101,15 @@ Open: [**Jupyter Notebook Regression Examples**](https://github.com/clizarraga-U
 
 More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/modules/classes.html?highlight=metrics#module-sklearn.metrics).
  
+
+***
+
+#### Jupyter Notebook Regression Examples
+
+* [Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Notebooks/blob/main/machine_learning_algorithms_for_beginners.ipynb)
+
+
+***
 
 ### Unsupervised Machine Learning Algorithms
 
