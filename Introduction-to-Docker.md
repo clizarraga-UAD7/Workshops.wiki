@@ -4,15 +4,15 @@
 
 ***
 
-<a href="" target="_top"> </a>
+### What is Docker?
 
-<p><a href="https://www.docker.com" target="_top">Docker</a>, a 
-<a href="https://en.wikipedia.org/wiki/Platform_as_a_service" target="_top">platform based service (PaaS)</a>
- uses <a href="https://en.wikipedia.org/wiki/OS-level_virtualization" target="_top">OS-level virtualization</a> to deliver software in packages called containers.
+<p><a href="https://www.docker.com" target="_parent">Docker</a>, a 
+<a href="https://en.wikipedia.org/wiki/Platform_as_a_service" target="_parent">platform based service (PaaS)</a>
+ uses <a href="https://en.wikipedia.org/wiki/OS-level_virtualization" target="_parent">OS-level virtualization</a> to deliver software in packages called containers.
 
-<p><img src="https://docs.docker.com/engine/images/architecture.svg" "Docker Architecture" width=640></p>
+<p><img src="https://docs.docker.com/engine/images/architecture.svg" title="Docker Architecture" width=640></p>
 
-[Docker Architecture](https://docs.docker.com/get-started/overview/ "Docker Architecture")
+[Representation of Docker Architecture](https://docs.docker.com/get-started/overview/)
 
 
 The [Docker software as a service](https://hub.docker.com) consists of three components:
@@ -36,3 +36,18 @@ Docker objects are various entities used to assemble an application in Docker. O
 * Docker clients connect to registries to download ("pull") images for use or upload ("push") images that they have built. 
 * Container registries can be public or private. Two main public registries are [Docker Hub](https://hub.docker.com), and [Gitlab Registry](https://about.gitlab.com/blog/2016/05/23/gitlab-container-registry/). Docker Hub is the default registry where Docker looks for images.
 
+***
+
+### using the Docker CLI 
+
+
+***
+
+Created: 05/03/2022 (C. Lizarraga); 
+Last update: 05/04/2022 (C. Lizarraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+
+<img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
