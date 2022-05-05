@@ -10,7 +10,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 
-## General
+## General Tools
 
 * [Introduction to the Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
 * [Unix Shell - Command Line Programming](https://github.com/clizarraga-UAD7/Workshops/wiki/UNIX-Shell---Command-Line-Programming)
@@ -39,7 +39,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 ***
 
-[More Digital Learning Resources ...](https://github.com/ua-data7/LearningResources/wiki)
+[Visit our available Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 
