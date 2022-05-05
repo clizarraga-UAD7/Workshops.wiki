@@ -1,14 +1,18 @@
 ## A brief introduction to Docker
 
+:construction:
+
 ![Docker Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Docker_%28container_engine%29_logo.svg/610px-Docker_%28container_engine%29_logo.svg.png)
 
 ***
 
-### What is Docker?
+### What is Docker? :whale:
 
 <p><a href="https://www.docker.com" target="_parent">Docker</a>, a 
 <a href="https://en.wikipedia.org/wiki/Platform_as_a_service" target="_parent">platform based service (PaaS)</a>
  uses <a href="https://en.wikipedia.org/wiki/OS-level_virtualization" target="_parent">OS-level virtualization</a> to deliver software in packages called containers.
+
+In other words, Docker is a platform used to containerize your software. With it, you can build your application,  packaging it with all dependencies required for your application into a container. These containers can then be easily shipped to run on other machines
 
 <p><img src="https://docs.docker.com/engine/images/architecture.svg" title="Docker Architecture" width=640></p>
 
@@ -38,7 +42,40 @@ Docker objects are various entities used to assemble an application in Docker. O
 
 ***
 
-### using the Docker CLI 
+### Getting Started with Docker :whale:
+
+First, you need to open a user account on [Docker.com](https://www.docker.com).
+
+Then, to start using Docker, you need to have either installed [Github Desktop](https://docs.docker.com/get-docker/) on your machine or have access to a [Github Codespaces](https://github.com/features/codespaces) developing environment on an Organization Github.
+
+To start practicing running a docker image, input the following command on the terminal:
+```
+docker run -d -p 80:80 docker/getting-started
+``` 
+where the options:
+- `-d` will make the program run _dettached_ from the terminal (background mode).
+- `-p 80:80`, specifies that the Docker container can be accessed via a browser thru the port `80`.
+
+If there was no previous docker image, the program will download from the [Docker Hub Registry](https://hub.docker.com) and install it before running.
+
+Once your Docker container starts running,  you can access the application via a browser by typing:
+
+```
+https://localhost:80
+```
+
+
+
+
+
+### Basic Docker commands :computer:
+
+| Command | Description |
+| :--      | :--        |
+|   
+
+
+
 
 
 ***
