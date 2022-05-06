@@ -25,7 +25,7 @@ The [Docker software as a service](https://hub.docker.com) consists of three com
 * The _Docker daemon_, called `dockerd`, which is a process that manages Docker containers and handles container objects. The daemon _listens for requests_ sent via the Docker Engine [API](https://en.wikipedia.org/wiki/API).
 * The _Docker client program_, called `docker`, provides a [command-line interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface), that allows users to interact with _Docker daemons_.
 
-> **Note**: There is a _Docker Engine_ called [_Docker Desktop_](https://docs.docker.com/desktop/), available for [MacOS/Windows/Linux](https://docs.docker.com/engine/install/) that includes a _Docker daemon_ and _Docker client (CLI)_ and other tools to run locally on your machine.
+> :memo: **Note**: There is a _Docker Engine_ called [_Docker Desktop_](https://docs.docker.com/desktop/), available for [MacOS/Windows/Linux](https://docs.docker.com/engine/install/) that includes a _Docker daemon_ and _Docker client (CLI)_ and other tools to run locally on your machine.
 
 **Objects**: 
 
@@ -44,36 +44,51 @@ Docker objects are various entities used to assemble an application in Docker. O
 
 ### Getting Started with Docker :whale:
 
-First, you need to open a user account on [Docker.com](https://www.docker.com).
+:information_source: First, you need to open a user account on [Docker.com](https://www.docker.com).
 
-Then, to start using Docker, you need to have either installed [Github Desktop](https://docs.docker.com/get-docker/) on your machine or have access to a [Github Codespaces](https://github.com/features/codespaces) developing environment on an Organization Github.
+Then, to start using Docker, you need to have either installed [Docker Desktop](https://docs.docker.com/get-docker/) on your machine or have access to a [Github Codespaces](https://github.com/features/codespaces) developing environment on an Organization Github.
 
 To start practicing running a docker image, input the following command on the terminal:
 ```
-docker run -d -p 80:80 docker/getting-started
+docker run -d --rm -p 80:80 docker/getting-started
 ``` 
 where the options:
 - `-d` will make the program run _dettached_ from the terminal (background mode).
-- `-p 80:80`, specifies that the Docker container can be accessed via a browser thru the port `80`.
+- `--rm` eliminates the docker image from the cache memory after the image stops running.
+- `-p 80:80`, specifies that the Docker container can be accessed via a browser thru the standard HTML port `80`.
 
 If there was no previous docker image, the program will download from the [Docker Hub Registry](https://hub.docker.com) and install it before running.
 
-Once your Docker container starts running,  you can access the application via a browser by typing:
-
+Once your Docker container starts running,  you can access the application via a browser by going to the URL address:
 ```
-https://localhost:80
+https://localhost:8080
 ```
+From the terminal you can list the running containers by typing: `docker ps -a` or `docker container ls`. These commands will return information of the running containers (`CONTAINER ID`, `IMAGE`, `COMMAND`, `CREATED`, `STATUS`, `PORT`, `NAME`). The `CONTAINER ID` and `IMAGE` will be used as an argument for other docker commands. The `CONTAINER_ID` and `NAME` tags, change every run. 
 
-
-
-
+ 
 
 ### Basic Docker commands :computer:
 
+**Initial commands:**
 | Command | Description |
 | :--      | :--        |
-|   
+| `docker --help` | List all Docker command options |
+| `docker create IMAGE_NAME` | Searches Docker Hub for that image, downloads it to your system and creates a stopped container. |
+| `docker run [Options] IMAGE_NAME` |  If image is not found, will search Docker Hub, download it and run it. |
+| `docker images` or `docker ps -a` | List the running containers | 
+| `docker -rm CONTAINER_ID`      | Removes a container 
 
+
+**Docker Start/Stop/Restart/Pause/Unpause `CONTAINER_ID`:**.
+
+(:memo: _Note_: We can substitute the full `CONTAINER_ID`string with the first 3 or 4 unique characters of the ID)
+| Command | Description |
+| :--     | :--         |
+| `docker start CONTAINER_ID` |  Starts a stopped container | 
+| `docker stop CONTAINER_ID` |  Stops a running container |
+| `docker restart CONTAINER_ID` |  Restarts a stopped container |
+| `docker pause CONTAINER_ID` |  Pauses a running container |
+| `docker unpause CONTAINER_ID` | Resumes a paused container |
 
 
 
