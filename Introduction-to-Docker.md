@@ -148,9 +148,9 @@ Unfortunately when the Alpine docker container, we will loose all of our work. W
 
 To save a copy of the file we created inside the Alpine docker container, we can use the `docker container cp` command to copy files/folders between a container and the local filesystem.
 ```
-docker container cp AlpineLinux:/tmp/sample.txt ./
+docker container cp AlpineLinux:/tmp/sample.txt .
 ```
-Will copy the file `sample.txt` from the `/tmp` directory of docker running container into the present working directory in the terminal you are working. The copy command works in both directions to get information into the docker container or out of it.
+Will copy the file `sample.txt` from the `/tmp` directory of docker running container into the present working directory `.` in the terminal you are working. The copy command works in both directions to get information into the docker container or out of it.
 
 ### Customizing a Docker image.
 
@@ -236,7 +236,7 @@ From the terminal you can list the running containers by typing: `docker ps -a` 
 ***
 
 Created: 05/03/2022 (C. Lizarraga); 
-Last update: 05/04/2022 (C. Lizarraga)
+Last update: 05/09/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
