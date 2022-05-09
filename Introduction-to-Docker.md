@@ -86,9 +86,11 @@ This message shows that your installation appears to be working correctly. ...
 **Container and Image manipulation**:
 | Command | Description |
 | :--  | :--  |
+| `docker container --help` | List Docker container options |
 | `docker container ps` or `docker ps`  | List the running containers | 
 | `docker container ps -a` or `docker ps -a` | Lists all active containers status |
-| `docker container rm CONTAINER_ID`  or `docker rm CONTAINER_ID`  | Removes a container by ID | 
+| `docker container rm CONTAINER_ID`  or `docker rm CONTAINER_ID`  | Removes a container by ID |
+| `docker image --help` | List Docker image options | 
 | `docker image ls` | Lists available local static docker images |
 | `docker image rm IMAGE_ID` | Removes a specific static docker image | 
 
@@ -104,24 +106,55 @@ This message shows that your installation appears to be working correctly. ...
 | `docker pause CONTAINER_ID` |  Pauses a running container |
 | `docker unpause CONTAINER_ID` | Resumes a paused container |
 
+**Docker Volumes**:
+| Command | Description |
+| :--     | :--         |
+| `docker volume --help`| List Docker volume options |
+| `docker volume ls` | List available volumes |
+| `docker volume create _myvol_` |  Create a local volume named `_myvol_` |
+| `docker volume inspect _myvol_` | Returns volume general description | 
+| `docker volume rm _myvol_ `|  Removes the specific volume |
+
+
 ##### Exercise 2. Running an Alpine Linux docker image. 
 
-Next we will run a minimal Docker image based on [Alpine Linux](https://hub.docker.com/_/alpine) with a complete package index and it is only 5 MB in size. 
+Next we will run a minimal Docker image based on [Alpine Linux](https://hub.docker.com/_/alpine) named `alpine`,  which is only 5 MB in size. 
+
+Let's create a local volume called `myvol`.
+```
+docker volume create myvol
+```
+And type `docker volume ls` and find out what `docker volume inspect myvol`.
+
+The local volumes can be assigned to a docker container using the `-v myvol:/tmp` option, where `myvol` will track changes in docker container `/tmp` directory. 
 
 Run
 ```
-docker run -it --rm alpine
+docker run -it --rm -v myvol:/tmp -name AlpineLinux alpine
 ```
 This command will download the latest docker image of Alpine Linux, and run a docker container, where we have introduced the docker options:
 * `-it`, which runs ion interactive mode inside the terminal.
 * The `--rm` option tells the docker CLI to remove the cached image from memory when we finish.
+* The `-v myvol:/tmp` assigns equivalency between my volume `myvol` and the `/tmp` directory in the docker container.
+* The `-name` option assigns a specific static name `AlpineLinux` to our running docker container. If we don't specify a name, the docker system will assign one in a random fashion every run.
+   
 
-Explore the Alpine container doing the following:
+Next, explore the Alpine container doing the following:
 * Use the `apk update` command, to update the available packages list.
 * If you want to use the `nano` editor, you will find that it is not installed. Use `apk add nano` to install it.
-* Change directory to `/tmp` and edit a text file and save it.
+* Change directory to `/tmp` and edit a `sample.txt` text file and save it.
 
 Unfortunately when the Alpine docker container, we will loose all of our work. We need to find the way of importing and saving our work in an external work directory, available from the docker container. 
+
+To save a copy of the file we created inside the Alpine docker container, we can use the `docker container cp` command to copy files/folders between a container and the local filesystem.
+```
+docker container cp AlpineLinux:/tmp/sample.txt ./
+```
+Will copy the file `sample.txt` from the `/tmp` directory of docker running container into the present working directory in the terminal you are working.   
+
+
+
+
 
 ### Docker containers external Volume mounts.
 
