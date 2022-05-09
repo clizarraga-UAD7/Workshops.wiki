@@ -237,8 +237,8 @@ From the terminal you can list the running containers by typing: `docker ps -a` 
 
 ***
 
-Created: 05/03/2022 (C. Lizarraga); 
-Last update: 05/09/2022 (C. Lizarraga)
+Created: 05/03/2022 (C. Lizárraga); 
+Last update: 05/09/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
