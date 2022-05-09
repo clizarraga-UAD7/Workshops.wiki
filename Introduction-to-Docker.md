@@ -42,11 +42,95 @@ Docker objects are various entities used to assemble an application in Docker. O
 
 ***
 
+### Docker images at Docker Hub
+
+Docker Hub ([https://hub.docker.com](https://hub.docker.com)), is the official repository for images. 
+
+Some popular images are: 
+* [Hello World](https://hub.docker.com/_/hello-world). Used for testing your Docker Engine installation. (To download it type: `docker pull hello-world`). 
+* [Alpine](https://hub.docker.com/_/alpine). It is a minimal Linux image less than 5MB in size. (To download it type: `docker pull alpine`).
+* [rocker/rstudio](https://hub.docker.com/r/rocker/rstudio). RStudio image. (To download: `docker pull rocker/rstudio`)  
+* [jupyter/datascience-notebook](https://hub.docker.com/r/jupyter/datascience-notebook/). Jupyter Notebook Data Science Stack. (To download: `docker pull jupyter/datascience-notebook`)
+* [pangeo/pangeo-notebook](https://hub.docker.com/r/pangeo/pangeo-notebook). Pangeo big data geosciences. (To download: `docker pull pangeo/pangeo-notebook`).
+
+***
+
 ### Getting Started with Docker :whale:
 
 :information_source: First, you need to open a user account on [Docker.com](https://www.docker.com).
 
 Then, to start using Docker, you need to have either installed [Docker Desktop](https://docs.docker.com/get-docker/) on your machine or have access to a [Github Codespaces](https://github.com/features/codespaces) developing environment on an Organization Github.
+
+##### Exercise 1. Testing your Docker environment with the hello-world docker image.
+
+You can do a simple test, running the hello-world docker application. 
+
+`docker run hello-world`
+
+The docker API will download the `hello-world` image and run it as a container and you should be getting back a message as a result of the action
+
+```
+Hello from Docker!
+This message shows that your installation appears to be working correctly. ...
+```
+
+### Basic Docker commands :computer:
+
+**Initial commands:**
+| Command | Description |
+| :--      | :--        |
+| `docker --help` | List all Docker command options |
+| `docker create IMAGE_NAME` | Searches Docker Hub for that image, downloads it to your system and creates a stopped container. |
+| `docker run [Options] IMAGE_NAME` |  If image is not found, will search Docker Hub, download it and run it. |
+
+**Container and Image manipulation**:
+| Command | Description |
+| :--  | :--  |
+| `docker container ps` or `docker ps`  | List the running containers | 
+| `docker container ps -a` or `docker ps -a` | Lists all active containers status |
+| `docker container rm CONTAINER_ID`  or `docker rm CONTAINER_ID`  | Removes a container by ID | 
+| `docker image ls` | Lists available local static docker images |
+| `docker image rm IMAGE_ID` | Removes a specific static docker image | 
+
+(:memo: _Note_: We can substitute the full `CONTAINER_ID` or `IMAGE_ID` string, with the first 3 or 4 unique characters of the ID)
+
+**Docker Start/Stop/Restart/Pause/Unpause `CONTAINER_ID`:**.
+
+| Command | Description |
+| :--     | :--         |
+| `docker start CONTAINER_ID` |  Starts a stopped container | 
+| `docker stop CONTAINER_ID` |  Stops a running container |
+| `docker restart CONTAINER_ID` |  Restarts a stopped container |
+| `docker pause CONTAINER_ID` |  Pauses a running container |
+| `docker unpause CONTAINER_ID` | Resumes a paused container |
+
+##### Exercise 2. Running an Alpine Linux docker image. 
+
+Next we will run a minimal Docker image based on [Alpine Linux](https://hub.docker.com/_/alpine) with a complete package index and it is only 5 MB in size. 
+
+Run
+```
+docker run -it --rm alpine
+```
+This command will download the latest docker image of Alpine Linux, and run a docker container, where we have introduced the docker options:
+* `-it`, which runs ion interactive mode inside the terminal.
+* The `--rm` option tells the docker CLI to remove the cached image from memory when we finish.
+
+Explore the Alpine container doing the following:
+* Use the `apk update` command, to update the available packages list.
+* If you want to use the `nano` editor, you will find that it is not installed. Use `apk add nano` to install it.
+* Change directory to `/tmp` and edit a text file and save it.
+
+Unfortunately when the Alpine docker container, we will loose all of our work. We need to find the way of importing and saving our work in an external work directory, available from the docker container. 
+
+### Docker containers external Volume mounts.
+
+   
+
+
+
+
+##### Exercise 3. Run a web application based on NGINX.
 
 To start practicing running a docker image, input the following command on the terminal:
 ```
@@ -64,33 +148,6 @@ Once your Docker container starts running,  you can access the application via a
 https://localhost:8080
 ```
 From the terminal you can list the running containers by typing: `docker ps -a` or `docker container ls`. These commands will return information of the running containers (`CONTAINER ID`, `IMAGE`, `COMMAND`, `CREATED`, `STATUS`, `PORT`, `NAME`). The `CONTAINER ID` and `IMAGE` will be used as an argument for other docker commands. The `CONTAINER_ID` and `NAME` tags, change every run. 
-
- 
-
-### Basic Docker commands :computer:
-
-**Initial commands:**
-| Command | Description |
-| :--      | :--        |
-| `docker --help` | List all Docker command options |
-| `docker create IMAGE_NAME` | Searches Docker Hub for that image, downloads it to your system and creates a stopped container. |
-| `docker run [Options] IMAGE_NAME` |  If image is not found, will search Docker Hub, download it and run it. |
-| `docker images` or `docker ps -a` | List the running containers | 
-| `docker -rm CONTAINER_ID`      | Removes a container 
-
-
-**Docker Start/Stop/Restart/Pause/Unpause `CONTAINER_ID`:**.
-
-(:memo: _Note_: We can substitute the full `CONTAINER_ID`string with the first 3 or 4 unique characters of the ID)
-| Command | Description |
-| :--     | :--         |
-| `docker start CONTAINER_ID` |  Starts a stopped container | 
-| `docker stop CONTAINER_ID` |  Stops a running container |
-| `docker restart CONTAINER_ID` |  Restarts a stopped container |
-| `docker pause CONTAINER_ID` |  Pauses a running container |
-| `docker unpause CONTAINER_ID` | Resumes a paused container |
-
-
 
 
 ***
