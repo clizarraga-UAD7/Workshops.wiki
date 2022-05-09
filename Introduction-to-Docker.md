@@ -130,7 +130,7 @@ The local volumes can be assigned to a docker container using the `-v myvol:/tmp
 
 Run
 ```
-docker run -it --rm -v myvol:/tmp -name AlpineLinux alpine
+docker run -it --rm -v myvol:/tmp --name AlpineLinux alpine
 ```
 This command will download the latest docker image of Alpine Linux, and run a docker container, where we have introduced the docker options:
 * `-it`, which runs ion interactive mode inside the terminal.
@@ -150,18 +150,68 @@ To save a copy of the file we created inside the Alpine docker container, we can
 ```
 docker container cp AlpineLinux:/tmp/sample.txt ./
 ```
-Will copy the file `sample.txt` from the `/tmp` directory of docker running container into the present working directory in the terminal you are working.   
+Will copy the file `sample.txt` from the `/tmp` directory of docker running container into the present working directory in the terminal you are working. The copy command works in both directions to get information into the docker container or out of it.
 
+### Customizing a Docker image.
 
+If we start with a Docker image base, and we would like to add some additional packages to fit our needs, the we need to configure a `Dockerfile` and build a new Docker image. 
 
+Say, we want to enhance out Alpine Linux base image and add an editor and also being able to compile code in C. So, we proceed to add a `nano` editor and an essential C developer kit.    
 
+Create/Edit a file named `Dockerfile` in one of your directories.
+```
+# The base image
+FROM alpine:latest
 
-### Docker containers external Volume mounts.
+# Install dev environment (editors & gcc compilers)
+RUN apk update && \
+    apk add nano && \
+    apk add alpine-sdk
 
-   
+```
+Then we can build a new customized Alpine Linux for software development, using the following command
+```
+docker build -t linux/alpine-sdk:latest /.
+```
+The `-t` flag option is the tag name `linux/alpine-sdk:latest` for the customized docker image. 
 
+After running the above command, we can see that now we have a new docker image in our list.
+```
+docker image list
+```
 
+Now we can run the new docker image and test it.
+```
+docker run -it --rm \
+  --name alpine-sdk -v myvol:/home/src \
+  linux/alpine-sdk:latest
+```
 
+Edit/copy the usual Hello World! in C (hello.c), using the `nano`editor 
+```
+// Simple C program to display "Hello World"
+  
+// Header file for input output functions
+#include <stdio.h>
+  
+// main function -
+// where the execution of program begins
+int main()
+{
+  
+    // prints hello world
+    printf("Hello World! \n");
+  
+    return 0;
+}
+```
+
+Then compile and run it.
+```
+gcc -o hello hello.c
+hello
+```
+and see if your program worked. 
 
 ##### Exercise 3. Run a web application based on NGINX.
 
