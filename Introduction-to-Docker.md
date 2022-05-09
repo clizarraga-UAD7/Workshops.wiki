@@ -187,7 +187,9 @@ docker run -it --rm \
   linux/alpine-sdk:latest
 ```
 
-Edit/copy the usual Hello World! in C (hello.c), using the `nano`editor 
+In your Docker container change directory to `/home/src`.
+Edit/copy the usual Hello World! in C (`hello.c`), using the `nano` editor:
+
 ```
 // Simple C program to display "Hello World"
   
@@ -209,7 +211,7 @@ int main()
 Then compile and run it.
 ```
 gcc -o hello hello.c
-hello
+./hello
 ```
 and see if your program worked. 
 
