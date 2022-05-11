@@ -48,7 +48,7 @@ Docker objects are various entities used to assemble an application in Docker. O
 
 ***
 
-### Docker images at Docker Hub
+### Docker images at Docker Hub :whale:
 
 Docker Hub ([https://hub.docker.com](https://hub.docker.com)), is the official repository for images. 
 
@@ -131,7 +131,7 @@ From the terminal you can list the running containers by typing: `docker ps -a` 
 
 #### Exercise 2. Running an Alpine Linux docker image. 
 
-Next we will run a minimal Docker image based on [Alpine Linux](https://hub.docker.com/_/alpine) named `alpine`,  which is only 5 MB in size. 
+Next we will run a minimal Docker image based on [Alpine Linux](https://hub.docker.com/_/alpine) named `alpine`,  which is only 5 MB in size. :penguin:
 
 Let's create a local volume called `myvol`.
 ```
@@ -167,7 +167,7 @@ Will copy the file `sample.txt` from the `/tmp` directory of docker running cont
 
 Once you finish using this container, from a terminal enter `docker ps -a` to find the CONTAINER_ID, then enter `docker stop CONTAINER_ID`. Remember you can stop it, pause/unpause or restart later. 
 
-### Customizing a Docker image.
+### Customizing a Docker image :whale:
 
 If we start with a Docker image base, and we would like to add some additional packages to fit our needs, the we need to configure a `Dockerfile` and build a new Docker image. 
 
@@ -230,7 +230,7 @@ gcc -o hello hello.c
 ```
 and see if your program worked. 
 
-#### Exercise 3. Running a RStudio Server
+#### Exercise 3. Running a RStudio Server.
 
 If we use RStudio for data analysis, then the Docker image `rocker/rstudio` can be used.
 
@@ -256,9 +256,9 @@ We are all set.
 
 To stop the RStudio session, we need to save all our work from inside the RStudio container and then quit our session. Then use the command `docker stop CONTAINER_ID` to stop it.  
 
-See more information and R Docker Images options in [The Rocker Project](https://www.rocker-project.org).   
+See more information and R Docker Images options in [The Rocker Project](https://www.rocker-project.org). :rocket:   
 
-#### Exercise 4. Running a Jupyter Notebook
+#### Exercise 4. Running a Jupyter Notebook.
 
 Next, we show how to start a personal Jupyter Lab Notebook server in a local Docker container running the `jupyter/datascience-notebook` Docker image. 
 
@@ -314,7 +314,7 @@ https://localhost:80
 
 ***
 
-### Basic References
+### Basic References :whale:
 
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * [Docker Hub - Container Images Library](https://hub.docker.com)
