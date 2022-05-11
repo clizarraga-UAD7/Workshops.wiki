@@ -178,6 +178,12 @@ Create/Edit a file named `Dockerfile` in one of your directories.
 # The base image
 FROM alpine:latest
 
+LABEL author="your-name" 
+LABEL email="your@email-address"
+LABEL version="v1.0"
+LABEL description="This is your first Dockerfile"
+LABEL date_created="2022-05-10"
+
 # Install dev environment (editors & gcc compilers)
 RUN apk update && \
     apk add nano && \
@@ -236,7 +242,9 @@ If we use RStudio for data analysis, then the Docker image `rocker/rstudio` can 
 
 To run it, from a terminal we enter the following command: 
 ```
-docker run -it --rm -v $(pwd):/home/rstudio -e PASSWORD=rs_rocks -p 8787:8787 rocker/rstudio:latest
+docker run -it --rm \ 
+   -v $(pwd):/home/rstudio -e PASSWORD=rs_rocks \ 
+   -p 8787:8787 rocker/rstudio:latest
 ```
 Where the options we have used are:
 
@@ -263,15 +271,17 @@ See more information and R Docker Images options in [The Rocker Project](https:/
 Next, we show how to start a personal Jupyter Lab Notebook server in a local Docker container running the `jupyter/datascience-notebook` Docker image. 
 
 ```
- docker run -it --rm -p 8888:8888 -v "${PWD}":/home/jovyan/work jupyter/datascience-notebook 
+ docker run -it --rm \
+   -v "${PWD}":/home/jovyan/work \
+   -p 8888:8888 jupyter/datascience-notebook 
 ```
 Where the following options are used:
 
 - `-it`, it keeps the process running on the used terminal, where all the process log is being received.
 - `--rm`, will delete the container image after it stops.
+- `-v "${PWD}":/home/jovyan/work`, will link the present working directory of the terminal running the process and the container directory `/home/jovyan/work`, which will appear on the Files section of the Jupyter Notebook.
 - `-p 8888:8888` refers to the numeric port mapping, `-p External:Internal`. The external port number will be used to connect to the local machine running the container via `http://127.0.0.1:8888/lab?token=TOKEN_ID`.
-- `-v "${PWD}":/home/jovyan/work`, will link the present working directory of the terminal running the process and the container directory `/home/jovyan/work`, which will appear on the Files section of the Jupyter Notebook.  
-
+  
 By running the above command, the terminal will receive all messages off the running container. Look for lines similar to the following, that returns the instructions how to access your container. 
 
 ```
