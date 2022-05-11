@@ -67,7 +67,7 @@ Some popular images are:
 
 Then, to start using Docker, you need to have either installed [Docker Desktop](https://docs.docker.com/get-docker/) on your machine or have access to a [Github Codespaces](https://github.com/features/codespaces) developing environment on an Organization Github.
 
-##### Exercise 1. Testing your Docker environment with the hello-world docker image.
+#### Exercise 1. Testing your Docker environment with the hello-world docker image.
 
 You can do a simple test, running the hello-world docker application. 
 
@@ -129,7 +129,7 @@ From the terminal you can list the running containers by typing: `docker ps -a` 
 | `docker volume rm _myvol_ `|  Removes the specific volume |
 
 
-##### Exercise 2. Running an Alpine Linux docker image. 
+#### Exercise 2. Running an Alpine Linux docker image. 
 
 Next we will run a minimal Docker image based on [Alpine Linux](https://hub.docker.com/_/alpine) named `alpine`,  which is only 5 MB in size. 
 
@@ -230,25 +230,35 @@ gcc -o hello hello.c
 ```
 and see if your program worked. 
 
-##### Exercise 3. Run a web application based on NGINX.
+#### Exercise 3. Running a RStudio Server
 
-To start practicing running a docker image, input the following command on the terminal:
+If we use RStudio for data analysis, then the Docker image `rocker/rstudio` can be used.
+
+To run it, from a terminal we enter the following command: 
 ```
-docker run -d --rm -p 80:80 docker/getting-started
-``` 
-where the options:
-- `-d` will make the program run _dettached_ from the terminal (background mode).
-- `--rm` eliminates the docker image from the cache memory after the image stops running.
-- `-p 80:80`, specifies that the Docker container can be accessed via a browser thru the standard HTML port `80`.
-
-If there was no previous docker image, the program will download from the [Docker Hub Registry](https://hub.docker.com) and install it before running.
-
-Once your Docker container starts running,  you can access the application via a browser by going to the URL address:
+docker run -it --rm -v $(pwd):/home/rstudio -e PASSWORD=rs_rocks -p 8787:8787 rocker/rstudio:latest
 ```
-https://localhost:80
-```
+Where the options we have used are:
 
-##### Exercise 4. Running a Jupyter Notebook
+- `-it`, it keeps the process running on the used terminal, where all the process log is being received.
+- `--rm`, will delete the container image after it stops.
+- `-v "$(pwd)":/home/rstudio`, will link the present working directory of the terminal running the process and the rstudio container directory `/home/rstudio`.
+- `-e PASSWORD=rs_rocks`, we are setting a login password for the default user `rstudio`.
+- `-p 8787:8787` are the internal and external ports to connect via the browser.
+
+We then connect via browser to the RStudio Docker container landing page: `http://localhost:8787`
+
+To login use username `rstudio` and the set password `rs_rocks`.  
+
+Since we mapped our local present working directory to the `/home/rstudio` directory, all our R scripts can be accessed from there. Any saved edit will be saved in our local directory.
+
+We are all set.
+
+To stop the RStudio session, we need to save all our work from inside the RStudio container and then quit our session. Then use the command `docker stop CONTAINER_ID` to stop it.  
+
+See more information and R Docker Images options in [The Rocker Project](https://www.rocker-project.org).   
+
+#### Exercise 4. Running a Jupyter Notebook
 
 Next, we show how to start a personal Jupyter Lab Notebook server in a local Docker container running the `jupyter/datascience-notebook` Docker image. 
 
@@ -279,6 +289,27 @@ You can copy a Jupyter Notebook into the working directory where your terminal i
 To stop the Jupyter Notebook container, you can use the usual way of exiting by doing twice `Ctrl-C` to shut down the kernel, or you can use the standard `docker stop CONTAINER_ID`. 
 
 You can read more information about how to use this Docker image at [Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html)
+
+
+<!-- a normal html comment 
+##### Exercise 3. Run a web application based on NGINX.
+
+To start practicing running a docker image, input the following command on the terminal:
+```
+docker run -d --rm -p 80:80 docker/getting-started
+``` 
+where the options:
+- `-d` will make the program run _dettached_ from the terminal (background mode).
+- `--rm` eliminates the docker image from the cache memory after the image stops running.
+- `-p 80:80`, specifies that the Docker container can be accessed via a browser thru the standard HTML port `80`.
+
+If there was no previous docker image, the program will download from the [Docker Hub Registry](https://hub.docker.com) and install it before running.
+
+Once your Docker container starts running,  you can access the application via a browser by going to the URL address:
+```
+https://localhost:80
+```
+-->
 
 
 ***
