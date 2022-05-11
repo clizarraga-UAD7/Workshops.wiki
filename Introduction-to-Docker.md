@@ -25,7 +25,13 @@ The [Docker software as a service](https://hub.docker.com) consists of three com
 * The _Docker daemon_, called `dockerd`, which is a process that manages Docker containers and handles container objects. The daemon _listens for requests_ sent via the Docker Engine [API](https://en.wikipedia.org/wiki/API).
 * The _Docker client program_, called `docker`, provides a [command-line interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface), that allows users to interact with _Docker daemons_.
 
-> :memo: **Note**: There is a _Docker Engine_ called [_Docker Desktop_](https://docs.docker.com/desktop/), available for [MacOS/Windows/Linux](https://docs.docker.com/engine/install/) that includes a _Docker daemon_ and _Docker client (CLI)_ and other tools to run locally on your machine.
+<details close>
+
+  <summary> :memo: Note: (click to open)</summary>
+
+>  There is a _Docker Engine_ called [_Docker Desktop_](https://docs.docker.com/desktop/), available for [MacOS/Windows/Linux](https://docs.docker.com/engine/install/) that includes a _Docker daemon_ and _Docker client (CLI)_ and other tools to run locally on your machine.
+
+</details>
 
 **Objects**: 
 
@@ -94,7 +100,14 @@ This message shows that your installation appears to be working correctly. ...
 | `docker image ls` | Lists available local static docker images |
 | `docker image rm IMAGE_ID` | Removes a specific static docker image | 
 
-(:memo: _Note_: We can substitute the full `CONTAINER_ID` or `IMAGE_ID` string, with the first 3 or 4 unique characters of the ID)
+From the terminal you can list the running containers by typing: `docker ps -a` or `docker container ls`. These commands will return information of the running containers (`CONTAINER ID`, `IMAGE`, `COMMAND`, `CREATED`, `STATUS`, `PORT`, `NAME`). The `CONTAINER ID` and `IMAGE` will be used as an argument for other docker commands. The `CONTAINER_ID` and `NAME` tags, change every run. 
+
+<details close>
+
+  <summary> :memo: Note: (click to open)</summary>
+(We can substitute the full `CONTAINER_ID` or `IMAGE_ID` string, with the first 3 or 4 unique characters of the ID)
+
+</details>
 
 **Docker Start/Stop/Restart/Pause/Unpause `CONTAINER_ID`:**.
 
@@ -152,6 +165,8 @@ docker container cp AlpineLinux:/tmp/sample.txt .
 ```
 Will copy the file `sample.txt` from the `/tmp` directory of docker running container into the present working directory `.` in the terminal you are working. The copy command works in both directions to get information into the docker container or out of it.
 
+Once you finish using this container, from a terminal enter `docker ps -a` to find the CONTAINER_ID, then enter `docker stop CONTAINER_ID`. Remember you can stop it, pause/unpause or restart later. 
+
 ### Customizing a Docker image.
 
 If we start with a Docker image base, and we would like to add some additional packages to fit our needs, the we need to configure a `Dockerfile` and build a new Docker image. 
@@ -171,9 +186,9 @@ RUN apk update && \
 ```
 Then we can build a new customized Alpine Linux for software development, using the following command
 ```
-docker build -t linux/alpine-sdk:latest /.
+docker build -t linux/alpine-sdk:latest .
 ```
-The `-t` flag option is the tag name `linux/alpine-sdk:latest` for the customized docker image. 
+The `-t` flag option is the tag name `linux/alpine-sdk:latest` for the customized docker image. The last `.` in the above command tells it the location of the `Dockerfile`, in this case is the present working directory. 
 
 After running the above command, we can see that now we have a new docker image in our list.
 ```
@@ -230,15 +245,58 @@ If there was no previous docker image, the program will download from the [Docke
 
 Once your Docker container starts running,  you can access the application via a browser by going to the URL address:
 ```
-https://localhost:8080
+https://localhost:80
 ```
-From the terminal you can list the running containers by typing: `docker ps -a` or `docker container ls`. These commands will return information of the running containers (`CONTAINER ID`, `IMAGE`, `COMMAND`, `CREATED`, `STATUS`, `PORT`, `NAME`). The `CONTAINER ID` and `IMAGE` will be used as an argument for other docker commands. The `CONTAINER_ID` and `NAME` tags, change every run. 
+
+##### Exercise 4. Running a Jupyter Notebook
+
+Next, we show how to start a personal Jupyter Lab Notebook server in a local Docker container running the `jupyter/datascience-notebook` Docker image. 
+
+```
+ docker run -it --rm -p 8888:8888 -v "${PWD}":/home/jovyan/work jupyter/datascience-notebook 
+```
+Where the following options are used:
+
+- `-it`, it keeps the process running on the used terminal, where all the process log is being received.
+- `--rm`, will delete the container image after it stops.
+- `-p 8888:8888` refers to the numeric port mapping, `-p External:Internal`. The external port number will be used to connect to the local machine running the container via `http://127.0.0.1:8888/lab?token=TOKEN_ID`.
+- `-v "${PWD}":/home/jovyan/work`, will link the present working directory of the terminal running the process and the container directory `/home/jovyan/work`, which will appear on the Files section of the Jupyter Notebook.  
+
+By running the above command, the terminal will receive all messages off the running container. Look for lines similar to the following, that returns the instructions how to access your container. 
+
+```
+To access the server, open this file in a browser:
+        file:///home/jovyan/.local/share/jupyter/runtime/jpserver-7-open.html
+    Or copy and paste one of these URLs:
+        http://43ec85338263:8888/lab?token=e53fd4dfeaca90cc78df58d1bde9bfb941f94041052eb5f6
+     or http://127.0.0.1:8888/lab?token=e53fd4dfeaca90cc78df58d1bde9bfb941f94041052eb5f6
+```
+
+Copy the last line and copy it into a Web Browser Tab, and you are ready to start working. 
+
+You can copy a Jupyter Notebook into the working directory where your terminal is running, and it will show inside the Jupyter container, since the local directory is mapped to the working directory in the Jupyter Notebook. All changes made will be saved to the local machine.
+
+To stop the Jupyter Notebook container, you can use the usual way of exiting by doing twice `Ctrl-C` to shut down the kernel, or you can use the standard `docker stop CONTAINER_ID`. 
+
+You can read more information about how to use this Docker image at [Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/index.html)
 
 
 ***
 
+### Basic References
+
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+* [Docker Hub - Container Images Library](https://hub.docker.com)
+* [Docker overview](https://docs.docker.com/get-started/overview/)
+* [Docker Educational Resources](https://docs.docker.com/get-started/resources/)
+* [Docker Documentation](https://docs.docker.com)
+* [Docker command line reference](https://docs.docker.com/engine/reference/commandline/cli/)
+* [Docker Community](https://www.docker.com/community/)
+
+***
+
 Created: 05/03/2022 (C. Lizárraga); 
-Last update: 05/09/2022 (C. Lizárraga)
+Last update: 05/10/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
