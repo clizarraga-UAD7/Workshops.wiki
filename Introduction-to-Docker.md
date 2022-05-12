@@ -25,9 +25,7 @@ The [Docker software as a service](https://hub.docker.com) consists of three com
 * The _Docker daemon_, called `dockerd`, which is a process that manages Docker containers and handles container objects. The daemon _listens for requests_ sent via the Docker Engine [API](https://en.wikipedia.org/wiki/API).
 * The _Docker client program_, called `docker`, provides a [command-line interface (CLI)](https://en.wikipedia.org/wiki/Command-line_interface), that allows users to interact with _Docker daemons_.
 
-<details close>
-
-  <summary> :memo: Note: (click to open)</summary>
+<details><summary> :memo: Note: (click to open)</summary>
 
 >  There is a _Docker Engine_ called [_Docker Desktop_](https://docs.docker.com/desktop/), available for [MacOS/Windows/Linux](https://docs.docker.com/engine/install/) that includes a _Docker daemon_ and _Docker client (CLI)_ and other tools to run locally on your machine.
 
@@ -65,22 +63,42 @@ Some popular images are:
 
 :information_source: First, you need to open a user account on [Docker.com](https://www.docker.com).
 
-Then, to start using Docker, you need to have either installed [Docker Desktop](https://docs.docker.com/get-docker/) on your machine or have access to a [Github Codespaces](https://github.com/features/codespaces) developing environment on an Organization Github.
+Next, to use Docker, you need to have either installed [**Docker Desktop**](https://docs.docker.com/get-docker/) on your machine or have access to a [**Github Codespaces**](https://github.com/features/codespaces) developing environment in an Organization Github.
+
+Docker Desktop will install all docker tools for container development and deployment. It provides with all needed software for running containers in our local machine.  
+
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/DockerDesktop1.png" width=640 title="Docker Desktop">
+
+It is a good practice, to also have an integrated code development environment [**VS Code Editor**](https://code.visualstudio.com) installed in your computer, that allows you to easily synchronize files with Github repositories. Please install it on your machine. 
+
+Aside that you can develop code using VS Code, you can also add a collection of extensions to integrate Container development and deployment (Docker, Kubernetes, Google Cloud, Azure and others), work in Data Science (Python, Jupyter Notebooks, PyTorch, Azure ML and more). 
+
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/VSCode1.png?raw=true" width=640 title="VS Code IDE">
+
+We will assume that you have your environment ready to start working with Docker. 
 
 #### Exercise 1. Testing your Docker environment with the hello-world docker image.
+
+Open VSCode, and start a Terminal.
 
 You can do a simple test, running the hello-world docker application. 
 
 `docker run hello-world`
 
-The docker API will download the `hello-world` image and run it as a container and you should be getting back a message as a result of the action
+The docker API will download the `hello-world` latest image and run it as a container and you should be getting back a message as a result of the action
 
 ```
 Hello from Docker!
 This message shows that your installation appears to be working correctly. ...
 ```
+And it explains all the processes that were involved in printing the Hello World message to your Terminal.
 
+Next, we can enter the command: `docker ps -a` and the docker system will show a log history of containers that have been executed. Of the returned information, we need to note the CONTAINER_ID. We can clean these cache memory by executing the command `docker rm CONTAINER_ID`, it is sufficient to enter the first 3 unique characters of the `CONTAINER_ID`, we do not need to enter the full ID.   
+
+  
 ### Basic Docker commands :computer:
+
+The main docker command option is `--help`: `docker --help`
 
 **Initial commands:**
 | Command | Description |
