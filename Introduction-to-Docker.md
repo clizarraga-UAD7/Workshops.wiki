@@ -53,6 +53,7 @@ Docker Hub ([https://hub.docker.com](https://hub.docker.com)), is the official r
 Some popular images are: 
 * [Hello World](https://hub.docker.com/_/hello-world). Used for testing your Docker Engine installation. (To download it type: `docker pull hello-world`). 
 * [Alpine](https://hub.docker.com/_/alpine). It is a minimal Linux image less than 5MB in size. (To download it type: `docker pull alpine`).
+* [Ubuntu](https://hub.docker.com/_/ubuntu). Is an Ubuntu Linux distribution. (To download: `docker pull ubuntu`) 
 * [rocker/rstudio](https://hub.docker.com/r/rocker/rstudio). RStudio image. (To download: `docker pull rocker/rstudio`)  
 * [jupyter/datascience-notebook](https://hub.docker.com/r/jupyter/datascience-notebook/). Jupyter Notebook Data Science Stack. (To download: `docker pull jupyter/datascience-notebook`)
 * [pangeo/pangeo-notebook](https://hub.docker.com/r/pangeo/pangeo-notebook). Pangeo big data geosciences. (To download: `docker pull pangeo/pangeo-notebook`).
@@ -103,20 +104,24 @@ The main docker command option is `--help`: `docker --help`
 **Initial commands:**
 | Command | Description |
 | :--      | :--        |
-| `docker --help` | List all Docker command options |
-| `docker create IMAGE_NAME` | Searches Docker Hub for that image, downloads it to your system and creates a stopped container. |
-| `docker run [Options] IMAGE_NAME` |  If image is not found, will search Docker Hub, download it and run it. |
+| [`docker --help`](https://docs.docker.com/engine/reference/commandline/cli/) | List all Docker command options |
+| [`docker create IMAGE_NAME`](https://docs.docker.com/engine/reference/commandline/create/) | Searches Docker Hub for that image, downloads it to your system and creates a stopped container. |
+| [`docker run [Options] IMAGE_NAME`](https://docs.docker.com/engine/reference/commandline/run/) |  If image is not found, will search Docker Hub, download it and run it. |
+| [`docker rename CONTAINER NEW_NAME`](https://docs.docker.com/engine/reference/commandline/rename/) | Rename a container. |
+| [`docker search TERM`](https://docs.docker.com/engine/reference/commandline/search/) | Searches [Docker Hub](https://hub.docker.com) for images. |
 
+ 
 **Container and Image manipulation**:
 | Command | Description |
 | :--  | :--  |
-| `docker container --help` | List Docker container options |
-| `docker container ps` or `docker ps`  | List the running containers | 
-| `docker container ps -a` or `docker ps -a` | Lists all active containers status |
-| `docker container rm CONTAINER_ID`  or `docker rm CONTAINER_ID`  | Removes a container by ID |
-| `docker image --help` | List Docker image options | 
-| `docker image ls` | Lists available local static docker images |
-| `docker image rm IMAGE_ID` | Removes a specific static docker image | 
+| [`docker container --help`](https://docs.docker.com/engine/reference/commandline/container/) | List Docker container options |
+| [`docker container ls`](https://docs.docker.com/engine/reference/commandline/container_ls/)  | List containers |
+|  [`docker ps`](https://docs.docker.com/engine/reference/commandline/ps/)  | List the running containers | 
+|  `docker ps -a` | Lists all active containers status |
+| [`docker container rm CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/container_rm/)  or [`docker rm CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/rm/)  | Removes a container by ID |
+| [`docker image --help`](https://docs.docker.com/engine/reference/commandline/image/) | List Docker image options | 
+| [`docker image ls`](https://docs.docker.com/engine/reference/commandline/image_ls/) | Lists available local static docker images |
+| [`docker image rm IMAGE_ID`](https://docs.docker.com/engine/reference/commandline/image_rm/) or [`docker rmi IMAGE_ID](https://docs.docker.com/engine/reference/commandline/rmi/) | Removes a specific static docker image | 
 
 From the terminal you can list the running containers by typing: `docker ps -a` or `docker container ls`. These commands will return information of the running containers (`CONTAINER ID`, `IMAGE`, `COMMAND`, `CREATED`, `STATUS`, `PORT`, `NAME`). The `CONTAINER ID` and `IMAGE` will be used as an argument for other docker commands. The `CONTAINER_ID` and `NAME` tags, change every run. 
 
@@ -131,20 +136,20 @@ From the terminal you can list the running containers by typing: `docker ps -a` 
 
 | Command | Description |
 | :--     | :--         |
-| `docker start CONTAINER_ID` |  Starts a stopped container | 
-| `docker stop CONTAINER_ID` |  Stops a running container |
-| `docker restart CONTAINER_ID` |  Restarts a stopped container |
-| `docker pause CONTAINER_ID` |  Pauses a running container |
-| `docker unpause CONTAINER_ID` | Resumes a paused container |
+| [`docker start CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/start/) |  Starts a stopped container | 
+| [`docker stop CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/stop/) |  Stops a running container |
+| [`docker restart CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/restart/) |  Restarts a stopped container |
+| [`docker pause CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/pause/) |  Pauses a running container |
+| [`docker unpause CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/unpause/) | Resumes a paused container |
 
 **Docker Volumes**:
 | Command | Description |
 | :--     | :--         |
 | `docker volume --help`| List Docker volume options |
-| `docker volume ls` | List available volumes |
-| `docker volume create _myvol_` |  Create a local volume named `_myvol_` |
-| `docker volume inspect _myvol_` | Returns volume general description | 
-| `docker volume rm _myvol_ `|  Removes the specific volume |
+| [`docker volume ls`](https://docs.docker.com/engine/reference/commandline/volume_ls/) | List available volumes |
+| [`docker volume create _myvol_`](https://docs.docker.com/engine/reference/commandline/volume_create/) |  Create a local volume named `_myvol_` |
+| [`docker volume inspect _myvol_`](https://docs.docker.com/engine/reference/commandline/volume_inspect/) | Returns volume general description | 
+| [`docker volume rm _myvol_`](https://docs.docker.com/engine/reference/commandline/volume_rm/)|  Removes the specific volume |
 
 
 #### Exercise 2. Running an Alpine Linux docker image. 
@@ -187,7 +192,7 @@ Once you finish using this container, from a terminal enter `docker ps -a` to fi
 
 ### Customizing a Docker image :whale:
 
-If we start with a Docker image base, and we would like to add some additional packages to fit our needs, the we need to configure a `Dockerfile` and build a new Docker image. 
+If we start with a Docker image base, and we would like to customize it by adding some additional packages to fit our needs, the we need to configure a `Dockerfile` to build a new Docker image. 
 
 Say, we want to enhance out Alpine Linux base image and add an editor and also being able to compile code in C. So, we proceed to add a `nano` editor and an essential C developer kit.    
 
@@ -208,6 +213,40 @@ RUN apk update && \
     apk add alpine-sdk
 
 ```
+
+### List of instructions of Dockerfile
+
+The `Dockerfile` is a set of line instructions and does not have any file extension. 
+
+| Instruction | Description |
+| :-- | :--  |
+| [`FROM`](https://docs.docker.com/engine/reference/builder/#from)   |  Initializes a new build stage and sets the base image. |
+| `ARG`     | The `ARG` variable can be used before `RUN` to pass a default value. |
+|           | `ARG VERSION=latest` |     
+|           | `FROM base:${VERSION}` | |      |
+| [`RUN`](https://docs.docker.com/engine/reference/builder/#run) | Executes any command in a new layer on top of the current image and commits the results. |
+|        | `RUN <command>`. The command runs in a _shell_. |
+|        | `RUN ["executable", "param1", "param2"]`. The _exec_ form. |
+| `CMD` |  Also has 3 forms:  |
+|       | `CMD ["executable", "param1", "param2"]`. The _exec_ form (preferable). |
+|       | `CMD ["param1", "param2"]`. As _default parameters_ to _ENTRYPOINT_. |  
+|       | `CMD command param1 param2`. The _shell_ form.  |
+| [`LABEL`](https://docs.docker.com/engine/reference/builder/#label)  | Adds metadata to an image.   | 
+| [`EXPOSE`](https://docs.docker.com/engine/reference/builder/#expose)  | Informs Docker that the container listens on the specified network ports at runtime.  The port number must be included in the `docker run -p 80:80 `  |
+| [`ENV`](https://docs.docker.com/engine/reference/builder/#env)  | Sets an environment variable value.   |
+| [`ADD`](https://docs.docker.com/engine/reference/builder/#add) | Copies new files, directories or remote file and adds them to the filesystem of the image at the path.  |
+| [`COPY`](https://docs.docker.com/engine/reference/builder/#copy) | Copies new files or directories from `<src>` and adds them to the filesystem of the image at the path `<dest>`.
+|         | Has 2 forms: |
+|         | `COPY <src> ... <dest>`      |
+|         | `COPY ["<src>",...,"<dest>"]  |
+| `ENTRYPOINT`| has 2 forms: |
+|         |  `ENTRYPOINT ["executable", "param1", "param2"]`. The _exec_ form (preferable) |     |
+|         |  `ENTRYPOINT command param1 param2`. The _shell_ form.     |       
+| [`USER`]() |    | 
+| [`VOLUME`]() |    | 
+| [`WORKDIR`]() |    | 
+
+
 Then we can build a new customized Alpine Linux for software development, using the following command
 ```
 docker build -t linux/alpine-sdk:latest .
