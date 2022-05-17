@@ -99,13 +99,13 @@ Next, we can enter the command: `docker ps -a` and the docker system will show a
   
 ### Basic Docker commands :computer:
 
-The main docker command option is `--help`: `docker --help`
+The main docker command option is `--help`: [`docker --help`](https://docs.docker.com/engine/reference/commandline/cli/)
 
 **Initial commands:**
 | Command | Description |
 | :--      | :--        |
 | [`docker --help`](https://docs.docker.com/engine/reference/commandline/cli/) | List all Docker command options |
-| [`docker create IMAGE_NAME`](https://docs.docker.com/engine/reference/commandline/create/) | Searches Docker Hub for that image, downloads it to your system and creates a stopped container. |
+| [`docker create IMAGE_NAME`](https://docs.docker.com/engine/reference/commandline/create/) | Searches [Docker Hub](https://hub.docker.com) for that image, downloads it to your system and creates a stopped container. |
 | [`docker run [Options] IMAGE_NAME`](https://docs.docker.com/engine/reference/commandline/run/) |  If image is not found, will search Docker Hub, download it and run it. |
 | [`docker rename CONTAINER NEW_NAME`](https://docs.docker.com/engine/reference/commandline/rename/) | Rename a container. |
 | [`docker search TERM`](https://docs.docker.com/engine/reference/commandline/search/) | Searches [Docker Hub](https://hub.docker.com) for images. |
@@ -121,7 +121,7 @@ The main docker command option is `--help`: `docker --help`
 | [`docker container rm CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/container_rm/)  or [`docker rm CONTAINER_ID`](https://docs.docker.com/engine/reference/commandline/rm/)  | Removes a container by ID |
 | [`docker image --help`](https://docs.docker.com/engine/reference/commandline/image/) | List Docker image options | 
 | [`docker image ls`](https://docs.docker.com/engine/reference/commandline/image_ls/) | Lists available local static docker images |
-| [`docker image rm IMAGE_ID`](https://docs.docker.com/engine/reference/commandline/image_rm/) or [`docker rmi IMAGE_ID](https://docs.docker.com/engine/reference/commandline/rmi/) | Removes a specific static docker image | 
+| [`docker image rm IMAGE_ID`](https://docs.docker.com/engine/reference/commandline/image_rm/) or [`docker rmi IMAGE_ID`](https://docs.docker.com/engine/reference/commandline/rmi/) | Removes a specific static docker image | 
 
 From the terminal you can list the running containers by typing: `docker ps -a` or `docker container ls`. These commands will return information of the running containers (`CONTAINER ID`, `IMAGE`, `COMMAND`, `CREATED`, `STATUS`, `PORT`, `NAME`). The `CONTAINER ID` and `IMAGE` will be used as an argument for other docker commands. The `CONTAINER_ID` and `NAME` tags, change every run. 
 
@@ -150,6 +150,43 @@ From the terminal you can list the running containers by typing: `docker ps -a` 
 | [`docker volume create _myvol_`](https://docs.docker.com/engine/reference/commandline/volume_create/) |  Create a local volume named `_myvol_` |
 | [`docker volume inspect _myvol_`](https://docs.docker.com/engine/reference/commandline/volume_inspect/) | Returns volume general description | 
 | [`docker volume rm _myvol_`](https://docs.docker.com/engine/reference/commandline/volume_rm/)|  Removes the specific volume |
+
+
+### List of instructions of Dockerfile
+
+If we start with a Docker image base, and we would like to customize it by adding some additional packages to fit our needs, the we need to configure a `Dockerfile` to build a new Docker image. The `Dockerfile` is a set of line instructions and does not have any file extension. 
+
+| Instruction | Description |
+| :-- | :--  |
+| [`FROM`](https://docs.docker.com/engine/reference/builder/#from)   |  Initializes a new build stage and sets the base image. |
+| [`ARG`](https://docs.docker.com/engine/reference/builder/#arg)     | Defines a variable that users can pass at build-time to the builder with the `docker build` command.  The `ARG` variable can be used before `RUN` to pass a default value. |
+|           | `ARG VERSION=latest` |     
+|           | `FROM base:${VERSION}` | |      |
+| [`RUN`](https://docs.docker.com/engine/reference/builder/#run) | Executes any command in a new layer on top of the current image and commits the results. |
+|        | `RUN <command>`. The command runs in a _shell_. |
+|        | `RUN ["executable", "param1", "param2"]`. The _exec_ form. |
+| [`CMD`](https://docs.docker.com/engine/reference/builder/#cmd) |  Also has 3 forms:  |
+|       | `CMD ["executable", "param1", "param2"]`. The _exec_ form (preferable). |
+|       | `CMD ["param1", "param2"]`. As _default parameters_ to _ENTRYPOINT_. |  
+|       | `CMD command param1 param2`. The _shell_ form.  |
+| [`LABEL`](https://docs.docker.com/engine/reference/builder/#label)  | Adds metadata to an image.   | 
+| [`EXPOSE`](https://docs.docker.com/engine/reference/builder/#expose)  | Informs Docker that the container listens on the specified network ports at runtime.  The port number must be included in the `docker run -p 80:80 `  |
+| [`ENV`](https://docs.docker.com/engine/reference/builder/#env)  | Sets an environment variable value.   |
+| [`ADD`](https://docs.docker.com/engine/reference/builder/#add) | Copies new files, directories or remote file and adds them to the filesystem of the image at the path.  |
+| [`COPY`](https://docs.docker.com/engine/reference/builder/#copy) | Copies new files or directories from `<src>` and adds them to the filesystem of the image at the path `<dest>`.
+|         | Has 2 forms: |
+|         | `COPY <src> ... <dest>`      |
+|         | `COPY ["<src>",...,"<dest>"]`  |
+| [`ENTRYPOINT`](https://docs.docker.com/engine/reference/builder/#entrypoint)| has 2 forms: |
+|         |  `ENTRYPOINT ["executable", "param1", "param2"]`. The _exec_ form (preferable) | 
+|         |  `ENTRYPOINT command param1 param2`. The _shell_ form.     |  
+|         | You can override the default value with `--entrypoint` and an executable command. |      
+| [`VOLUME`](https://docs.docker.com/engine/reference/builder/#volume) | Creates a mount point for exterior mounts.  |
+|         | Format can be `VOLUME ["/home/user"]` or `VOLUME /home/user`.       | 
+| [`USER`](https://docs.docker.com/engine/reference/builder/#user) | Sets the user name (or UID) to use when running the image and for any `RUN`, `CMD`, and `ENTRYPOINT` instructions that follows in the `Dockerfile`.    | 
+| [`WORKDIR`](https://docs.docker.com/engine/reference/builder/#workdir) | Sets the working directory path for any `RUN`, `CMD`, `ENTRYPOINT`, `COPY`, and `ADD` instructions followed in the `Dockerfile`.   |
+ 
+
 
 
 #### Exercise 2. Running an Alpine Linux docker image. 
@@ -192,8 +229,6 @@ Once you finish using this container, from a terminal enter `docker ps -a` to fi
 
 ### Customizing a Docker image :whale:
 
-If we start with a Docker image base, and we would like to customize it by adding some additional packages to fit our needs, the we need to configure a `Dockerfile` to build a new Docker image. 
-
 Say, we want to enhance out Alpine Linux base image and add an editor and also being able to compile code in C. So, we proceed to add a `nano` editor and an essential C developer kit.    
 
 Create/Edit a file named `Dockerfile` in one of your directories.
@@ -214,37 +249,7 @@ RUN apk update && \
 
 ```
 
-### List of instructions of Dockerfile
 
-The `Dockerfile` is a set of line instructions and does not have any file extension. 
-
-| Instruction | Description |
-| :-- | :--  |
-| [`FROM`](https://docs.docker.com/engine/reference/builder/#from)   |  Initializes a new build stage and sets the base image. |
-| `ARG`     | The `ARG` variable can be used before `RUN` to pass a default value. |
-|           | `ARG VERSION=latest` |     
-|           | `FROM base:${VERSION}` | |      |
-| [`RUN`](https://docs.docker.com/engine/reference/builder/#run) | Executes any command in a new layer on top of the current image and commits the results. |
-|        | `RUN <command>`. The command runs in a _shell_. |
-|        | `RUN ["executable", "param1", "param2"]`. The _exec_ form. |
-| `CMD` |  Also has 3 forms:  |
-|       | `CMD ["executable", "param1", "param2"]`. The _exec_ form (preferable). |
-|       | `CMD ["param1", "param2"]`. As _default parameters_ to _ENTRYPOINT_. |  
-|       | `CMD command param1 param2`. The _shell_ form.  |
-| [`LABEL`](https://docs.docker.com/engine/reference/builder/#label)  | Adds metadata to an image.   | 
-| [`EXPOSE`](https://docs.docker.com/engine/reference/builder/#expose)  | Informs Docker that the container listens on the specified network ports at runtime.  The port number must be included in the `docker run -p 80:80 `  |
-| [`ENV`](https://docs.docker.com/engine/reference/builder/#env)  | Sets an environment variable value.   |
-| [`ADD`](https://docs.docker.com/engine/reference/builder/#add) | Copies new files, directories or remote file and adds them to the filesystem of the image at the path.  |
-| [`COPY`](https://docs.docker.com/engine/reference/builder/#copy) | Copies new files or directories from `<src>` and adds them to the filesystem of the image at the path `<dest>`.
-|         | Has 2 forms: |
-|         | `COPY <src> ... <dest>`      |
-|         | `COPY ["<src>",...,"<dest>"]  |
-| `ENTRYPOINT`| has 2 forms: |
-|         |  `ENTRYPOINT ["executable", "param1", "param2"]`. The _exec_ form (preferable) |     |
-|         |  `ENTRYPOINT command param1 param2`. The _shell_ form.     |       
-| [`USER`]() |    | 
-| [`VOLUME`]() |    | 
-| [`WORKDIR`]() |    | 
 
 
 Then we can build a new customized Alpine Linux for software development, using the following command
