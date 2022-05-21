@@ -395,6 +395,8 @@ https://localhost:80
 * [Docker Documentation](https://docs.docker.com)
 * [Docker command line reference](https://docs.docker.com/engine/reference/commandline/cli/)
 * [Docker Community](https://www.docker.com/community/)
+* [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
+* [Awesome Docker](https://awesome-docker.netlify.app)
 
 ***
 
