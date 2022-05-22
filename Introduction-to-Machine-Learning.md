@@ -198,6 +198,7 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 
 ## References
 
+* [Artificial Intelligence and Machine Learning Explained.](https://steveblank.com/2022/05/17/artificial-intelligence-and-machine-learning-explained/) Steve Blank.
 * [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.org.
 * [Scikit-Learn Library](https://scikit-learn.org/stable/index.html) | [User guide](https://scikit-learn.org/stable/user_guide.html) | [API](https://scikit-learn.org/stable/modules/classes.html)
 * Andreas C. Müller, Sarah Guido. [Introduction to Machine Learning with Python - Code Repository](https://github.com/amueller/introduction_to_ml_with_python)
