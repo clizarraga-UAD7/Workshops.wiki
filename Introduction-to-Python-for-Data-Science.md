@@ -6,7 +6,6 @@
 
 [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) is one of the used [programming languages](https://en.wikipedia.org/wiki/Programming_language) in [Data Science](https://en.wikipedia.org/wiki/Data_science), as are [R](https://en.wikipedia.org/wiki/R_(programming_language)), [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) and [SQL](https://en.wikipedia.org/wiki/SQL). 
 
-
 Python is an [open-source](https://en.wikipedia.org/wiki/Open-source_software), [high-level](https://en.wikipedia.org/wiki/High-level_programming_language), [interpreted](https://en.wikipedia.org/wiki/Interpreter_(computing)), [general-purpose programming language](https://en.wikipedia.org/wiki/General-purpose_programming_language). Its design philosophy emphasizes [code readability](https://en.wikipedia.org/wiki/Code_readability) with the use of [significant indentation](https://en.wikipedia.org/wiki/Off-side_rule).
 
 [Python](https://www.python.org) was created by the Dutch programmer [Guido van Rossum](https://en.wikipedia.org/wiki/Guido_van_Rossum), releasing version 0.9 on February 20th, 1991. The current Python stable version is Python 3.10.4, released on  March 24th, 2022. 
@@ -36,6 +35,264 @@ Since Python is developed by a wide community of developers and users, there is 
 
 Machine Learning and Deep Learning are beyond the scope of this workshop.  
 
+***
+
+### Python Programming Environments.
+
+There are several options for working with Python. 
+* There is a [Command-Line Interface](https://en.wikipedia.org/wiki/Command-line_interface) for a [command shell](https://en.wikipedia.org/wiki/Shell_(computing)) Python named [iPython (interactive Python)](https://en.wikipedia.org/wiki/IPython).
+* There are [GUI (graphical user interface)](https://en.wikipedia.org/wiki/Graphical_user_interface) options like the web-based [Jupyter Lab / Jupyter Notebooks](https://jupyter.org) or [Spyder](https://www.spyder-ide.org).
+
+### Working in Python. 
+
+There are two options for working in Python. Offline and Cloud-based platforms. 
+
+* **Offline method**. Need to install all Python libraries in a local machine. The [Anaconda Python](https://www.anaconda.com) has all the packages needed. You can [download the free academic license version](https://www.anaconda.com/products/distribution). 
+* **Cloud-based option**. Again, there are several options. We recommend using [_Google Colab_ (colab.research.google.com)](https://colab.research.google.com) with your _Gmail account_.
+ 
+***
+
+### Using Jupyter Notebooks in _Google Colab_.
+
+[_Google Colab_](https://colab.research.google.com/) offers a basic free Python development environment on Google Cloud. It has the advantage of storing all our files in the Google Drive, as well as storing a copy of our code in [Github.com](https://github.com).
+
+Start your [_Google Colab_ session](https://colab.research.google.com/) login in into the platform. 
+
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/Intro2Python1.png" width=840>
+
+<details closed>
+  <summary>:memo: Note (Click to open)</summary>
+To execute a Code Cell: SHIFT+ENTER _or_ use execute button.
+</details>
+
+### Python basics.
+
+Python like any programming language has data types and arithmetic operations.
+
+#### The Python interpreter as a Calculator. 
+
+Basic operations are allowed on a command line. 
+
+[**Numbers (Integers and Floating)**](https://docs.python.org/3/tutorial/introduction.html#numbers)
+```
+x = 5          # Define x = 5 as an Integer. 
+print(type(x)) # Prints type "<class 'int'>"
+print(x)       # Prints "5"
+print(x + 1)   # Addition; prints "6"
+print(x - 1)   # Subtraction; prints "4"
+print(x * 2)   # Multiplication; prints "10"
+print(x ** 2)  # Exponentiation; prints "25"
+print(x + 1 + 3 * x) # Prints "21". The multiplication operator has precedence over addition. 
+print((x + 1) + (3 * x)) # Prints "20". The preferred way of writing an operation. 
+x += 1    # Equivalent to "x = x + 1"
+print(x)  # Prints "6"
+x *= 2    # Equivalent to "x = x * 2"
+print(x)  # Prints "12"
+y = 5/2   # Automatically defines y = 2.5 as a floating or real number.
+print(type(y)) # Prints "<class 'float'>"
+print(y, y + 1, y * 2, y ** 2) # Prints "2.5 3.5 5.0 6.25"
+```
+Python automatically classifies the type of variables. 
+
+**Boolean or logical variables (True, False)**
+```
+t = True
+f = False
+print(type(t)) # Prints "<class 'bool'>"
+print(t and f) # Logical AND; prints "False"
+print(t or f)  # Logical OR; prints "True"
+print(not t)   # Logical NOT; prints "False"
+print(t != f)  # Logical XOR; prints "True"
+```
+
+[**Strings**](https://docs.python.org/3/tutorial/introduction.html#strings)
+```
+hello = 'Hello'    # String literals can use single quotes
+world = "World!"    # or double quotes; it does not matter.
+print(hello)       # Prints "Hello"
+print(len(hello))  # String length; prints "5"
+hw = hello + ' ' + world  # String concatenation
+print(hw)  # prints "Hello World!"
+hw2 = '%s %s %d' % (hello, world, 2)  # sprintf style string formatting
+print(hw2)  # prints "Hello World! 2"
+```
+
+#### Data Structures. 
+
+By default Python has several objects to store data: lists, dictionaries, sets, and tuples.
+
+<details closed>
+  <summary>:memo: Note (Click to open)</summary>
+Python counting start at 0.
+</details>
+
+[**Lists**](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists)
+```
+xs = [1, 2, 3]    # Create a list
+print(xs, xs[2])  # Prints "[1, 2, 3] 3"
+print(xs[-1])     # Negative indices count from the end of the list; prints "3"
+xs[2] = 'foo'     # Lists can contain elements of different types
+print(xs)         # Prints "[1, 2, 'foo']"
+xs.append('bar')  # Add a new element to the end of the list
+print(xs)         # Prints "[1, 2, 'foo', 'bar']"
+x = xs.pop()      # Remove and return the last element of the list
+print(x, xs)      # Prints "bar [1, 2, 'foo']"
+```
+
+Slicing or accessing the contents of a list.
+```
+nums = list(range(5))     # range is a built-in function that creates a list of integers
+print(nums)               # Prints "[0, 1, 2, 3, 4]"
+print(nums[2:4])          # Get a slice from index 2 to 4 (exclusive); prints "[2, 3]"
+print(nums[2:])           # Get a slice from index 2 to the end; prints "[2, 3, 4]"
+print(nums[:2])           # Get a slice from the start to index 2 (exclusive); prints "[0, 1]"
+print(nums[:])            # Get a slice of the whole list; prints "[0, 1, 2, 3, 4]"
+print(nums[:-1])          # Slice indices can be negative; prints "[0, 1, 2, 3]"
+nums[2:4] = [8, 9]        # Assign a new sublist to a slice
+print(nums)               # Prints "[0, 1, 8, 9, 4]"
+```
+
+You can **loop** over the elements of a list.
+
+```
+animals = ['cat', 'dog', 'monkey']
+for animal in animals:
+    print(animal)
+# Prints "cat", "dog", "monkey", each on its own line.
+
+nums = [0, 1, 2, 3, 4]
+squares = [x ** 2 for x in nums]
+print(squares)   # Prints [0, 1, 4, 9, 16]
+```
+
+
+[**Tuples**](https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences)
+
+A tuple is an (immutable) ordered list of values. A tuple is in many ways similar to a list; one of the most important differences is that tuples can be used as keys in dictionaries and as elements of sets, while lists cannot. 
+
+```
+d = {(x, x + 1): x for x in range(10)}  # Create a dictionary with tuple keys
+t = (5, 6)        # Create a tuple
+print(type(t))    # Prints "<class 'tuple'>"
+print(d[t])       # Prints "5"
+print(d[(1, 2)])  # Prints "1"
+```
+
+[**Sets**](https://docs.python.org/3/tutorial/datastructures.html#sets)
+
+A set is an unordered collection of distinct elements.
+
+```
+animals = {'cat', 'dog'}
+print('cat' in animals)   # Check if an element is in a set; prints "True"
+print('fish' in animals)  # prints "False"
+animals.add('fish')       # Add an element to a set
+print('fish' in animals)  # Prints "True"
+print(len(animals))       # Number of elements in a set; prints "3"
+animals.add('cat')        # Adding an element that is already in the set does nothing
+print(len(animals))       # Prints "3"
+animals.remove('cat')     # Remove an element from a set
+print(len(animals))       # Prints "2"
+```
+
+
+[**Dictionaries**](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
+
+A dictionary stores (key, value) pairs.
+```
+d = {'cat': 'cute', 'dog': 'furry'}  # Create a new dictionary with some data
+print(d['cat'])       # Get an entry from a dictionary; prints "cute"
+print('cat' in d)     # Check if a dictionary has a given key; prints "True"
+d['fish'] = 'wet'     # Set an entry in a dictionary
+print(d['fish'])      # Prints "wet"
+# print(d['monkey'])  # KeyError: 'monkey' not a key of d
+print(d.get('monkey', 'N/A'))  # Get an element with a default; prints "N/A"
+print(d.get('fish', 'N/A'))    # Get an element with a default; prints "wet"
+del d['fish']         # Remove an element from a dictionary
+print(d.get('fish', 'N/A')) # "fish" is no longer a key; prints "N/A"
+```
+
+Loop or iterate over the keys in a dictionary.
+```
+d = {'person': 2, 'cat': 4, 'spider': 8}
+for animal in d:
+    legs = d[animal]
+    print('A %s has %d legs' % (animal, legs))
+# Prints "A person has 2 legs", "A cat has 4 legs", "A spider has 8 legs"
+```
+
+#### Functions
+
+[**Python functions**](https://docs.python.org/3/tutorial/controlflow.html#defining-functions) are defined using the `def` keyword
+```
+def sign(x):
+    if x > 0:
+        return 'positive'
+    elif x < 0:
+        return 'negative'
+    else:
+        return 'zero'
+
+for x in [-1, 0, 1]:
+    print(sign(x))
+# Prints "negative", "zero", "positive"
+```
+
+Functions can take optional argument value
+```
+def hello(name, loud=False):
+    if loud:
+        print('HELLO, %s!' % name.upper())
+    else:
+        print('Hello, %s' % name)
+
+hello('Bob') # Prints "Hello, Bob"
+hello('Fred', loud=True)  # Prints "HELLO, FRED!"
+```
+
+***
+
+### Numpy
+
+
+
+***
+
+### SciPy
+
+
+
+***
+
+### Matplotlib
+
+
+###
+
+
+***
+
+### Basic References
+
+* [Python Tutorial](https://docs.python.org/3/tutorial/index.html). Python.org.
+* [Jupyter Notebook.](https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet) Cheat Sheet. Datacamp.
+* [Python 3.](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf) Cheat Sheet. Laurent Pointal. Mémento v.2.0.6.
+* [Python Basics.](https://s3.amazonaws.com/dq-blog-files/python-cheat-sheet-basic.pdf) Data Science Cheat Sheet. Dataquest.
+* [Python Intermediate.](https://s3.amazonaws.com/dq-blog-files/python-cheat-sheet-intermediate.pdf) Data Science Cheat Sheet. Dataquest.
+* [Importing Data.](https://www.datacamp.com/cheat-sheet/importing-data-in-python-cheat-sheet) Python for Data Science Cheat Sheet. Datacamp.
+* [Numpy. Data Analysis in Python.](https://www.datacamp.com/cheat-sheet/numpy-cheat-sheet-data-analysis-in-python) Cheat Sheet.  Datacamp. 
+* [Numpy.](https://s3.amazonaws.com/dq-blog-files/numpy-cheat-sheet.pdf) Data Science Cheat Sheet. Dataquest.
+* [Pandas.](https://www.datacamp.com/cheat-sheet/pandas-cheat-sheet-for-data-science-in-python) Data Science Cheat Sheet. Datacamp.
+* [Pandas. Data Wrangling in Python.](https://www.datacamp.com/cheat-sheet/pandas-cheat-sheet-data-wrangling-in-python) Cheat Sheet. Datacamp.
+* [Pandas.](https://drive.google.com/file/d/1UHK8wtWbADvHKXFC937IS6MTnlSZC_zB/view) Data Science Cheat Sheet. Dataquest.
+* [Matplotlib. Plotting in Python.](https://www.datacamp.com/cheat-sheet/matplotlib-cheat-sheet-plotting-in-python) Cheat Sheet. Datacamp.
+* [Seaborn Statistical Data Visualization.](https://www.datacamp.com/cheat-sheet/python-seaborn-cheat-sheet) Cheat Sheet. Datacamp.
+
+#### Free Short Courses.
+* [Introduction to Programming](https://www.kaggle.com/learn/intro-to-programming). Kaggle.com.
+* [Python](https://www.kaggle.com/learn/python). Kaggle.com.
+* [Data Cleaning](https://www.kaggle.com/learn/data-cleaning). Kaggle.com.
+* [Pandas](https://www.kaggle.com/learn/pandas). Kaggle.com.
 
 ***
 
