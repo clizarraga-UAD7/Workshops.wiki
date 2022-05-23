@@ -69,6 +69,23 @@ To execute a Code Cell: SHIFT+ENTER _or_ use execute button.
 
 Python like any programming language has data types and arithmetic operations.
 
+<details closed>
+  <summary>:memo: Code Style: Python Programming Best Practices(Click to open)</summary>
+
+* Use 4-space indentation, and no tabs.
+* 4 spaces are a good compromise between small indentation (allows greater nesting depth) and large indentation (easier to read). Tabs introduce confusion, and are best left out.
+* Wrap lines so that they don’t exceed 79 characters. Use `\` to break a long line. 
+* This helps users with small displays and makes it possible to have several code files side-by-side on larger displays.
+* Use blank lines to separate functions and classes, and larger blocks of code inside functions.
+* When possible, put comments on a line of their own (Everything to the right of `#` is a comment.
+* Use docstrings, that is comments extending several lines to document your code.
+* Use spaces around operators and after commas, but not directly inside bracketing constructs: a = f(1, 2) + g(3, 4).
+* Name your classes and functions consistently; the convention is to use UpperCamelCase for classes and lowercase_with_underscores for functions and methods.
+* Don’t use fancy encodings if your code is meant to be used in international environments. Plain ASCII work best in any case.
+
+</details>
+
+
 #### The Python interpreter as a Calculator. 
 
 Basic operations are allowed on a command line. 
@@ -254,6 +271,96 @@ hello('Fred', loud=True)  # Prints "HELLO, FRED!"
 
 ### Numpy
 
+[Numpy](http://www.numpy.org/) is the core library for scientific computing in Python. It provides a high-performance multidimensional array object, and tools for working with these arrays. 
+
+[Numpy](https://numpy.org/doc/stable/reference/index.html#reference) includes a large collection of mathematical defined functions. 
+* [Basic Mathematical Functions](https://numpy.org/doc/stable/reference/routines.math.html)
+* [Linear Algebra functions](https://numpy.org/doc/stable/reference/routines.linalg.html) based on the matrix algebra [BLAS](https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms) and numeric linear algebra [LAPACK](https://en.wikipedia.org/wiki/LAPACK) software libraries. 
+* [Discrete Fourier Transform](https://numpy.org/doc/stable/reference/routines.fft.html) for spectral analysis.
+* [Random sampling library](https://numpy.org/doc/stable/reference/random/index.html)
+* [And more ...](https://numpy.org/doc/stable/reference/routines.html) 
+
+
+Before we start working with the **Numpy Library**, we need to **load** (_import_) it into the working memory, by including the following line in a Jupyter Notebook code cell.
+
+```
+import numpy as np
+```
+where the _alias_ or short name _np_ is given to refer to Numpy.
+
+```
+import numpy as np
+
+print('Pi number = ', np.pi) # Using the definition of Pi from Numpy
+print('The square root of Pi is = ', np.sqrt(np.pi)) # Using the square root function in Numpy
+
+```
+
+#### Arrays
+
+A [numpy array](https://numpy.org/doc/stable/reference/arrays.html) is a grid of values, all of the same type, and is indexed by a tuple of nonnegative integers. The number of dimensions is the _rank_ of the array; the _shape_ of an array is a tuple of integers giving the size of the array along each dimension.
+ 
+```
+import numpy as np
+
+a = np.array([1, 2, 3])   # Create a rank 1 array
+print(type(a))            # Prints "<class 'numpy.ndarray'>"
+print(a.shape)            # Prints "(3,)"
+print(a[0], a[1], a[2])   # Prints "1 2 3"
+a[0] = 5                  # Change an element of the array
+print(a)                  # Prints "[5, 2, 3]"
+
+b = np.array([[1,2,3],[4,5,6]])    # Create a rank 2 array
+print(b.shape)                     # Prints "(2, 3)"
+print(b[0, 0], b[0, 1], b[1, 0])   # Prints "1 2 4"
+```
+
+Numpy also includes a set of functions to create arrays
+```
+import numpy as np
+
+a = np.zeros((2,2))   # Create an array of all zeros
+print(a)              # Prints "[[ 0.  0.]
+                      #          [ 0.  0.]]"
+
+b = np.ones((1,2))    # Create an array of all ones
+print(b)              # Prints "[[ 1.  1.]]"
+
+c = np.full((2,2), 7)  # Create a constant array
+print(c)               # Prints "[[ 7.  7.]
+                       #          [ 7.  7.]]"
+
+d = np.eye(2)         # Create a 2x2 identity matrix
+print(d)              # Prints "[[ 1.  0.]
+                      #          [ 0.  1.]]"
+
+e = np.random.random((2,2))  # Create an array filled with random values (0,1)
+print(e)                     # If run many times will give different results
+
+```
+
+Slicing can also be used for arrays similarly as it was used for lists.
+```
+import numpy as np
+
+# Create the following rank 2 array with shape (3, 4)
+# [[ 1  2  3  4]
+#  [ 5  6  7  8]
+#  [ 9 10 11 12]]
+a = np.array([[1,2,3,4], [5,6,7,8], [9,10,11,12]])
+
+# Use slicing to pull out the subarray consisting of the first 2 rows
+# and columns 1 and 2; b is the following array of shape (2, 2):
+# [[2 3]
+#  [6 7]]
+b = a[:2, 1:3]
+
+# A slice of an array is a view into the same data, so modifying it
+# will modify the original array.
+print(a[0, 1])   # Prints "2"
+b[0, 0] = 77     # b[0, 0] is the same piece of data as a[0, 1]
+print(a[0, 1])   # Prints "77"
+```
 
 
 ***
@@ -275,6 +382,10 @@ hello('Fred', loud=True)  # Prints "HELLO, FRED!"
 ### Basic References
 
 * [Python Tutorial](https://docs.python.org/3/tutorial/index.html). Python.org.
+* [Numpy Tutorial](https://numpy.org/doc/stable/user/absolute_beginners.html#). Numpy.org.
+
+
+#### Cheat Sheets
 * [Jupyter Notebook.](https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet) Cheat Sheet. Datacamp.
 * [Python 3.](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf) Cheat Sheet. Laurent Pointal. Mémento v.2.0.6.
 * [Python Basics.](https://s3.amazonaws.com/dq-blog-files/python-cheat-sheet-basic.pdf) Data Science Cheat Sheet. Dataquest.
