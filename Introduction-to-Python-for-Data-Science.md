@@ -1,3 +1,5 @@
+![ResBaz2022](https://researchbazaar.arizona.edu/img/logos/ResBazAZrectanglelogo-small.png) **RESBAZ TUCSON MAY 23-26, 2022**
+
 ## An Introduction to Python for Data Science
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/Python-Ecosystem.png" width=840 title="Python Ecosystem">
@@ -490,9 +492,39 @@ print(v.T)  # Prints "[1 2 3]"
 
 ### SciPy
 
-[SciPy](https://scipy.org) provides algorithms for optimization, integration, interpolation, eigenvalue problems, algebraic equations, differential equations, statistics and many other classes of problems. 
+[SciPy](https://scipy.org) provides algorithms for optimization, integration, interpolation, matrix equations, eigenvalue problems, algebraic equations, differential equations, statistics and many other classes of problems. 
 
+More information on [Scipy subpackages](https://scipy.github.io/devdocs/tutorial/general.html#)
 
+Interpolation example.
+```
+from scipy.interpolate import interp1d
+
+x = np.linspace(0, 10, num=11, endpoint=True)
+>>> y = np.cos(-x**2/9.0)
+>>> f = interp1d(x, y)
+>>> f2 = interp1d(x, y, kind='cubic')
+
+xnew = np.linspace(0, 10, num=41, endpoint=True)
+
+# Make plot of interpolation
+>>> import matplotlib.pyplot as plt
+>>> plt.plot(x, y, 'o', xnew, f(xnew), '-', xnew, f2(xnew), '--')
+>>> plt.legend(['data', 'linear', 'cubic'], loc='best')
+>>> plt.show()
+```
+
+Solve matrix equation a*x = b.
+```
+a = np.array([[3, 2, 0], [1, -1, 0], [0, 5, 1]])
+>>> b = np.array([2, 4, -1])
+>>> from scipy import linalg
+>>> x = linalg.solve(a, b)
+>>> x
+array([ 2., -2.,  9.])
+>>> np.dot(a, x) == b
+array([ True,  True,  True], dtype=bool)
+```
 
 ***
 
@@ -589,6 +621,76 @@ plt.title("Simple function plots")
 plt.legend();
 ```
 
+***
+
+### Pandas 
+
+[Pandas](https://pandas.pydata.org/) is a Python Library designed by [Wes McKinney](https://en.wikipedia.org/wiki/Wes_McKinney) for data manipulation and data analysis. Pandas basic [data structures](https://en.wikipedia.org/wiki/Data_structure) objects are [1-dimensional Series](https://pandas.pydata.org/docs/reference/api/pandas.Series.html#pandas.Series) and [2-dimensional DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame).
+
+Pandas can read a wide variety of data formats, such as [comma separated values (csv)](https://en.wikipedia.org/wiki/Comma-separated_values), [Microsoft Excel](https://en.wikipedia.org/wiki/Microsoft_Excel) files, [JSON](https://en.wikipedia.org/wiki/JSON), [SQL](https://en.wikipedia.org/wiki/SQL) tables and queries, and more. Pandas is a base tool for [data cleansing](https://en.wikipedia.org/wiki/Data_cleansing) and [data wrangling](https://en.wikipedia.org/wiki/Data_wrangling).
+
+The [Pandas Python Library](https://en.wikipedia.org/wiki/Pandas_(software)) was developed in 2008 by [Wes McKinney](https://en.wikipedia.org/wiki/Wes_McKinney), for performing data manipulation and analysis. Pandas uses data structures and functions for manipulating numerical tables and time series.
+
+What is a DataFrame?. It is a two-dimensional, size-mutable, potentially heterogeneous tabular data.
+
+![dataframe](https://user-images.githubusercontent.com/97635720/155039557-4ab98001-917a-45ea-b74b-31c057a8a4d0.png)
+
+#### Some basic operations on a Pandas DataFrame _df_. 
+
+| Function | Action |
+| :-: | :-- |
+| [pd.read_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html?highlight=read_csv) | Reads a CSV (comma separated values) file |
+| [pd.read_excel(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_excel.html) | Read an Excel file |
+|    | [Reading other file formats](https://pandas.pydata.org/pandas-docs/stable/user_guide/io.html) | 
+| [pd.to_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_csv.html?highlight=to_csv) | Write the dataframe to a file |
+| [df.head()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.head.html)   | Shows the first 5 rows by default. If you wish to print _n_ rows use df.head(n) |
+| [df.tail()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.tail.html)   | Shows the last 5 rows by default |
+| [df.shape](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.shape.html)    | Prints the dataframe dimensions (rows, columns) |
+| [df.info()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.info.html)   | Prints out dataframe information: number of rows, columns, names, data types, number of non null entries and more |
+| [df.describe()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html)  | Returns a statistical analysis of float variables |
+| [df['categorical variable'].describe()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html) | Describes how many they are and how many are different |
+| [df['categorical variable'].value_counts().head(10)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.value_counts.html)  | Counts the number of occurrences of each categorial variable and shows the first 10 |
+| [df.columns](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) |  Prints the names of the columns |
+| [df.columns = ['col1','col2','col3']](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) | It names the columns according to list | 
+| [df.rename(columns={'Old1' : 'New1', 'Old2' : 'New2'}, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.rename.html) | Renames some of the columns |
+| [df.drop_duplicates(inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.drop_duplicates.html) | Eliminates repeated rows |
+| [df.isnull().sum()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.isnull.html) | Returns the sum of missing values in each variable |
+| [df.dropna()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate rows having at least one null value |
+| [df.dropna(axis=1)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate columns having at least one null value |
+| [df.mean()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.mean.html) | Computes the arithmetic mean of the dataframe |
+| [df.fillna(x_mean, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
+| [df.corr()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
+
+### Selecting information from a Pandas DataFrame
+
+| Function | Action |
+| :-: | :-- |
+| df['B'] | Selects column 'B' | 
+| df\[ \['A','B'\] \] | Selects columns 'A' and 'B' |
+| df_new =  df\[ \['A','B'\] \] | Creates a new dataframe _df_new_ composed by two selected columns of _df_ |
+| df['C'] = df['A'] + df['B']  |  Creates a new column in _df_, being the sum of columns 'A' and 'B' |
+| df_copy = df.copy() | Creates a new dataframe copy of existing _df_ |   
+| df.drop('D', axis=1, inplace=True) | Eliminates column 'D' and redefines _df_ |   
+| df.loc['2'] | Returns _df_ row with index '2' |
+| df.loc['2','C'] | Returns the specific value of _df_, with index=2, and column='C' |
+| df.iloc[2] |  Returns row with index=2 | 
+| df.loc['2':'4'] | Returns rows with index '2','3', and '4' |
+| df.iloc[2:4] | Returns rows with index '2' and '3', excludes '4' |
+| df[df['B'] == 5.0]  | Selects rows where the condition _df['B']_ equals 5.0 |
+| df[(df['B'] == 5.0) & (df['D'] <= 2.0)]  | Selects rows that satisfy both conditions simultaneously | 
+
+The standard operators for comparing two values and conditional clauses. 
+
+| Operators |   |
+| --- | --- |
+| Comparison | '<', '<=', '==', '!=', '>=', '>', | 
+| or their wrappers |  '.lt()', '.le()', 'eq()', '.ne()', '.ge()', '.gt()' |
+| Conditionals | & (and), \| (or) |   
+ 
+
+***
+
+### Exploratory Data Analysis using Pandas
 
 
 ***
