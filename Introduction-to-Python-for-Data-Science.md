@@ -501,29 +501,30 @@ Interpolation example.
 from scipy.interpolate import interp1d
 
 x = np.linspace(0, 10, num=11, endpoint=True)
->>> y = np.cos(-x**2/9.0)
->>> f = interp1d(x, y)
->>> f2 = interp1d(x, y, kind='cubic')
+y = np.cos(-x**2/9.0)
+f = interp1d(x, y)
+f2 = interp1d(x, y, kind='cubic')
 
 xnew = np.linspace(0, 10, num=41, endpoint=True)
 
 # Make plot of interpolation
->>> import matplotlib.pyplot as plt
->>> plt.plot(x, y, 'o', xnew, f(xnew), '-', xnew, f2(xnew), '--')
->>> plt.legend(['data', 'linear', 'cubic'], loc='best')
->>> plt.show()
+import matplotlib.pyplot as plt
+plt.plot(x, y, 'o', xnew, f(xnew), '-', xnew, f2(xnew), '--')
+plt.legend(['data', 'linear', 'cubic'], loc='best')
+plt.show()
 ```
 
 Solve matrix equation a*x = b.
 ```
+from scipy import linalg
+
 a = np.array([[3, 2, 0], [1, -1, 0], [0, 5, 1]])
->>> b = np.array([2, 4, -1])
->>> from scipy import linalg
->>> x = linalg.solve(a, b)
->>> x
-array([ 2., -2.,  9.])
->>> np.dot(a, x) == b
-array([ True,  True,  True], dtype=bool)
+b = np.array([2, 4, -1])
+
+x = linalg.solve(a, b)
+print(x)
+# Will print array([ 2., -2.,  9.])
+
 ```
 
 ***
