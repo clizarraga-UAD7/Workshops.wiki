@@ -355,6 +355,10 @@ a = np.array([[1,2,3,4], [5,6,7,8], [9,10,11,12]])
 #  [6 7]]
 b = a[:2, 1:3]
 
+#### Array indexing
+
+Numpy offers several ways to index into arrays.
+
 # A slice of an array is a view into the same data, so modifying it
 # will modify the original array.
 print(a[0, 1])   # Prints "2"
@@ -362,10 +366,131 @@ b[0, 0] = 77     # b[0, 0] is the same piece of data as a[0, 1]
 print(a[0, 1])   # Prints "77"
 ```
 
+Integer array indexing 
+```
+import numpy as np
+
+a = np.array([[1,2], [3, 4], [5, 6]])
+
+# An example of integer array indexing.
+print(np.array([a[0, 0], a[1, 1], a[2, 0]]))  # Prints "[1 4 5]"
+print(np.array([a[0, 1], a[0, 1]]))  # Prints "[2 2]"
+```
+
+#### Datatypes
+
+Every numpy array is a grid of elements of the same type.
+
+```
+import numpy as np
+
+x = np.array([1, 2])   # Let numpy choose the datatype
+print(x.dtype)         # Prints "int64"
+
+x = np.array([1.0, 2.0])   # Let numpy choose the datatype
+print(x.dtype)             # Prints "float64"
+
+x = np.array([1, 2], dtype=np.int64)   # Force a particular datatype
+print(x.dtype)                         # Prints "int64"
+```
+
+#### Array math
+
+Basic mathematical functions operate elementwise on arrays.
+
+```
+import numpy as np
+
+x = np.array([[1,2],[3,4]], dtype=np.float64)
+y = np.array([[5,6],[7,8]], dtype=np.float64)
+
+# Elementwise sum; both produce the array
+# [[ 6.0  8.0]
+#  [10.0 12.0]]
+print(x + y)
+print(np.add(x, y))
+
+# Elementwise difference; both produce the array
+# [[-4.0 -4.0]
+#  [-4.0 -4.0]]
+print(x - y)
+print(np.subtract(x, y))
+
+# Elementwise product; both produce the array
+# [[ 5.0 12.0]
+#  [21.0 32.0]]
+print(x * y)
+print(np.multiply(x, y))
+
+# Elementwise division; both produce the array
+# [[ 0.2         0.33333333]
+#  [ 0.42857143  0.5       ]]
+print(x / y)
+print(np.divide(x, y))
+
+# Elementwise square root; produces the array
+# [[ 1.          1.41421356]
+#  [ 1.73205081  2.        ]]
+print(np.sqrt(x))
+```
+
+Inner product: 
+```
+import numpy as np
+
+x = np.array([[1,2],[3,4]])
+y = np.array([[5,6],[7,8]])
+
+v = np.array([9,10])
+w = np.array([11, 12])
+
+# Inner product of vectors; both produce 219
+print(v.dot(w))
+print(np.dot(v, w))
+
+# Matrix / vector product; both produce the rank 1 array [29 67]
+print(x.dot(v))
+print(np.dot(x, v))
+
+# Matrix / matrix product; both produce the rank 2 array
+# [[19 22]
+#  [43 50]]
+print(x.dot(y))
+print(np.dot(x, y))
+```
+
+Sum of elements:
+```
+import numpy as np
+
+x = np.array([[1,2],[3,4]])
+
+print(np.sum(x))  # Compute sum of all elements; prints "10"
+print(np.sum(x, axis=0))  # Compute sum of each column; prints "[4 6]"
+print(np.sum(x, axis=1))  # Compute sum of each row; prints "[3 7]"
+```
+
+Transposing a matrix:
+```
+import numpy as np
+
+x = np.array([[1,2], [3,4]])
+print(x)    # Prints "[[1 2]
+            #          [3 4]]"
+print(x.T)  # Prints "[[1 3]
+            #          [2 4]]"
+
+# Note that taking the transpose of a rank 1 array does nothing:
+v = np.array([1,2,3])
+print(v)    # Prints "[1 2 3]"
+print(v.T)  # Prints "[1 2 3]"
+```
 
 ***
 
 ### SciPy
+
+[SciPy](https://scipy.org) provides algorithms for optimization, integration, interpolation, eigenvalue problems, algebraic equations, differential equations, statistics and many other classes of problems. 
 
 
 
@@ -373,8 +498,97 @@ print(a[0, 1])   # Prints "77"
 
 ### Matplotlib
 
+[Matplotlib](http://matplotlib.org/) is a plotting library. We give a brief introduction to the `matplotlib.pyplot` module.
 
-###
+```
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Compute the x and y coordinates for points on a sine curve
+x = np.arange(0, 3 * np.pi, 0.1)
+y = np.sin(x)
+
+# Plot the points using matplotlib
+plt.plot(x, y)
+plt.show()  # You must call plt.show() to make graphics appear.
+```
+
+We improve the above plot.
+```
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Compute the x and y coordinates for points on sine and cosine curves
+x = np.arange(0, 3 * np.pi, 0.1)
+y_sin = np.sin(x)
+y_cos = np.cos(x)
+
+# Plot the points using matplotlib
+plt.plot(x, y_sin)
+plt.plot(x, y_cos)
+plt.xlabel('x axis label')
+plt.ylabel('y axis label')
+plt.title('Sine and Cosine')
+plt.legend(['Sine', 'Cosine'])
+plt.show()
+
+```
+
+#### Subplots
+
+You can plot different things in the same figure using the `subplot` function.
+```
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Compute the x and y coordinates for points on sine and cosine curves
+x = np.arange(0, 3 * np.pi, 0.1)
+y_sin = np.sin(x)
+y_cos = np.cos(x)
+
+# Set up a subplot grid that has height 2 and width 1,
+# and set the first such subplot as active.
+plt.subplot(2, 1, 1)
+
+# Make the first plot
+plt.plot(x, y_sin)
+plt.title('Sine')
+
+# Set the second subplot as active, and make the second plot.
+plt.subplot(2, 1, 2)
+plt.plot(x, y_cos)
+plt.title('Cosine')
+
+# Show the figure.
+plt.show()
+
+```
+
+A more complete example of Matplotlib.
+```
+x = np.linspace(0, 5, 100)  # Sample data.
+
+plt.figure(figsize=(10, 6))
+plt.grid(True) # Add a grid
+
+plt.plot(x, np.sin(x), label='Sine function $\sin(x)$')  # Plot some data. Can use LaTeX notation.
+plt.plot(x, x, label='linear $x$')  # etc.
+plt.plot(x, x**3, label='cubic $x^{3}$')
+plt.plot(x, x-x**3/6.0, linestyle='dashed', label='$x - x^{3} / 6$')
+
+plt.xlim([0, np.pi/2.0 ]) # We select limits for plotting
+plt.ylim([0, 1.5])
+
+# Optional: We can define where and what the xtics can be
+plt.xticks([0, 0.125*np.pi, 0.25*np.pi, 0.375*np.pi, np.pi/2], # different as in first method above
+           ['$0$', '$\pi/8$','$\pi/4$','$3 \pi/8$','$\pi/2$'])
+
+plt.xlabel('$x$')
+plt.ylabel('$y = f(x)$')
+plt.title("Simple function plots")
+plt.legend();
+```
+
 
 
 ***
@@ -383,7 +597,9 @@ print(a[0, 1])   # Prints "77"
 
 * [Python Tutorial](https://docs.python.org/3/tutorial/index.html). Python.org.
 * [Numpy Tutorial](https://numpy.org/doc/stable/user/absolute_beginners.html#). Numpy.org.
-
+* [SciPy User's Guide](https://docs.scipy.org/doc/scipy/tutorial/index.html#user-guide). SciPy.org.
+* [Matplotlib Tutorial](https://matplotlib.org/stable/tutorials/index)
+* [Getting started with Pandas](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
 
 #### Cheat Sheets
 * [Jupyter Notebook.](https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet) Cheat Sheet. Datacamp.
