@@ -74,7 +74,7 @@ We will again use Google Colab where the Pandas is included in the available sof
 | [df.fillna(x_mean, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
 | [df.corr()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
 
-#### Selecting information from a Pandas DataFrame
+### Selecting information from a Pandas DataFrame
 
 | Function | Action |
 | :-: | :-- |
