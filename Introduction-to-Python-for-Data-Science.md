@@ -788,6 +788,100 @@ Turkey also gives a criteria for defining outlier data. If Q1, and Q3 are the fi
 
 (Image credit: [UF Biostatistics Open Learning Textbook, CC](https://bolt.mph.ufl.edu/6050-6052/unit-1/one-quantitative-variable-introduction/understanding-outliers/))
 
+### Plotting examples.
+
+#### Basic plots
+
+##### Histograms
+
+```
+# Pyplot histogram
+plt.grid(True)
+plt.hist(df['body_mass_g'], bins=10, rwidth=.9, color = 'tab:blue' );
+```
+
+```
+# Pandas plot histogram 
+
+df.hist(column='body_mass_g', bins=10, grid=True, rwidth=.9, color='tab:blue',
+        alpha=0.5, fill='blue');
+```
+
+##### Bar plots
+
+```
+# Using Pandas plot bar
+
+df['species'].value_counts().plot(kind='bar', color = 'tab:blue');
+```
+
+```
+df.groupby('species').body_mass_g.mean().plot.bar();
+```
+
+##### Boxplots
+
+```
+# Using Pandas boxplot
+boxplot = df.boxplot(column=['culmen_length_mm', 'culmen_depth_mm'])
+```
+```
+# Using Pandas boxplot
+
+boxplot = df.groupby('species').boxplot(column=['flipper_length_mm'], color='blue', subplots=False);
+plt.title('Penguins characteristics') ;
+plt.ylabel('flipper_length_mm');
+plt.xticks(rotation=30);
+```
+
+##### Scatter plots
+
+```
+# Matplotlib.Pyplot
+
+# Define plotting variables
+x = df.body_mass_g.values   
+y = df.flipper_length_mm.values
+Pspecies = df.species.values
+Pspecies_ = np.unique(Pspecies) # Keep only unique species values
+Pcolors = ["#1B9E77", "#D95F02", "#7570B3"]
+Pmarkers = ["o", "^", "s"] # circle, triangle, square
+
+fig, ax = plt.subplots(figsize=(9,6))
+
+for species, color, marker in zip(Pspecies_, Pcolors, Pmarkers):
+    idxs = np.where(Pspecies == species)
+    # No legend will be generated if we don't pass label=species
+    ax.scatter(
+        x[idxs], y[idxs], label=species,
+        s= 30, color=color, marker=marker, alpha=0.7)
+    
+plt.xlabel('Body mass (g)')
+plt.ylabel('Flipper length (mm)')
+plt.title('Matplotlib Pyplot Scatter Plot')
+ax.legend();
+
+```
+
+```
+# Pandas Plot
+
+dfA = df[df['species'] == 'Adelie'].dropna()
+dfC = df[df['species'] == 'Chinstrap'].dropna()
+dfG = df[df['species'] == 'Gentoo'].dropna()
+
+ax = dfA.plot.scatter(x='body_mass_g', y='flipper_length_mm', 
+                      c='tab:green', label='Adelie', 
+                      xlabel='Body mass (g)', ylabel='Flipper length (mm)',
+                      title='Pandas Scatter Plot', figsize=(12, 8))
+dfC.plot.scatter(x='body_mass_g', y='flipper_length_mm', ax=ax, c='tab:orange', 
+                 label='Chinstrap')
+dfG.plot.scatter(x='body_mass_g', y='flipper_length_mm', ax=ax, c='tab:purple', 
+                 label='GentooA')
+
+plt.show()
+```
+
 
 #### Figures and Subplots
 
@@ -855,6 +949,7 @@ ax3.set_title('Flipper Lenght variability')
 plt.subplots_adjust(left=0.13, right=0.93, top=1.0, bottom= 0.3, wspace= 0.3, hspace=0.3)
 plt.suptitle('Antartica Penguins Dataset', y=1.08, fontsize=14, fontweight='bold');
 ```
+
 
 Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and other libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
 
