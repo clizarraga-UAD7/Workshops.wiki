@@ -533,12 +533,25 @@ print(x)
 
 [Matplotlib](http://matplotlib.org/) is a plotting library. We give a brief introduction to the `matplotlib.pyplot` module.
 
+[Matplotlib](https://matplotlib.org/stable/gallery/index.html) includes the Pyplot module which provides a [MATLAB](https://en.wikipedia.org/wiki/MATLAB)-like interface. Matplotlib is designed to be as usable as MATLAB, with the ability to use Python, and the advantage of being free and open-source.
+
+Among all visualization libraries for Python, we enlist some of the most popular:
+
+* [Altair](https://altair-viz.github.io/). Altair is a declarative statistical visualization library for Python, based on [Vega](https://vega.github.io/vega/) and [Vega-Lite](https://vega.github.io/vega-lite/).
+* [Bokeh](https://bokeh.org/). Bokeh is a Python library for creating interactive visualizations for modern web browsers.
+* [Ggplot](https://github.com/yhat/ggpy). Ggplot is a Python implementation of the grammar of graphics [ggplot2](https://ggplot2.tidyverse.org/). Ggplot is not necessary a feature by feature equivalent of ggplot2, but does have some overlap.
+* [Matplotlib](https://matplotlib.org/stable/index.html). Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.
+* [Plotly](https://plotly.com/python/). Plotly's Python graphing library makes interactive, publication-quality graphs.
+* [Plotnine](https://plotnine.readthedocs.io/en/stable/index.html). plotnine is an implementation of a grammar of graphics in Python, it is based on [ggplot2](https://ggplot2.tidyverse.org/) used in R programming language.
+* [Seaborn](https://seaborn.pydata.org/). Seaborn is a Python data visualization library based on Matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
+
+Basic example plot. 
 ```
 import numpy as np
 import matplotlib.pyplot as plt
 
 # Compute the x and y coordinates for points on a sine curve
-x = np.arange(0, 3 * np.pi, 0.1)
+x = np.arange(0, 3 * np.pi, 0.1) # Uniform array between 0 and 3Pi, with 0.1 spaced points. 
 y = np.sin(x)
 
 # Plot the points using matplotlib
@@ -597,6 +610,8 @@ plt.show()
 
 ```
 
+<p><img src="https://raw.githubusercontent.com/clizarraga-UAD7/ProjectX/main/Images/anatomy.webp" title="Anatomy of a Figure" width=840>
+
 A more complete example of Matplotlib.
 ```
 x = np.linspace(0, 5, 100)  # Sample data.
@@ -622,6 +637,7 @@ plt.title("Simple function plots")
 plt.legend();
 ```
 
+
 ***
 
 ### Pandas 
@@ -640,59 +656,196 @@ What is a DataFrame?. It is a two-dimensional, size-mutable, potentially heterog
 
 | Function | Action |
 | :-: | :-- |
-| [pd.read_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html?highlight=read_csv) | Reads a CSV (comma separated values) file |
-| [pd.read_excel(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_excel.html) | Read an Excel file |
+| [`pd.read_csv(filename)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html?highlight=read_csv) | Reads a CSV (comma separated values) file |
+| [`pd.read_excel(filename)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_excel.html) | Read an Excel file |
 |    | [Reading other file formats](https://pandas.pydata.org/pandas-docs/stable/user_guide/io.html) | 
-| [pd.to_csv(filename)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_csv.html?highlight=to_csv) | Write the dataframe to a file |
-| [df.head()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.head.html)   | Shows the first 5 rows by default. If you wish to print _n_ rows use df.head(n) |
-| [df.tail()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.tail.html)   | Shows the last 5 rows by default |
-| [df.shape](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.shape.html)    | Prints the dataframe dimensions (rows, columns) |
-| [df.info()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.info.html)   | Prints out dataframe information: number of rows, columns, names, data types, number of non null entries and more |
-| [df.describe()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html)  | Returns a statistical analysis of float variables |
-| [df['categorical variable'].describe()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html) | Describes how many they are and how many are different |
-| [df['categorical variable'].value_counts().head(10)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.value_counts.html)  | Counts the number of occurrences of each categorial variable and shows the first 10 |
-| [df.columns](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) |  Prints the names of the columns |
-| [df.columns = ['col1','col2','col3']](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) | It names the columns according to list | 
-| [df.rename(columns={'Old1' : 'New1', 'Old2' : 'New2'}, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.rename.html) | Renames some of the columns |
-| [df.drop_duplicates(inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.drop_duplicates.html) | Eliminates repeated rows |
-| [df.isnull().sum()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.isnull.html) | Returns the sum of missing values in each variable |
-| [df.dropna()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate rows having at least one null value |
-| [df.dropna(axis=1)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate columns having at least one null value |
-| [df.mean()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.mean.html) | Computes the arithmetic mean of the dataframe |
-| [df.fillna(x_mean, inplace=True)](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
-| [df.corr()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
+| [`pd.to_csv(filename)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_csv.html?highlight=to_csv) | Write the dataframe to a file |
+| [`df.head()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.head.html)   | Shows the first 5 rows by default. If you wish to print `n` rows use `df.head(n)` |
+| [`df.tail()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.tail.html)   | Shows the last 5 rows by default |
+| [`df.shape`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.shape.html)    | Prints the dataframe dimensions (rows, columns) |
+| [`df.info()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.info.html)   | Prints out dataframe information: number of rows, columns, names, data types, number of non null entries and more |
+| [`df.describe()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html)  | Returns a statistical analysis of float variables |
+| [`df['categorical variable'].describe()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html) | Describes how many they are and how many are different |
+| [`df['categorical variable'].value_counts().head(10)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.value_counts.html)  | Counts the number of occurrences of each categorial variable and shows the first 10 |
+| [`df.columns`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) |  Prints the names of the columns |
+| [`df.columns = ['col1','col2','col3']`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.columns.html) | It names the columns according to list | 
+| [`df.rename(columns={'Old1' : 'New1', 'Old2' : 'New2'}, inplace=True)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.rename.html) | Renames some of the columns |
+| [`df.drop_duplicates(inplace=True)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.drop_duplicates.html) | Eliminates repeated rows |
+| [`df.isnull().sum()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.isnull.html) | Returns the sum of missing values in each variable |
+| [`df.dropna()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate rows having at least one null value |
+| [`df.dropna(axis=1)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.dropna.html) | Will eliminate columns having at least one null value |
+| [`df.mean()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.mean.html) | Computes the arithmetic mean of the dataframe |
+| [`df.fillna(x_mean, inplace=True)`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.fillna.html) |  Will replace missing values with given mean value |
+| [`df.corr()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.corr.html) | Show the correlation between variables |
 
 ### Selecting information from a Pandas DataFrame
 
 | Function | Action |
 | :-: | :-- |
-| df['B'] | Selects column 'B' | 
-| df\[ \['A','B'\] \] | Selects columns 'A' and 'B' |
-| df_new =  df\[ \['A','B'\] \] | Creates a new dataframe _df_new_ composed by two selected columns of _df_ |
-| df['C'] = df['A'] + df['B']  |  Creates a new column in _df_, being the sum of columns 'A' and 'B' |
-| df_copy = df.copy() | Creates a new dataframe copy of existing _df_ |   
-| df.drop('D', axis=1, inplace=True) | Eliminates column 'D' and redefines _df_ |   
-| df.loc['2'] | Returns _df_ row with index '2' |
-| df.loc['2','C'] | Returns the specific value of _df_, with index=2, and column='C' |
-| df.iloc[2] |  Returns row with index=2 | 
-| df.loc['2':'4'] | Returns rows with index '2','3', and '4' |
-| df.iloc[2:4] | Returns rows with index '2' and '3', excludes '4' |
-| df[df['B'] == 5.0]  | Selects rows where the condition _df['B']_ equals 5.0 |
-| df[(df['B'] == 5.0) & (df['D'] <= 2.0)]  | Selects rows that satisfy both conditions simultaneously | 
+| ` df['B'] ` | Selects column `'B'` | 
+| ` df[['A','B']] ` | Selects columns `'A'` and `'B'` |
+| ` df_new =  df[['A','B']] ` | Creates a new dataframe `df_new` composed by two selected columns of `df` |
+| ` df['C'] = df['A'] + df['B'] ` |  Creates a new column in `df`, being the sum of columns `'A'` and `'B'` |
+| ` df_copy = df.copy()` | Creates a new dataframe copy of existing `df` |   
+| ` df.drop('D', axis=1, inplace=True)` | Eliminates column `'D'` and redefines `df` |   
+| ` df.loc['2']`  | Returns `df` row with index `'2'` |
+| ` df.loc['2','C']` | Returns the specific value of `df`, with index=`2`, and column=`'C'` |
+| ` df.iloc[2]` |  Returns row with index=`2` | 
+| ` df.loc['2':'4']` | Returns rows with index `'2','3'`, and `'4'` |
+| ` df.iloc[2:4]` | Returns rows with index `'2'` and `'3'`, excludes `'4'` |
+| ` df[df['B'] == 5.0]`   | Selects rows where the condition `df['B']` equals `5.0` |
+| ` df[(df['B'] == 5.0) & (df['D'] <= 2.0)]`  | Selects rows that satisfy both conditions simultaneously | 
 
 The standard operators for comparing two values and conditional clauses. 
 
 | Operators |   |
 | --- | --- |
-| Comparison | '<', '<=', '==', '!=', '>=', '>', | 
-| or their wrappers |  '.lt()', '.le()', 'eq()', '.ne()', '.ge()', '.gt()' |
-| Conditionals | & (and), \| (or) |   
- 
+| Comparison | ```  '<',   '<=',   '==',   '!=',   '>=',   '>', ``` | 
+| or their wrappers | ``` '.lt()',   '.le()',   'eq()',   '.ne()',   '.ge()',   '.gt()' ```|
+| Conditionals | ` & (and)`,  `\| (or)`  |   
+
+Let's apply the in an example.
+```
+# We load the libraries into running memory
+
+import pandas as pd
+import numpy as np
+
+# Visualization libraries 
+
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+
+``` 
+Now we can read the Penguins dataset over a Github repository using Pandas. And print the first 5 lines.
+```
+# Read the penguins size dataset
+
+filename = "https://raw.githubusercontent.com/clizarraga-UAD7/Datasets/main/penguins/penguins_size.csv"
+
+df = pd.read_csv(filename)
+
+df.head()
+```
+Next, we can apply a set of functions to inquiry about the dataframe
+```
+# General information about the dataset
+df.info()
+````
+
+***
+
+### Combining Pandas and Matplotlib
+
+Once we have a loaded dataset into a Pandas dataframe, we can create different type of plots.
+
+To load Numpy, Pandas, Matplotlib, and Pyplot, we enter the following import commands in a code cell:
+```
+import numpy as np
+import pandas as pd
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+
+```
+
+Some basic Matplotlib Pyplot functions: 
+| Functions | Description |
+| :-: | :-- |
+| **Relational Plots** |  |
+| [`plt.scatter()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.scatter.html) | Plotting  `y vs. x` as scatter plot with varying markers size/color. |
+| [`pd.df.plot.scatter()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.scatter.html) |   |
+| [`plt.plot()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html) | Plotting `y vs. x`, as lines or markers  |
+| [`pd.df.plot.line`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.line.html) |   |
+| [`plt.hlines()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hlines.html) | Plot horizontal lines |
+| [`plt.vlines()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.vlines.html) | Plot vertical lines |
+| **Distribution Plot** |   |
+| [`plt.hist()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.hist.html) | Plot a histogram |
+| [`pd.df.plot.hist()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.hist.html) |  |
+| [`pd.df.plot.kde()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.kde.html) | Generate Kernel Density Estimate plot using Gaussian kernels. |
+| **Categorical Plots** |   |
+| [`plt.boxplot()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.boxplot.html) | Draw a box and whisker plot |
+| [`pd.df.plot.box()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.box.html) | |
+| [`pd.df.plot.boxplot()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.boxplot.html) |   |
+| [`plt.bar()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.bar.html) | Make a bar plot |
+| [`pd.df.plot.bar()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.bar.html) | |
+| [`plt.violinplot()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.violinplot.html) | Make a violinplot |
+| **Multiplot Grids** |    |
+| [`plt.subplots()`](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html) | Creates a figure and a set of subplots |
 
 ***
 
 ### Exploratory Data Analysis using Pandas
 
+
+
+#### Figures and Subplots
+
+A basic plot structure example.
+```
+# Work with a copy of the dataframe df dropping all NAN 
+df1 = df.copy().dropna() 
+
+# Create an empty figure object
+fig = plt.figure(figsize=(12, 8))
+# Add some subplots 2 cols x 2 rows = 4 subplots, but plotting only 3 
+ax1 = fig.add_subplot(2,2,1) # First subplot of row 1
+ax2 = fig.add_subplot(2,2,2) # Second subplot of row 1
+ax3 = fig.add_subplot(2,2,3) # Third subplot, now on row 2
+
+# Add some content
+# Histogram
+_ = ax1.hist(df1['body_mass_g'], bins=20, color = 'tab:blue', alpha = 0.4)
+# Scatterplot
+ax2.scatter(x = df1['culmen_length_mm'], y = df1['culmen_depth_mm'], color = 'tab:orange', marker = "v", )
+# Boxplot
+ax3.boxplot(df1['flipper_length_mm']);
+```
+
+##### Adding ticks, labels and legends
+
+```
+# Add some ticks, labels and legends to the plots
+
+# Create an empty figure object
+fig = plt.figure(figsize=(12, 8), constrained_layout=False, tight_layout=False)
+# Add some subplots 2 cols x 2 rows = 4 subplots, but plotting only 3 
+ax1 = fig.add_subplot(2,2,1) # First subplot of row 1
+ax2 = fig.add_subplot(2,2,2) # Second subplot of row 1
+ax3 = fig.add_subplot(2,2,3) # Third subplot, now on row 2
+
+# Add subplots
+_ = ax1.hist(df1['body_mass_g'], bins=20, color = 'tab:blue', alpha = 0.4)
+ax2.scatter(x = df1['culmen_length_mm'], y = df1['culmen_depth_mm'], color = 'tab:orange', marker = "v", )
+ax3.boxplot(df1['flipper_length_mm'])
+
+# Work on details of 1st. plot
+ax1.set_xticks([3000, 4000, 5000, 6000])
+ax1.set_xticklabels(['3.0', '4.0', '5.0', '6.0'], rotation=30, fontsize='small')
+ax1.set_title('Penguins mass distribution (kg)')
+
+# Work on details of 2nd. plot
+ax2.set_xticks([30, 40, 50, 60])
+ax2.set_xticklabels(['3.0', '4.0', '5.0', '6.0'], rotation=30, fontsize='small')
+ax2.set_xlabel('Culmen length (cm)')
+ax2.set_yticks([10, 15, 20, 25])
+ax2.set_yticklabels(['1.0', '1.5', '2.0', '2.5'], fontsize='small')
+ax2.set_ylabel('Culmen depth (cm)')
+ax2.set_title('Culmen Depth vs. Length (cm)')
+
+# Work on details of 3rd. plot
+ax3.set_xlabel('')
+ax3.set_yticks([160, 180, 200, 220, 240])
+ax3.set_yticklabels(['16.0', '18.0', '20.0', '22.0', '24.0'], fontsize='small')
+ax3.set_ylabel('Flipper length (cm)')
+ax3.set_title('Flipper Lenght variability')
+
+# Optional 
+# Setting width and height space between subplots and general plot title
+plt.subplots_adjust(left=0.13, right=0.93, top=1.0, bottom= 0.3, wspace= 0.3, hspace=0.3)
+plt.suptitle('Antartica Penguins Dataset', y=1.08, fontsize=14, fontweight='bold');
+```
+
+Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and others libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
 
 ***
 
