@@ -704,20 +704,22 @@ The standard operators for comparing two values and conditional clauses.
 | or their wrappers | ``` '.lt()',   '.le()',   'eq()',   '.ne()',   '.ge()',   '.gt()' ```|
 | Conditionals | ` & (and)`,  `\| (or)`  |   
 
-Let's apply these functions in an example.
+
+#### Reading a `csv` file into Pandas 
+
+Let's apply the above functions in an example. We can read a local file or a remote files. 
+ 
 ```
 # We load the libraries into running memory
 
 import pandas as pd
 import numpy as np
-
-# Visualization libraries 
-
-import matplotlib as mpl
 import matplotlib.pyplot as plt
 
 ``` 
-Now we can read the Penguins dataset over a Github repository using Pandas. And print the first 5 lines.
+
+Let's read the _Penguins dataset_ from a Github repository using Pandas. And print the first 5 lines.
+
 ```
 # Read the penguins size dataset
 
@@ -727,6 +729,7 @@ df = pd.read_csv(filename)
 
 df.head()
 ```
+
 Next, we can apply a set of functions to inquiry about the dataframe
 ```
 # General information about the dataset
@@ -787,6 +790,8 @@ Turkey also gives a criteria for defining outlier data. If Q1, and Q3 are the fi
 ![Tuckey Outlier Criteria](https://phhp-faculty-cantrell.sites.medinfo.ufl.edu/files/2012/07/images-mod1-spread10.gif)
 
 (Image credit: [UF Biostatistics Open Learning Textbook, CC](https://bolt.mph.ufl.edu/6050-6052/unit-1/one-quantitative-variable-introduction/understanding-outliers/))
+
+***
 
 ### Plotting examples.
 
@@ -948,10 +953,11 @@ ax3.set_title('Flipper Lenght variability')
 # Setting width and height space between subplots and general plot title
 plt.subplots_adjust(left=0.13, right=0.93, top=1.0, bottom= 0.3, wspace= 0.3, hspace=0.3)
 plt.suptitle('Antartica Penguins Dataset', y=1.08, fontsize=14, fontweight='bold');
+
 ```
 
 
-Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and other libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
+:bookmark: Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and other libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
 
 ***
 
@@ -960,8 +966,9 @@ Here you will find [more data visualization examples with Matplotlib, Pandas, Se
 * [Python Tutorial](https://docs.python.org/3/tutorial/index.html). Python.org.
 * [Numpy Tutorial](https://numpy.org/doc/stable/user/absolute_beginners.html#). Numpy.org.
 * [SciPy User's Guide](https://docs.scipy.org/doc/scipy/tutorial/index.html#user-guide). SciPy.org.
-* [Matplotlib Tutorial](https://matplotlib.org/stable/tutorials/index)
-* [Getting started with Pandas](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
+* [Matplotlib Tutorial](https://matplotlib.org/stable/tutorials/index). Matplotlib.org.
+* [Getting started with Pandas](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html). Pydata.org.
+* [Seaborn User's guide and tutorial](https://seaborn.pydata.org/tutorial.html). Pydata.org.
 
 #### Cheat Sheets
 * [Jupyter Notebook.](https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet) Cheat Sheet. Datacamp.
@@ -986,7 +993,7 @@ Here you will find [more data visualization examples with Matplotlib, Pandas, Se
 ***
 
 Created: 05/20/2022 (C. Lizárraga); 
-Last update: 05/23/2022 (C. Lizárraga)
+Last update: 05/24/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [  CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
