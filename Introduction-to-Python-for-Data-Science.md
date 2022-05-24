@@ -780,7 +780,7 @@ Exploratory Data Analysis is a Statistics approach of analyzing data sets in ord
 
 [John W. Tukey](https://en.wikipedia.org/wiki/John_Tukey) wrote the book Exploratory Data Analysis in 1977, where he held that too much emphasis in statistics was placed on statistical hypothesis testing and more emphasis needed to be placed on using data to suggest hypotheses to test. Exploratory Data Analysis does not need any previous assumption on the statistical distribution of the underlying data.
 
-Tukey suggested computing the five number summary of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution.
+Tukey suggested computing the five number summary of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution (This is basically what you get when using the `df.describe()` function from Pandas). 
 
 Turkey also gives a criteria for defining outlier data. If Q1, and Q3 are the first and third quartile positions, the interquartile range IQR = Q3 - Q1 , then an outlier value will fall below Q1 - 1.5 IQR or above Q3 + 1.5 IQR.
 
@@ -856,7 +856,7 @@ plt.subplots_adjust(left=0.13, right=0.93, top=1.0, bottom= 0.3, wspace= 0.3, hs
 plt.suptitle('Antartica Penguins Dataset', y=1.08, fontsize=14, fontweight='bold');
 ```
 
-Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and others libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
+Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and other libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
 
 ***
 
