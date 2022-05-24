@@ -51,7 +51,7 @@ So far we may have come across some of these:
 | [pd.df.plot.scatter()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.scatter.html) | Plotting  _y vs. x_ as scatter plot  |
 | **Distribution Plot** |   |
 | [pd.df.plot.hist()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.hist.html) | Plot a histogram |
-| [pd.df.hist() |   |
+| [pd.df.hist()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.hist.html) |   |
 | [pd.df.plot.kde()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.kde.html) | Generate Kernel Density Estimate plot using Gaussian kernels. |
 | [pd.df.plot.hexbin()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.plot.hexbin.html#) | Hexagonal bin distribution plot |
 | **Categorical Plots** |   |
