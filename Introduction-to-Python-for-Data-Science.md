@@ -67,6 +67,8 @@ Start your [_Google Colab_ session](https://colab.research.google.com/) login in
 To execute a Code Cell: SHIFT+ENTER _or_ use execute button.
 </details>
 
+***
+
 ### Python basics.
 
 Python like any programming language has data types and arithmetic operations.
@@ -535,6 +537,9 @@ print(x)
 
 [Matplotlib](https://matplotlib.org/stable/gallery/index.html) includes the Pyplot module which provides a [MATLAB](https://en.wikipedia.org/wiki/MATLAB)-like interface. Matplotlib is designed to be as usable as MATLAB, with the ability to use Python, and the advantage of being free and open-source.
 
+<details>
+  <summary> :memo: Most popular visualization libraries for Python (Click to open)</summary>
+
 Among all visualization libraries for Python, we enlist some of the most popular:
 
 * [Altair](https://altair-viz.github.io/). Altair is a declarative statistical visualization library for Python, based on [Vega](https://vega.github.io/vega/) and [Vega-Lite](https://vega.github.io/vega-lite/).
@@ -544,6 +549,8 @@ Among all visualization libraries for Python, we enlist some of the most popular
 * [Plotly](https://plotly.com/python/). Plotly's Python graphing library makes interactive, publication-quality graphs.
 * [Plotnine](https://plotnine.readthedocs.io/en/stable/index.html). plotnine is an implementation of a grammar of graphics in Python, it is based on [ggplot2](https://ggplot2.tidyverse.org/) used in R programming language.
 * [Seaborn](https://seaborn.pydata.org/). Seaborn is a Python data visualization library based on Matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.
+
+</details>
 
 Basic example plot. 
 ```
@@ -648,6 +655,8 @@ Pandas can read a wide variety of data formats, such as [comma separated values 
 
 The [Pandas Python Library](https://en.wikipedia.org/wiki/Pandas_(software)) was developed in 2008 by [Wes McKinney](https://en.wikipedia.org/wiki/Wes_McKinney), for performing data manipulation and analysis. Pandas uses data structures and functions for manipulating numerical tables and time series.
 
+As we will see further, Pandas has a set of plotting functions based on Matplotlib, that will help us visualize the analyzed dataframe.
+
 What is a DataFrame?. It is a two-dimensional, size-mutable, potentially heterogeneous tabular data.
 
 ![dataframe](https://user-images.githubusercontent.com/97635720/155039557-4ab98001-917a-45ea-b74b-31c057a8a4d0.png)
@@ -718,7 +727,7 @@ import matplotlib.pyplot as plt
 
 ``` 
 
-Let's read the _Penguins dataset_ from a Github repository using Pandas. And print the first 5 lines.
+Let's read in _raw form_ or _plain text_ the CSV (comma separated values) _Penguins dataset_ from a Github repository using Pandas. And print the first 5 lines.
 
 ```
 # Read the penguins size dataset
@@ -785,11 +794,16 @@ Exploratory Data Analysis is a Statistics approach of analyzing data sets in ord
 
 Tukey suggested computing the five number summary of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution (This is basically what you get when using the `df.describe()` function from Pandas). 
 
+<details closed>
+    <summary>:memo: Tuckey's outlier criteria (Click to open)</summary>
+
 Turkey also gives a criteria for defining outlier data. If Q1, and Q3 are the first and third quartile positions, the interquartile range IQR = Q3 - Q1 , then an outlier value will fall below Q1 - 1.5 IQR or above Q3 + 1.5 IQR.
 
 ![Tuckey Outlier Criteria](https://phhp-faculty-cantrell.sites.medinfo.ufl.edu/files/2012/07/images-mod1-spread10.gif)
 
 (Image credit: [UF Biostatistics Open Learning Textbook, CC](https://bolt.mph.ufl.edu/6050-6052/unit-1/one-quantitative-variable-introduction/understanding-outliers/))
+
+</details>
 
 ***
 
@@ -957,11 +971,11 @@ plt.suptitle('Antartica Penguins Dataset', y=1.08, fontsize=14, fontweight='bold
 ```
 
 
-:bookmark: Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and other libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
+:memo: Here you will find [more data visualization examples with Matplotlib, Pandas, Seaborn and other libraries](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Data_Visualization_with_Python2.ipynb).
 
 ***
 
-### Basic References
+### :books: Basic References
 
 * [Python Tutorial](https://docs.python.org/3/tutorial/index.html). Python.org.
 * [Numpy Tutorial](https://numpy.org/doc/stable/user/absolute_beginners.html#). Numpy.org.
