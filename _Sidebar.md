@@ -1,3 +1,5 @@
+# UAD7 Python Workshop Notes
+
 ## General Tools
 
 1. [Introduction to the Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
@@ -5,9 +7,6 @@
 1. [introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 1.  [Github Wikis and Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Wikis-and-Github-Pages)
 1. [Introduction to Docker](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Docker)
-
-## R 
-
 
 ## Python
 
