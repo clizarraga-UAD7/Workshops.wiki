@@ -212,6 +212,9 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
 * Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code).
 
+### Cheat Sheets
+* Shervine Amidi. [Supervised Machine Learning Cheat Sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-supervised-learning)
+* Shervine Amidi. [Unsupervised Machine Learning Cheat Sheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-unsupervised-learning) 
 
 
 ***
