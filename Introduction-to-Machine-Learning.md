@@ -149,6 +149,11 @@ More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/mod
 * [Davies-Boulding Index](https://en.wikipedia.org/wiki/Davies–Bouldin_index) ([Examples](https://scikit-learn.org/stable/modules/clustering.html#davies-bouldin-index))
 * [More examples](https://scikit-learn.org/stable/modules/clustering.html#clustering-performance-evaluation)
 
+****
+
+#### Unsupervised Learning Jupyter Notebook Examples
+
+[Clustering Examples](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Intro_UnsupervisedLearning.ipynb)
 
 ***
 
@@ -212,7 +217,7 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 ***
 
 Created: 04/24/2022 (C. Lizárraga); 
-Last update: 04/26/2022 (C. Lizárraga)
+Last update: 06/07/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
