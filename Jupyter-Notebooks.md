@@ -152,6 +152,7 @@ These datasets can be loaded into Python by using the Pandas Library.
 * [NumPy Illustrated: A visual guide to NumPy. ](https://betterprogramming.pub/numpy-illustrated-the-visual-guide-to-numpy-3b1d4976de1d). Lev Maximov. 
 * [Python for Data Analysis, 3rd. Edition](https://wesmckinney.com/book/). Wes McKinney (O'Reilly Media, 2021).
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas (O'Reilly Media, 2016).
+* [Google Colab Tips](https://amitness.com/2020/06/google-colaboratory-tips/)
 
 More on the [Data Science Learning Resources Wiki](https://github.com/ua-data7/LearningResources/wiki)
 
