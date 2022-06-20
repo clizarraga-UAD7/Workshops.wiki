@@ -210,6 +210,7 @@ Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modul
 * Bernd Klein. [Intro to Machine Learning with Python](https://python-course.eu/machine-learning/). Python-course.eu. 
 * [Machine Learning Tutorial for Complete Beginners](https://www.mygreatlearning.com/blog/machine-learning-tutorial/). Great Learning Team. mygreatlearning.com.  
 * Pratik, Shukla and Iriondo, Roberto and Chen, Sherwin (2020). [Machine Learning Algorithms For Beginners with Code Examples in Python](https://pub.towardsai.net/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa). Towards AI.
+* [11 Dimensionality Reduction Techniques You Should Know in 2021](https://towardsdatascience.com/11-dimensionality-reduction-techniques-you-should-know-in-2021-dcb9500d388b). Rukshan Pramoditha. Towards Data Science.
 * Avik Jain. [100 Days of ML Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code).
 
 ### Cheat Sheets
