@@ -115,7 +115,8 @@ More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/mod
 ### Unsupervised Machine Learning Algorithms
 
 3. **Dimensionality reduction**, is a transformation of data set from a high-dimensional space into a low-dimensional space, so that this representation preserves the meaningful properties of the original data. Dimensionality reduction is common in fields that deal with large numbers of observations and/or large numbers of variables, such as [signal processing](https://en.wikipedia.org/wiki/Signal_processing), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [neuroinformatics](https://en.wikipedia.org/wiki/Neuroinformatics), and [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics).
-> Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction):
+
+Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction): <br>
 > [Linear Discriminant Analysis - LDA](https://en.wikipedia.org/wiki/Linear_discriminant_analysis) | [Examples](https://scikit-learn.org/stable/modules/lda_qda.html) <br>
 > [Latent Semantic Analysis - LSA](https://en.wikipedia.org/wiki/Latent_semantic_analysis) | [Examples](https://scikit-learn.org/stable/modules/decomposition.html#truncated-singular-value-decomposition-and-latent-semantic-analysis) <br>
 > [Principal Component Analysis - PCA](https://en.wikipedia.org/wiki/Principal_component_analysis) | [Examples](https://scikit-learn.org/stable/modules/decomposition.html#principal-component-analysis-pca) <br>
