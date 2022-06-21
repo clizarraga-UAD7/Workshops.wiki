@@ -154,7 +154,7 @@ Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/
 
 #### Unsupervised Learning Jupyter Notebook Examples
 
-[Clustering Examples](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Intro_UnsupervisedLearning.ipynb)
+[Dimensionality Reduction and Clustering Examples](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Intro_UnsupervisedLearning.ipynb)
 
 ***
 
