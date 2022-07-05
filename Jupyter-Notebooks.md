@@ -155,13 +155,15 @@ These datasets can be loaded into Python by using the Pandas Library.
 * [Google Colab Tips](https://amitness.com/2020/06/google-colaboratory-tips/). [Amit Chaudhary](https://amitness.com/)
 * [VSCode on Google Colab](https://amitness.com/vscode-on-colab/). [Amit Chaudhary](https://amitness.com/) 
 
+**Extra:** [Nbtutor](https://github.com/lgpage/nbtutor). Visualize Python code execution (line-by-line) in Jupyter Notebooks. 
+
 More on the [Data Science Learning Resources Wiki](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 07/01/2022 (C. Lizarraga)
+Last update: 07/05/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
