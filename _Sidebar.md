@@ -4,6 +4,7 @@
 
 1. [Introduction to the Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
 1. [Unix Shell - Command Line Programming](https://github.com/clizarraga-UAD7/Workshops/wiki/UNIX-Shell---Command-Line-Programming)
+1. [Introduction to Github Wikis](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis)
 1. [introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 1.  [Github Wikis and Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Wikis-and-Github-Pages)
 1. [Introduction to Docker](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Docker)
