@@ -94,7 +94,7 @@ This message shows that your installation appears to be working correctly. ...
 ```
 And it explains all the processes that were involved in printing the Hello World message to your Terminal.
 
-Next, we can enter the command: `docker ps -a` and the docker system will show a log history of containers that have been executed. Of the returned information, we need to note the CONTAINER_ID. We can clean these cache memory by executing the command `docker rm CONTAINER_ID`, it is sufficient to enter the first 3 unique characters of the `CONTAINER_ID`, we do not need to enter the full ID.   
+Next, we can enter the command: `docker ps -a` and the docker system will show a log history of containers that have been executed. Of the returned information, we need to note the `CONTAINER_ID`. We can clean these cache memory by executing the command `docker rm CONTAINER_ID`, it is sufficient to enter the first 3 unique characters of the `CONTAINER_ID`, we do not need to enter the full ID.   
 
   
 ### Basic Docker commands :computer:
