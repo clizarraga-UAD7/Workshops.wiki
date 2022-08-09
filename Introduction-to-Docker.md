@@ -217,7 +217,7 @@ Next, explore the Alpine container doing the following:
 * If you want to use the `nano` editor, you will find that it is not installed. Use `apk add nano` to install it.
 * Change directory to `/tmp` and edit a `sample.txt` text file and save it.
 
-Unfortunately when the Alpine docker container, we will loose all of our work. We need to find the way of importing and saving our work in an external work directory, available from the docker container. 
+Unfortunately when the Alpine docker container stops, we will loose all of our work. We need to find the way of importing and saving our work in an external work directory, available from the docker container. 
 
 To save a copy of the file we created inside the Alpine docker container, we can use the `docker container cp` command to copy files/folders between a container and the local filesystem.
 ```
