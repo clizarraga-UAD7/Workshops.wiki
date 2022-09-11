@@ -75,7 +75,7 @@ BeakerX supports [Java Virtual Machine](https://www.oracle.com/java/), [Python](
 If desired to work locally on a computer, there several options for installing Jupyter Notebooks. We mention two of them.
 * [Anaconda Python](https://www.anaconda.com/). After downloading and installing it. From a terminal window run the command `jupyter lab`. 
 A new tab browser will open with Jupyter. Any new desired package that is not installed, can be installed via the [`conda install` command](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html) using a Command Line Interfase (_i.e._ terminal window).  
-* [Jupyter SciPy Notebook - Docker image](https://hub.docker.com/r/jupyter/scipy-notebook/tags). This is a basic Jupyter Notebook with Python basic libraries. You need to install [Docker Desktop](https://www.docker.com/products/docker-desktop/) if you don't have it already. Then from a terminal you need to download the latest Jupyter Notebook with SciPy installed. From a terminal run the command:
+* [Jupyter SciPy Notebook - Docker image](https://hub.docker.com/r/jupyter/scipy-notebook/tags). This is a basic Jupyter Notebook with Python common libraries. You need to install [Docker Desktop](https://www.docker.com/products/docker-desktop/) if you don't have it already. Then from a terminal you need to download the latest Jupyter Notebook with SciPy installed. From a terminal run the command:
 ```
 docker pull jupyter/scipy-notebook:latest
 ```
@@ -83,7 +83,7 @@ You will see that it is downloading a series of different software layers that c
 ```
 docker run -it --rm -v "${PWD}":/home/jovyan/work -p 8888:8888 jupyter/scipy-notebook
 ```
-Your files will be stored in whatever local directory where you launched the Docker container.
+Your files will be stored in whatever local directory from where you launched the Docker container.
 
 Then open a new browser tab with URL: `localhost:8888`. It will ask you for a token, go and copy the series of 48 characters that appear after `token=`. Or simply copy the URL included in the running terminal, similar to this `http://127.0.0.1:8888/lab?token=7d5a143bfe924787eba5e20110407204854bc7664fa8f1d4` and paste it into a new browser.
 
