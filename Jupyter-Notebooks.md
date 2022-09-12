@@ -29,7 +29,7 @@ There are multiple scientific [programming environments](https://en.wikipedia.or
 
 * Indicate how to save a Jupyter Notebook and end your Jupyter session. 
 
-<a href="https://tinyurl.com/UAD7-JupyterNB" target="_blank">Please see the Slides of the Workshop     /a>
+<a href="https://tinyurl.com/UAD7-JupyterNB" target="_blank">Please see the Slides of the Workshop</a>
 ***
 
 **What are Jupyter Notebooks?**
