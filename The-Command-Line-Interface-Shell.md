@@ -155,7 +155,7 @@ Please explore the possible text editors included in your system:
 * [pico text editor](https://en.wikipedia.org/wiki/Pico_(text_editor)): [pico editor manual](https://documentation.its.umich.edu/node/241). Pico is a text editor for Unix and Unix-like computer systems. 
 * [Emacs](https://en.wikipedia.org/wiki/Emacs) : [Basic Emacs](https://www.cs.colostate.edu/helpdocs/emacs.html) | [Emacs HowTo](https://tldp.org/HOWTO/pdf/Emacs-Beginner-HOWTO.pdf). Emacs or EMACS is a family of text editors that are characterized by their extensibility. 
 * [Atom text editor](https://en.wikipedia.org/wiki/Atom_(text_editor)) | [Atom basics](https://flight-manual.atom.io/getting-started/sections/atom-basics/). Atom is a free and open-source text and source code editor for macOS, Linux, and Microsoft Windows with support for plug-ins written in Node.js, and embedded Git Control, developed by GitHub. 
-* [Visual Studio Code](https://code.visualstudio.com/). Visual Studio Code, also commonly referred to as VS Code, is a source-code editor made by Microsoft for Windows, Linux and macOS. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git.
+* [Visual Studio Code](https://code.visualstudio.com/) | [Docs](https://code.visualstudio.com/docs). Visual Studio Code, also commonly referred to as VS Code, is a source-code editor made by Microsoft for Windows, Linux and macOS. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git.
 
 
 ***
