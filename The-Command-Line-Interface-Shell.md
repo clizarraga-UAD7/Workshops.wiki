@@ -141,7 +141,11 @@ Other useful commands
 | [gzip file.tar](https://linux.die.net/man/1/gzip) | Will produce compressed  file.tar.gz |
 | [gunzip file.tar.gz](https://linux.die.net/man/1/gzip) | Will uncompress file and return file.tar |
 
-## Text editors
+## File ownership & permissions.
+
+<img src="https://pbs.twimg.com/media/FcWdtXLWQAAZwY1?format=jpg" width=640 alt="File permissions">
+
+## Text editors.
 
 If you need to create/edit/modify a text file or source code, most systems include a family of basic editors. 
 
@@ -151,6 +155,7 @@ Please explore the possible text editors included in your system:
 * [pico text editor](https://en.wikipedia.org/wiki/Pico_(text_editor)): [pico editor manual](https://documentation.its.umich.edu/node/241)
 * [Emacs](https://en.wikipedia.org/wiki/Emacs) : [Basic Emacs](https://www.cs.colostate.edu/helpdocs/emacs.html) | [Emacs HowTo](https://tldp.org/HOWTO/pdf/Emacs-Beginner-HOWTO.pdf)
 * [Atom text editor](https://en.wikipedia.org/wiki/Atom_(text_editor)) | [Atom basics](https://flight-manual.atom.io/getting-started/sections/atom-basics/)
+* [Visual Studio Code](https://code.visualstudio.com/). Visual Studio Code, also commonly referred to as VS Code, is a source-code editor made by Microsoft for Windows, Linux and macOS. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git.
 
 
 ***
