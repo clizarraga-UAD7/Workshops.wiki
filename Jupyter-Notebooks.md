@@ -154,11 +154,64 @@ You can download the following Notebooks to your Google Colab session, to follow
 
 There are many sources of popular datasets used for learning Data Analysis in Python. 
 
-* [Kaggle datasets](https://www.kaggle.com/datasets)
-* [Data.gov](https://www.data.gov)
+* [Google Dataset Search](https://datasetsearch.research.google.com)
+* [Kaggle](https://www.kaggle.com/datasets)
+* [Papers with Code](https://paperswithcode.com/datasets)
+* [University of California at Irvine](https://archive-beta.ics.uci.edu/ml/datasets)
+* [US Census Bureau](https://www.census.gov/data/datasets.html)
+* [US Data.Gov](https://www.data.gov)
 
-These datasets can be loaded into Python by using the Pandas Library. 
+More datasets: [Kdnuggets: Complete Collection of Data Repositories (Part 1)](https://www.kdnuggets.com/2022/04/complete-collection-data-repositories-part-1.html)
 
+## Built-in datasets in Python
+
+Some libraries in Python come with a collection of datasets that help us practice data analysis. 
+
+* [pydataset](https://github.com/iamaziz/PyDataset): Package with 700+ datasets,
+* [seaborn](https://seaborn.pydata.org/): Data Visualization package,
+* [sklearn](https://scikit-learn.org/stable/index.html): Machine Learning package,
+* [statsmodel](https://www.statsmodels.org/stable/index.html): Statistical Model package
+* [nltk](https://www.nltk.org/): Natural Language Tool Kit package.
+
+For example, the `pydataset`library:
+```
+# Install pydataset package (if not installed)
+!pip install pydataset
+# Import package
+from pydataset import data
+# Check out datasets
+data()
+```
+
+```
+	dataset_id	title
+0	AirPassengers	Monthly Airline Passenger Numbers 1949-1960
+1	BJsales	Sales Data with Leading Indicator
+2	BOD	Biochemical Oxygen Demand
+3	Formaldehyde	Determination of Formaldehyde
+4	HairEyeColor	Hair and Eye Color of Statistics Students
+...	...	...
+752	VerbAgg	Verbal Aggression item responses
+753	cake	Breakage Angle of Chocolate Cakes
+754	cbpp	Contagious bovine pleuropneumonia
+755	grouseticks	Data on red grouse ticks from Elston et al. 2001
+756	sleepstudy	Reaction times in a sleep deprivation study
+
+```
+```
+# Load as a dataframe
+df = data('iris')
+df.head(n=25)
+```
+Using `seaborn`datasets:
+```
+# Import seaborn
+import seaborn as sns# Check out available datasets
+print(sns.get_dataset_names())
+
+```
+['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
+```
 
 ***
 
