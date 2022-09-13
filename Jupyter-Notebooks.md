@@ -198,16 +198,21 @@ data()
 756	sleepstudy	Reaction times in a sleep deprivation study
 
 ```
+
 ```
 # Load as a dataframe
 df = data('iris')
 df.head(n=25)
 ```
-Using `seaborn`datasets:
+
+Using `seaborn` datasets:
+
 ```
 # Import seaborn
 import seaborn as sns# Check out available datasets
 print(sns.get_dataset_names())
+
+```
 
 ```
 ['anagrams', 'anscombe', 'attention', 'brain_networks', 'car_crashes', 'diamonds', 'dots', 'dowjones', 'exercise', 'flights', 'fmri', 'geyser', 'glue', 'healthexp', 'iris', 'mpg', 'penguins', 'planets', 'seaice', 'taxis', 'tips', 'titanic']
