@@ -397,6 +397,9 @@ https://localhost:80
 * [Docker Community](https://www.docker.com/community/)
 * [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
 * [Awesome Docker](https://awesome-docker.netlify.app)
+* [Why use Docker Containers for Machine Learning Development](https://aws.amazon.com/blogs/opensource/why-use-docker-containers-for-machine-learning-development/). Shashank Prasanna, AWS.
+* [Container Camp 2021](https://cyverse-container-camp.readthedocs-hosted.com/en/latest/index.html). Workshop by Cyverse. 
+
 
 ***
 
