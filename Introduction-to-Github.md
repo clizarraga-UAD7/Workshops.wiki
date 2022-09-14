@@ -19,6 +19,7 @@
 
 ### Basic References
 
+* [Github Get Started](https://docs.github.com/en/get-started/quickstart/hello-world)
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
 * [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/)
 
