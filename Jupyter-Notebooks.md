@@ -127,7 +127,10 @@ Python has a collection of Libraries that are used in data analysis and modeling
 
 * [Scikit-Learn](https://scikit-learn.org/stable/). Is the collection of Machine Learning algorithms in Python. [ [Scikit-Learn User Guide](https://scikit-learn.org/stable/user_guide.html) | [Scikit-Learn Examples](https://scikit-learn.org/stable/auto_examples/index.html) ].
 
-* [Natural Language Toolkit - NLTK](https://www.nltk.org) [ [NLTK Book](https://www.nltk.org/book/) | [NLTK Examples](https://www.nltk.org/howto.html) ]
+* [Scikit-Image](https://scikit-image.org). A collection of algorithms for image processing. 
+
+* [Natural Language Toolkit - NLTK](https://www.nltk.org) [ [NLTK Book](https://www.nltk.org/book/) | [NLTK Examples](https://www.nltk.org/howto.html)]
+* [Hugging Face](https://huggingface.co). A Machine Learning Library. [[Documentation](https://huggingface.co/docs)]
 
 **Other specialized Machine Learning Libraries in Python.**
 
@@ -135,6 +138,7 @@ The development of special applications of big data analysis in machine learning
 * [TensorFlow 2](https://www.tensorflow.org). [ [TensorFlow 2 Overview](https://www.tensorflow.org/overview) ].
 * [Keras](https://keras.io). [ [Keras Overview](https://keras.io/about/#keras-amp-tensorflow-2) ].
 * [PyTorch](https://pytorch.org). [ [PyTorch Tutorials](https://pytorch.org/tutorials/) ].
+* [More...]
 
 
 ***
@@ -246,7 +250,7 @@ More on the [Data Science Learning Resources Wiki](https://github.com/ua-data7/L
 
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 09/11/2022 (C. Lizarraga)
+Last update: 10/04/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
