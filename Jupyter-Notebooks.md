@@ -132,6 +132,8 @@ Python has a collection of Libraries that are used in data analysis and modeling
 * [Natural Language Toolkit - NLTK](https://www.nltk.org) [ [NLTK Book](https://www.nltk.org/book/) | [NLTK Examples](https://www.nltk.org/howto.html)]
 * [Hugging Face](https://huggingface.co). A Machine Learning Library. [[Documentation](https://huggingface.co/docs)]
 
+* More available Python Libraries: [PyPi - Python Packages Index](https://pypi.org) | [Anaconda Packages](https://anaconda.org/anaconda/repo)
+
 **Other specialized Machine Learning Libraries in Python.**
 
 The development of special applications of big data analysis in machine learning modeling, is very dynamic. There is algo a large set of libraries, which we only mention a few. 
