@@ -20,6 +20,7 @@
 ### Basic References
 
 * [Git Glossary](https://git-scm.com/docs/gitglossary).
+* [Git Tutorial](https://git-scm.com/docs/gittutorial).
 * [Github Get Started](https://docs.github.com/en/get-started/quickstart/hello-world).
 * [Let's Git Started](https://happygitwithr.com/index.html). Happy Git and GitHub for the useR by [Jennifer Bryan](https://github.com/jennybc/happy-git-with-r).
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
