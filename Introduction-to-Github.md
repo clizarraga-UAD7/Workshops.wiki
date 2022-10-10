@@ -19,16 +19,17 @@
 
 ### Basic References
 
-* [Github Get Started](https://docs.github.com/en/get-started/quickstart/hello-world)
+* [Git Glossary](https://git-scm.com/docs/gitglossary).
+* [Github Get Started](https://docs.github.com/en/get-started/quickstart/hello-world).
 * [Let's Git Started](https://happygitwithr.com/index.html). Happy Git and GitHub for the useR by [Jennifer Bryan](https://github.com/jennybc/happy-git-with-r).
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
-* [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/)
+* [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/).
 
 
 ***
 
 Created: 02/17/2022 (C. Lizarraga); 
-Last update: 02/17/2022 (C. Lizarraga)
+Last update: 10/10/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
