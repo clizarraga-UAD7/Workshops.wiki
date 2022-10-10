@@ -22,15 +22,19 @@
 * [Git Glossary](https://git-scm.com/docs/gitglossary).
 * [Git Tutorial](https://git-scm.com/docs/gittutorial).
 * [Github Get Started](https://docs.github.com/en/get-started/quickstart/hello-world).
+* [Learn Git](https://opencdss.state.co.us/cdss-learn-git/). Colorado's Decision Support Systems.
 * [Let's Git Started](https://happygitwithr.com/index.html). Happy Git and GitHub for the useR by [Jennifer Bryan](https://github.com/jennybc/happy-git-with-r).
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
+
+Cheat Sheet.
 * [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/).
+* [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf). Github Education.
 
 
 ***
 
-Created: 02/17/2022 (C. Lizarraga); 
-Last update: 10/10/2022 (C. Lizarraga)
+Created: 02/17/2022 (C. Lizárraga); 
+Last update: 10/10/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
