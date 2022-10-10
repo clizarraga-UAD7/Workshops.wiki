@@ -26,7 +26,7 @@
 * [Let's Git Started](https://happygitwithr.com/index.html). Happy Git and GitHub for the useR by [Jennifer Bryan](https://github.com/jennybc/happy-git-with-r).
 * [A visual guide to Version Control](https://betterexplained.com/articles/a-visual-guide-to-version-control/). BetterExplained.com.
 
-Cheat Sheet.
+#### Cheat Sheets.
 * [CLI Git](https://training.github.com/downloads/github-git-cheat-sheet/).
 * [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf). Github Education.
 
