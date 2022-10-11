@@ -81,7 +81,7 @@ import pandas as pd
 import sidetable
 ```
 
-This is an example on how to use `sidetable`
+This is an example on how to use `sidetable`, which will be called thru the Pandas accessor `df.stb.`
 
 ```
 import sidetable
