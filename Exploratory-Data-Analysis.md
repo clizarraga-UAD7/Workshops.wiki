@@ -81,13 +81,36 @@ import pandas as pd
 import sidetable
 ```
 
-This is an example on how to use `sidetable`, which will be called thru the Pandas accessor `df.stb.`
+
 
 The functions we will cover are:
 * Freq function
 * Counts function
 * Missing function
 * Subtotal function
+
+#### Freq function
+Freq function returns a dataframe that conveys 3 pieces of information.
+- The number of observations (i.e. rows) for each category (`value_counts()`).
+- The percentage of each category in the entire column (`value_counts(normalize=True)`).
+- The cumulative versions of the two above.
+
+#### Counts function
+Another useful function of `sidetable` is the count function. It returns the number of unique values in each column along with some other measures.
+- The number of non-missing values in each column
+- The number of unique categories in each column
+- The most and least frequent categories in each column
+- The number of values that belong the most and least frequent columns
+
+#### Missing function
+The missing function is pretty simple. It returns the count and percentage of missing values in each column.
+
+#### Subtotal function
+The subtotal function is best used with the groupby function of Pandas. It adds a subtotal for levels of the grouping.
+
+
+
+This is an example on how to use `sidetable`, which will be called thru the Pandas accessor `df.stb.`
 
 ```
 import sidetable
