@@ -99,47 +99,47 @@ In the following table we present a minimum set of commands to get started.
 
 | Command |   Description |
 | :-:     |   :--         |
-| [man command1](https://www.man7.org/linux/man-pages/man1/man.1.html) | Show manual entry for command1 |
-| [apropos](https://www.man7.org/linux/man-pages/man1/apropos.1.html) | Search the manual pages and descriptions |
-| [pwd](https://www.man7.org/linux/man-pages/man1/pwd.1.html) | Present working directory |
-| [cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html) | Change to directory |
-| cd or cd ~ | Change to Home directory |
-| cd .. | Change to parent directory |
-| [ls -al](https://www.man7.org/linux/man-pages/man1/ls.1.html) | List all files in directory |
-| ls -alR    | List all files recursively |
-| [cat file1](https://www.man7.org/linux/man-pages/man1/cat.1.html) | Concatenate file1 and display contents to screen |
-| cat file1 file2 > file3 | Concatenates files1 and file2 and writes to file3 |
-| cat file4 >> file3    | Appends file4 contents to existing file3 |
-| [cp](https://www.man7.org/linux/man-pages/man1/cp.1.html) | Copy files and directories |
-| cp file1 dir1 | Make a copy of file1 into directory dir1 |
-| cp -r dir1 dir2 | Copy recursively directory dir1 into directory dir2 |
-| [mv](https://www.man7.org/linux/man-pages/man1/mv.1.html) | Renames files |
-| mv file1 new_file | Renames file1 to new_file |
-| [rm](https://www.man7.org/linux/man-pages/man1/rm.1.html) | Remove or delete files (Use with Caution) |
-| rm file1 | Removes file1 permanently |
-| rm -r dir1 | Removes the directory dir1 and all its contents permanently | 
-| [rmdir](https://www.man7.org/linux/man-pages/man1/rmdir.1p.html) | Removes an empty directory | 
-| [history](https://www.man7.org/linux/man-pages/man3/history.3.html) | Show command line history |
-| [clear](https://www.man7.org/linux/man-pages/man1/clear.1.html) | Clear the terminal screen |
-| [touch](https://www.man7.org/linux/man-pages/man1/touch.1.html) | Create an empty file if it does not exist |
-| [head](https://www.man7.org/linux/man-pages/man1/head.1.html) |  Show the first part of a file |
-| [tail](https://www.man7.org/linux/man-pages/man1/tail.1.html) | Show the last part of a file |
-| [more](https://www.man7.org/linux/man-pages/man1/more.1.html) | Show the contents of a file, one page at a time forward |
-| [less](https://www.man7.org/linux/man-pages/man1/less.1.html) | The opposite of more. Show the contents of a file, one page at a time forward and backward |
+| `[man command1](https://www.man7.org/linux/man-pages/man1/man.1.html)` | Show manual entry for `command1` |
+| `[apropos](https://www.man7.org/linux/man-pages/man1/apropos.1.html)` | Search the manual pages and descriptions |
+| `[pwd](https://www.man7.org/linux/man-pages/man1/pwd.1.html)` | Present working directory |
+| `[cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html)` | Change to directory |
+| `cd` or `cd ~` | Change to Home directory |
+| `cd ..` | Change to parent directory |
+| `[ls -al](https://www.man7.org/linux/man-pages/man1/ls.1.html)` | List all files in directory |
+| `ls -alR`    | List all files recursively |
+| `[cat file1](https://www.man7.org/linux/man-pages/man1/cat.1.html)` | Concatenate `file1` and display contents to screen |
+| `cat file1 file2 > file3` | Concatenates `files1` and `file2` and writes to `file3` |
+| `cat file4 >> file3`    | Appends `file4` contents to existing `file3` |
+| `[cp](https://www.man7.org/linux/man-pages/man1/cp.1.html)` | Copy files and directories |
+| `cp file1 dir1` | Make a copy of `file1` into directory `dir1` |
+| `cp -r dir1 dir2` | Copy recursively directory `dir1` into directory `dir2` |
+| `[mv](https://www.man7.org/linux/man-pages/man1/mv.1.html)` | Rename files |
+| `mv file1 new_file` | Renames `file1` to `new_file` |
+| `[rm](https://www.man7.org/linux/man-pages/man1/rm.1.html)` | Remove or delete files (Use with Caution) |
+| `rm file1` | Removes `file1` permanently |
+| `rm -r dir1` | Removes the directory `dir1` and all its contents permanently | 
+| `[rmdir](https://www.man7.org/linux/man-pages/man1/rmdir.1p.html)` | Removes an empty directory | 
+| `[history](https://www.man7.org/linux/man-pages/man3/history.3.html)` | Show command line history |
+| `[clear](https://www.man7.org/linux/man-pages/man1/clear.1.html)` | Clear the terminal screen |
+| `[touch](https://www.man7.org/linux/man-pages/man1/touch.1.html)` | Create an empty file if it does not exist |
+| `[head](https://www.man7.org/linux/man-pages/man1/head.1.html)` |  Show the first part of a file |
+| `[tail](https://www.man7.org/linux/man-pages/man1/tail.1.html)` | Show the last part of a file |
+| `[more](https://www.man7.org/linux/man-pages/man1/more.1.html)` | Show the contents of a file, one page at a time forward |
+| `[less](https://www.man7.org/linux/man-pages/man1/less.1.html)` | The opposite of more. Show the contents of a file, one page at a time forward and backward |
 
 Other useful commands 
 
 | Command | Description |
 | :-: | :-- |
-| [echo](https://www.man7.org/linux/man-pages/man1/echo.1.html) | Display a line of text |
-| echo abcd > file1 | Echo abcd and write to file1 |
-| echo $SHELL | Display the value of the SHELL variable |
-| echo $PATH  | Display PATH environment variable |
-| [file](https://www.man7.org/linux/man-pages/man1/cp.1.html) | Return the type of file |
-| [tar cvf dir1.tar dir1 ](https://www.man7.org/linux/man-pages/man1/tar.1.html) | Archive a whole directory and contents |
-| tar xvf dir.tar | Will unarchive tar file and restore its contents and directory structure | 
-| [gzip file.tar](https://linux.die.net/man/1/gzip) | Will produce compressed  file.tar.gz |
-| [gunzip file.tar.gz](https://linux.die.net/man/1/gzip) | Will uncompress file and return file.tar |
+| `[echo](https://www.man7.org/linux/man-pages/man1/echo.1.html)` | Display a line of text |
+| `echo abcd > file1` | Echo `abcd` and write to `file1` |
+| `echo $SHELL` | Display the value of the `SHELL` variable |
+| `echo $PATH`  | Display `PATH` environment variable |
+| `[file](https://www.man7.org/linux/man-pages/man1/cp.1.html)` | Return the type of file |
+| `[tar cvf dir1.tar dir1 ](https://www.man7.org/linux/man-pages/man1/tar.1.html)` | Archive a whole directory and contents |
+| `tar xvf dir.tar` | Will unarchive tar file and restore its contents and directory structure | 
+| `[gzip file.tar](https://linux.die.net/man/1/gzip)` | Will produce compressed  `file.tar.gz` |
+| `[gunzip file.tar.gz](https://linux.die.net/man/1/gzip)` | Will uncompress file and return `file.tar` |
 
 ## File ownership & permissions.
 
@@ -176,7 +176,7 @@ Please explore the possible text editors included in your system:
 ***
 
 Created: 02/24/2022 (C. Lizárraga); 
-Updated: 03/27/2022 (C. Lizárraga).
+Updated: 10/10/2022 (C. Lizárraga).
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
