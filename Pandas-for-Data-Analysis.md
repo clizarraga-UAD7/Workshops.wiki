@@ -104,8 +104,9 @@ The standard operators for comparing two values and conditional clauses.
 
 ### Jupyter Notebook Examples
 
+
+* [Reading data files in Jupyter Notebooks](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ReadingDataFiles.ipynb
 * [Introduction to Pandas](https://github.com/clizarraga-UAD7/Notebooks/blob/main/PandasIntro.ipynb) 
-* [Reading data files in Jupyter Notebooks](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ReadingDataFiles.ipynb)
 * [More examples](https://github.com/jupyter/jupyter/wiki#introductory-tutorials)
 * [Examples from Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook/tree/master/notebooks). Jake VanderPlas.
 
@@ -149,7 +150,7 @@ We list a small collection of repositories having available datasets for practic
 
 
 Created: 01/30/2022 (C. Lizarraga); 
-Last update: 03/14/2022 (C. Lizarraga)
+Last update: 10/11/2022 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
