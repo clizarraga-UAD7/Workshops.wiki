@@ -62,6 +62,68 @@ We enlist some functions which are useful in a EDA. We will find some function p
 
 ***
 
+## Sidetable Library for Pandas
+
+There is another library we can use in doing Exploratory Data Analysis, this is the [Sidetable Library](https://github.com/chris1610/sidetable) written by Chris Moffitt. 
+
+To install it from a Jupyter Notebook we can enter the `pip` command:
+```
+!pip install sidetable
+```
+or if we are using `conda`, from a terminal run
+```
+conda install -c conda-forge sidetable
+```
+
+After we have `sidetable` installed, we load it into the system working memory
+```
+import pandas as pd
+import sidetable
+```
+
+This is an example on how to use `sidetable`
+
+```
+import sidetable
+import pandas as pd
+import seaborn as sns
+
+# Load the Titanic dataset
+df = sns.load_dataset('titanic')
+
+# Compute the frequency of one variable
+df.stb.freq(['column1'], style=True)
+
+# Build a frequency table for one or more columns
+df.stb.freq(['column1', 'column2'], style=True)
+
+# See what data is missing
+df.stb.missing()
+
+# Group data and add a subtotal
+df.groupby(['column1', 'column2'])['col3'].sum().stb.subtotal()
+
+```
+
+We continue with the Titanic dataset loaded into the dataframe `df`.
+
+| Function | Description |
+| :--  | :-- | 
+| `df.stb.freq(['class'], style=True)` | Similar to Pandas `df['column1'].value_counts(normalize=True)` |
+| `df.stb.freq(['sex', 'class'], style=True)` | You can group more than one columns together. |
+| `df.stb.freq(['class'], value='fare')` | Specifying a `value` argument, the data should be summed based on the data in another column. |
+| `df.stb.freq(['class', 'who'], value='fare', thresh=80)` | Using the `thresh` to define a threshold, selecting only values above that threshold. |
+| `df.stb.freq(['class', 'who'], value='fare', thresh=80, other_label='All others')` | Specify the label to be used for all the others. |
+| `df.stb.counts()`| Shows how many unique values, most and least frequent values and total count. |
+| `df.stb.counts(exclude='number')`| Excludes _numeric_ values (Same syntax as [DataFrame.select_dtypes](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.select_dtypes.html)) | 
+| `df.stb.missing(style=True)`| Summary of missing values. |
+| `df.stb.missing(clip_0=True, style=True)` | Exclude variables with `0` missing values. |
+| `df.stb.subtotal()`| Adds a Grand Total label.  |
+
+(Please see more details in the [sidetable documentation](https://github.com/chris1610/sidetable))
+
+***
+
 ## The Seaborn Visualization Library
 
 [**Please see Slides**](https://tinyurl.com/UAD7-EDA).
@@ -116,8 +178,8 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 
 ***
 
-Created: 01/30/2022 (C. Lizarraga); 
-Last update: 03/21/2022 (C. Lizarraga)
+Created: 01/30/2022 (C. Lizárraga); 
+Last update: 10/10/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
