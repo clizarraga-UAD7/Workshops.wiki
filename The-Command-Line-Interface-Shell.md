@@ -99,51 +99,77 @@ In the following table we present a minimum set of commands to get started.
 
 | Command |   Description |
 | :-:     |   :--         |
-| `[man command1](https://www.man7.org/linux/man-pages/man1/man.1.html)` | Show manual entry for `command1` |
-| `[apropos](https://www.man7.org/linux/man-pages/man1/apropos.1.html)` | Search the manual pages and descriptions |
-| `[pwd](https://www.man7.org/linux/man-pages/man1/pwd.1.html)` | Present working directory |
-| `[cd](https://www.man7.org/linux/man-pages/man1/cd.1p.html)` | Change to directory |
+| [`man command1`](https://www.man7.org/linux/man-pages/man1/man.1.html) | Show manual entry for `command1` |
+| [`apropos`](https://www.man7.org/linux/man-pages/man1/apropos.1.html) | Search the manual pages and descriptions |
+| [`pwd`](https://www.man7.org/linux/man-pages/man1/pwd.1.html) | Present working directory |
+| [`cd`](https://www.man7.org/linux/man-pages/man1/cd.1p.html) | Change to directory |
 | `cd` or `cd ~` | Change to Home directory |
 | `cd ..` | Change to parent directory |
-| `[ls -al](https://www.man7.org/linux/man-pages/man1/ls.1.html)` | List all files in directory |
+| [`ls -al`](https://www.man7.org/linux/man-pages/man1/ls.1.html) | List all files in directory |
 | `ls -alR`    | List all files recursively |
-| `[cat file1](https://www.man7.org/linux/man-pages/man1/cat.1.html)` | Concatenate `file1` and display contents to screen |
+| [`cat file1`](https://www.man7.org/linux/man-pages/man1/cat.1.html) | Concatenate `file1` and display contents to screen |
 | `cat file1 file2 > file3` | Concatenates `files1` and `file2` and writes to `file3` |
 | `cat file4 >> file3`    | Appends `file4` contents to existing `file3` |
-| `[cp](https://www.man7.org/linux/man-pages/man1/cp.1.html)` | Copy files and directories |
+| [`cp`](https://www.man7.org/linux/man-pages/man1/cp.1.html) | Copy files and directories |
 | `cp file1 dir1` | Make a copy of `file1` into directory `dir1` |
 | `cp -r dir1 dir2` | Copy recursively directory `dir1` into directory `dir2` |
-| `[mv](https://www.man7.org/linux/man-pages/man1/mv.1.html)` | Rename files |
+| [`mv`](https://www.man7.org/linux/man-pages/man1/mv.1.html) | Rename files |
 | `mv file1 new_file` | Renames `file1` to `new_file` |
-| `[rm](https://www.man7.org/linux/man-pages/man1/rm.1.html)` | Remove or delete files (Use with Caution) |
+| [`rm`](https://www.man7.org/linux/man-pages/man1/rm.1.html) | Remove or delete files (Use with Caution) |
 | `rm file1` | Removes `file1` permanently |
 | `rm -r dir1` | Removes the directory `dir1` and all its contents permanently | 
-| `[rmdir](https://www.man7.org/linux/man-pages/man1/rmdir.1p.html)` | Removes an empty directory | 
-| `[history](https://www.man7.org/linux/man-pages/man3/history.3.html)` | Show command line history |
-| `[clear](https://www.man7.org/linux/man-pages/man1/clear.1.html)` | Clear the terminal screen |
-| `[touch](https://www.man7.org/linux/man-pages/man1/touch.1.html)` | Create an empty file if it does not exist |
-| `[head](https://www.man7.org/linux/man-pages/man1/head.1.html)` |  Show the first part of a file |
-| `[tail](https://www.man7.org/linux/man-pages/man1/tail.1.html)` | Show the last part of a file |
-| `[more](https://www.man7.org/linux/man-pages/man1/more.1.html)` | Show the contents of a file, one page at a time forward |
-| `[less](https://www.man7.org/linux/man-pages/man1/less.1.html)` | The opposite of more. Show the contents of a file, one page at a time forward and backward |
+| [`rmdir`](https://www.man7.org/linux/man-pages/man1/rmdir.1p.html) | Removes an empty directory | 
+| [`history`](https://www.man7.org/linux/man-pages/man3/history.3.html) | Show command line history |
+| [`clear`](https://www.man7.org/linux/man-pages/man1/clear.1.html) | Clear the terminal screen |
+| [`touch`](https://www.man7.org/linux/man-pages/man1/touch.1.html) | Create an empty file if it does not exist |
+| [`head`](https://www.man7.org/linux/man-pages/man1/head.1.html) |  Show the first part of a file |
+| [`tail`](https://www.man7.org/linux/man-pages/man1/tail.1.html) | Show the last part of a file |
+| [`more`](https://www.man7.org/linux/man-pages/man1/more.1.html) | Show the contents of a file, one page at a time forward |
+| [`less`](https://www.man7.org/linux/man-pages/man1/less.1.html) | The opposite of more. Show the contents of a file, one page at a time forward and backward |
 
 Other useful commands 
 
 | Command | Description |
 | :-: | :-- |
-| `[echo](https://www.man7.org/linux/man-pages/man1/echo.1.html)` | Display a line of text |
+| [`echo`](https://www.man7.org/linux/man-pages/man1/echo.1.html) | Display a line of text |
 | `echo abcd > file1` | Echo `abcd` and write to `file1` |
 | `echo $SHELL` | Display the value of the `SHELL` variable |
 | `echo $PATH`  | Display `PATH` environment variable |
-| `[file](https://www.man7.org/linux/man-pages/man1/cp.1.html)` | Return the type of file |
-| `[tar cvf dir1.tar dir1 ](https://www.man7.org/linux/man-pages/man1/tar.1.html)` | Archive a whole directory and contents |
+| [`file`](https://www.man7.org/linux/man-pages/man1/cp.1.html) | Return the type of file |
+| [`tar cvf dir1.tar dir1`](https://www.man7.org/linux/man-pages/man1/tar.1.html) | Archive a whole directory and contents |
 | `tar xvf dir.tar` | Will unarchive tar file and restore its contents and directory structure | 
-| `[gzip file.tar](https://linux.die.net/man/1/gzip)` | Will produce compressed  `file.tar.gz` |
-| `[gunzip file.tar.gz](https://linux.die.net/man/1/gzip)` | Will uncompress file and return `file.tar` |
+| [`gzip file.tar`](https://linux.die.net/man/1/gzip) | Will produce compressed  `file.tar.gz` |
+| [`gunzip file.tar.gz`](https://linux.die.net/man/1/gzip) | Will uncompress file and return `file.tar` |
 
 ## File ownership & permissions.
 
 <img src="https://pbs.twimg.com/media/FcWdtXLWQAAZwY1?format=jpg" width=640 alt="File permissions">
+
+| Command | Description |
+| :-: | :-- |
+| [`chown username filename`](https://www.man7.org/linux/man-pages/man1/chown.1.html) | Change ownership of a file |
+| [`chgrp group name filename`](https://www.man7.org/linux/man-pages/man1/chgrp.1.html) | Change group name of a file |
+| [`chmod +x filename`](https://www.man7.org/linux/man-pages/man1/chmod.1.html) |  Making a file executable | 
+| or `chmod 755 filename` | 
+
+## Process/Job control
+| Command | Description |
+| :-: | :-- |
+| `Ctrl-C`| Abort job execution |
+| `Ctrl-Z`| Suspend job execution |
+| [`jobs -l`](https://www.man7.org/linux/man-pages/man1/jobs.1p.html)| List jobs of current session |
+| [`ps ax`](https://www.man7.org/linux/man-pages/man1/ps.1.html)| List system processes |
+| `ps u`| List user processes |
+| `command &` | Run `command` in background |
+| [`fg %Number`](https://www.man7.org/linux/man-pages/man1/fg.1p.html) | Run job in foreground |
+| [`kill -9 PID](https://www.man7.org/linux/man-pages/man1/kill.1.html) | Terminate process with ID number | 
+
+## Other utilities
+| Command | Description |
+| :-: | :-- |
+| [`cal 10 2022`](https://www.man7.org/linux/man-pages/man1/cal.1.html) | Displays a calendar |
+| [`date`](https://www.man7.org/linux/man-pages/man1/date.1.html) | Displays system date and time | 
+| [`bc -il (ENTER)`](https://www.man7.org/linux/man-pages/man1/bc.1p.html) | Arbitrary precision calculator |
 
 ## Text editors.
 
