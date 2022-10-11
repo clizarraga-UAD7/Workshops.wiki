@@ -105,7 +105,7 @@ The standard operators for comparing two values and conditional clauses.
 ### Jupyter Notebook Examples
 
 
-* [Reading data files in Jupyter Notebooks](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ReadingDataFiles.ipynb
+* [Reading data files in Jupyter Notebooks](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ReadingDataFiles.ipynb)
 * [Introduction to Pandas](https://github.com/clizarraga-UAD7/Notebooks/blob/main/PandasIntro.ipynb) 
 * [More examples](https://github.com/jupyter/jupyter/wiki#introductory-tutorials)
 * [Examples from Python Data Science Handbook](https://github.com/jakevdp/PythonDataScienceHandbook/tree/master/notebooks). Jake VanderPlas.
