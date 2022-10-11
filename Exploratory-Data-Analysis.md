@@ -83,6 +83,12 @@ import sidetable
 
 This is an example on how to use `sidetable`, which will be called thru the Pandas accessor `df.stb.`
 
+The functions we will cover are:
+* Freq function
+* Counts function
+* Missing function
+* Subtotal function
+
 ```
 import sidetable
 import pandas as pd
