@@ -21,7 +21,7 @@ Many Linux systems users use _/bin/bash_, that comes configured by default. To f
 The _Shell_ or _command line interpreter_, is the intermediary between the user and the operating system. It interprets what we type. If the typed command is not recognized by the interpreter it will generate a warning or help us complete the posible commands. 
 
  
-<img width="768" alt="Screen Shot 2022-02-24 at 17 28 25" src="https://user-images.githubusercontent.com/97635720/155630461-86cb5a80-9c2c-4da5-8373-08eecb6c3837.png">
+<img width="640" alt="Screen Shot 2022-02-24 at 17 28 25" src="https://user-images.githubusercontent.com/97635720/155630461-86cb5a80-9c2c-4da5-8373-08eecb6c3837.png">
 
 
 It's possible to change the Shell program, simply we can run a Shell on top of another. To finish a user session in that Shell, we type _exit_.
@@ -48,7 +48,7 @@ If the previous local options are not available, there are cloud accessible CLI 
 
 ### Google Cloud Shell
 
-<img width="840" alt="Screen Shot 2022-02-24 at 15 58 33" src="https://user-images.githubusercontent.com/97635720/155621942-aae78491-e26f-4981-a7f4-b6a4f60d8d06.png">
+<img width="512" alt="Screen Shot 2022-02-24 at 15 58 33" src="https://user-images.githubusercontent.com/97635720/155621942-aae78491-e26f-4981-a7f4-b6a4f60d8d06.png">
 
 (Image credit: Author, CC)
 
@@ -65,7 +65,7 @@ Also, it is important that you read this [Basic Tutorial about Google Cloud Shel
 
 ### CyVerse CLI
 
-<img width="840" alt="Cyverse VICE CLI" src="https://github.com/clizarraga-UAD7/Workshops/blob/main/CyverseVICE_CLI.png?raw=true">
+<img width="512" alt="Cyverse VICE CLI" src="https://github.com/clizarraga-UAD7/Workshops/blob/main/CyverseVICE_CLI.png?raw=true">
 
 (Image credit: Author, CC)
 
@@ -76,7 +76,7 @@ When you are done, type _exit_ in the terminal, and then go to _Analyses_, selec
 
 ### UA HPC Interactive Desktop
 
-<img width="840" alt="UA HPC Interactive Desktop" src="https://github.com/clizarraga-UAD7/Workshops/blob/main/HPC_InteractiveDesktop.png?raw=true">
+<img width="512" alt="UA HPC Interactive Desktop" src="https://github.com/clizarraga-UAD7/Workshops/blob/main/HPC_InteractiveDesktop.png?raw=true">
 
 (Image credit: Author, CC)
 
@@ -121,11 +121,13 @@ In the following table we present a minimum set of commands to get started.
 | [`rmdir`](https://www.man7.org/linux/man-pages/man1/rmdir.1p.html) | Removes an empty directory | 
 | [`history`](https://www.man7.org/linux/man-pages/man3/history.3.html) | Show command line history |
 | [`clear`](https://www.man7.org/linux/man-pages/man1/clear.1.html) | Clear the terminal screen |
-| [`touch`](https://www.man7.org/linux/man-pages/man1/touch.1.html) | Create an empty file if it does not exist |
-| [`head`](https://www.man7.org/linux/man-pages/man1/head.1.html) |  Show the first part of a file |
-| [`tail`](https://www.man7.org/linux/man-pages/man1/tail.1.html) | Show the last part of a file |
-| [`more`](https://www.man7.org/linux/man-pages/man1/more.1.html) | Show the contents of a file, one page at a time forward |
-| [`less`](https://www.man7.org/linux/man-pages/man1/less.1.html) | The opposite of more. Show the contents of a file, one page at a time forward and backward |
+| [`touch newfile`](https://www.man7.org/linux/man-pages/man1/touch.1.html) | Create an new empty file if it does not exist |
+| [`head -n 5 filename`](https://www.man7.org/linux/man-pages/man1/head.1.html) |  Show the first 5 lines of a file |
+| [`tail -n 5 filename`](https://www.man7.org/linux/man-pages/man1/tail.1.html) | Show the last 5 lines of a file |
+| [`more filename`](https://www.man7.org/linux/man-pages/man1/more.1.html) | Show the contents of a file, one page at a time in the forward direction (SPACE BAR). Type 'q' to quit.|
+| [`less filename`](https://www.man7.org/linux/man-pages/man1/less.1.html) | `less` is opposite of `more`. Show the contents of a file, one page at a time, forward (SPACE BAR) and backward ('u'). To end of file ('G'), and beginning of file ('p'). Type 'q' to quit. The `manages uses `less`to show the manual contents. |
+| [`wc filename`](https://www.man7.org/linux/man-pages/man1/wc.1.html) | Prints number of lines, words and characters in a text file | 
+| [`find ./ -name 'a*.txt' -print`](https://www.man7.org/linux/man-pages/man1/find.1.html) | To search for files in the file hierarchy |
 
 Other useful commands 
 
@@ -151,6 +153,46 @@ Other useful commands
 | [`chgrp group name filename`](https://www.man7.org/linux/man-pages/man1/chgrp.1.html) | Change group name of a file |
 | [`chmod +x filename`](https://www.man7.org/linux/man-pages/man1/chmod.1.html) |  Making a file executable | 
 | or `chmod 755 filename` | 
+
+<details>
+  <summary>More on file permissions: Click to expand!</summary>
+  
+  #### File permissions
+
+When executing a list file command: `ls -al`, a list of 10 characters (_octal bits_) will appear at the beginning of a line.
+```
+drwxr-xr-x   5 username  group   160 Oct 11 09:37 dir1
+-rw-r--r--   1 username  group      7080 Apr 15 19:20 TheRaven.txt
+-rwxr-xr-x   1 username  group        92 Oct 11 09:54 script.sh
+```
+they are related with file type and permissions. 
+* The first character defines if it is a directory ('d'), or an ordinary file ('-').
+* The next 3 characters (2nd thru 4th), defines if the **user** has permissions to read it ('r'), write or modify it ('w'), and execute it ('x'). A missing permission is denoted by the empty character ('-'). 
+* The following 3 characters starting at the 5th one, defines the permissions to the **group** the **user** belongs to.
+* The last 3 characters starting at the 8th place defines the permissions to **other** (the rest of the world).  
+
+To turn on/off the permission octal bits, use the [`chmod`](https://www.man7.org/linux/man-pages/man1/chmod.1.html) command. 
+
+Numeric octal bits :
+* 7 = 2^2 + 2^1 + 2^0 = 4 + 2 + 1 -> ('rwx')
+* 6 = 2^2 + 2^1 +   0 = 4 + 2 + 0 -> ('rw-')
+* 5 = 2^2 +   0 + 2^0 = 4 + 0 + 1 -> ('r-x')
+* 4 = 2^2 +   0 +   0 = 4 + 0 + 0 -> ('r--')
+* 0 =   0 +   0 +   0 = 0 + 0 + 0 -> ('---')
+
+Examples 
+
+  1. Text files: `chmod 644 filename`, gives 'rw' permission to _owner_, 'r' permissions to the _group_ and _other_ ('-rw-r--r--')
+  3. Text files: `chmod 600 filename`, the _owner_ has 'rw' permissions. No one else can read, write or execute that file.
+  2. Executable file: `chmod 755 filename`, gives 'rwx' permissions to _owner_, 'r-x' permissions to the _group_ and _other_ ('-rwxr-xr-x')
+  4. Executable file: `chmod 700 filename`, the _owner_ has 'rwx' permissions. No one else can read, write or execute that file.
+
+In UNIX/Linux files and directories are equivalent. In the case of a directory: 'r' means you can read the contents of a directory, 'w' means you can create/delete files in that directory and 'x' means you can enter into a directory.   
+
+By default, the system will create directories with '755' permissions and regular files with '644' permissions.  
+ 
+**WHAT NOT TO DO:** `chmod 000 filename`. You will deny 'rwx' permissions to yourself and everyone else. 
+</details>
 
 ## Process/Job control
 | Command | Description |
