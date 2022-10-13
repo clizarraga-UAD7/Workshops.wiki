@@ -259,6 +259,7 @@ Please explore the possible text editors included in your system:
 
 **Online Help**
 * [Explain Shell](https://explainshell.com/#). Explains a Linux command.
+* [Online Linux Man Pages](https://www.man7.org/linux/man-pages/index.html). Man7.org.
 * [Linux Commands Cheat Sheet. Option 1](https://www.guru99.com/linux-commands-cheat-sheet.html) 
 * [Linux Commands Cheat Sheet. Option 2](https://linuxconfig.org/linux-commands-cheat-sheet)
 
