@@ -100,6 +100,7 @@ In the following table we present a minimum set of commands to get started.
 | Command |   Description |
 | :-:     |   :--         |
 | [`man command1`](https://www.man7.org/linux/man-pages/man1/man.1.html) | Show manual entry for `command1` |
+| `command1 --help` | Will show the syntax on how to use `command1` |
 | [`apropos`](https://www.man7.org/linux/man-pages/man1/apropos.1.html) | Search the manual pages and descriptions |
 | [`pwd`](https://www.man7.org/linux/man-pages/man1/pwd.1.html) | Present working directory |
 | [`cd`](https://www.man7.org/linux/man-pages/man1/cd.1p.html) | Change to directory |
