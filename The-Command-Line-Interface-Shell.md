@@ -105,6 +105,7 @@ In the following table we present a minimum set of commands to get started.
 | [`cd`](https://www.man7.org/linux/man-pages/man1/cd.1p.html) | Change to directory |
 | `cd` or `cd ~` | Change to Home directory |
 | `cd ..` | Change to parent directory |
+| `cd -` | Change to previous visited directory | 
 | [`ls -al`](https://www.man7.org/linux/man-pages/man1/ls.1.html) | List all files in directory |
 | `ls -alR`    | List all files recursively |
 | [`cat file1`](https://www.man7.org/linux/man-pages/man1/cat.1.html) | Concatenate `file1` and display contents to screen |
@@ -143,6 +144,19 @@ Other useful commands
 | [`gzip file.tar`](https://linux.die.net/man/1/gzip) | Will produce compressed  `file.tar.gz` |
 | [`gunzip file.tar.gz`](https://linux.die.net/man/1/gzip) | Will uncompress file and return `file.tar` |
 
+## Special characters
+
+The UNIX/Linux Shell handles special symbols:
+```
+ `~`  the Home directory
+ `.`  the current working directory
+ `..` the parent directory
+ `*`  wildcard that matches any character
+ `?`  wildcard that matches exactly one character 
+ TAB  will autocomplete command/filename, given initial sequence of characters
+```
+ 
+
 ## File ownership & permissions.
 
 <img src="https://pbs.twimg.com/media/FcWdtXLWQAAZwY1?format=jpg" width=640 alt="File permissions">
@@ -155,15 +169,15 @@ Other useful commands
 | or `chmod 755 filename` | 
 
 <details>
-  <summary>More on file permissions: Click to expand!</summary>
+  <summary>:memo: **More on file permissions: Click to expand!**</summary>
   
-  #### File permissions
+#### File permissions
 
 When executing a list file command: `ls -al`, a list of 10 characters (_octal bits_) will appear at the beginning of a line.
 ```
-drwxr-xr-x   5 username  group   160 Oct 11 09:37 dir1
--rw-r--r--   1 username  group      7080 Apr 15 19:20 TheRaven.txt
--rwxr-xr-x   1 username  group        92 Oct 11 09:54 script.sh
+drwxr-xr-x   5 user  group       160 Oct 11 09:37 dir1
+-rw-r--r--   1 user  group      7080 Apr 15 19:20 TheRaven.txt
+-rwxr-xr-x   1 user  group        92 Oct 11 09:54 script.sh
 ```
 they are related with file type and permissions. 
 * The first character defines if it is a directory ('d'), or an ordinary file ('-').
@@ -192,25 +206,33 @@ In UNIX/Linux files and directories are equivalent. In the case of a directory: 
 
 By default, the system will create directories with '755' permissions and regular files with '644' permissions.  
  
-**WHAT NOT TO DO:** `chmod 000 filename`. You will deny 'rwx' permissions to yourself and everyone else. 
+:warning: **WHAT NOT TO DO:** `chmod 000 filename`. You will deny all 'rwx' permissions to yourself and everyone else.
+
+ 
 </details>
 
 ## Process/Job control
 | Command | Description |
 | :-: | :-- |
+| [`exit`](https://www.man7.org/linux/man-pages/man1/exit.1p.html) | Finish user session in terminal | 
 | `Ctrl-C`| Abort job execution |
 | `Ctrl-Z`| Suspend job execution |
 | [`jobs -l`](https://www.man7.org/linux/man-pages/man1/jobs.1p.html)| List jobs of current session |
+| [`fg %Number`](https://www.man7.org/linux/man-pages/man1/fg.1p.html) | Run job in foreground |
 | [`ps ax`](https://www.man7.org/linux/man-pages/man1/ps.1.html)| List system processes |
 | `ps u`| List user processes |
-| `command &` | Run `command` in background |
-| [`fg %Number`](https://www.man7.org/linux/man-pages/man1/fg.1p.html) | Run job in foreground |
-| [`kill -9 PID](https://www.man7.org/linux/man-pages/man1/kill.1.html) | Terminate process with ID number | 
+| `program &` | Execute program in background  |
+| [`kill -9 PID](https://www.man7.org/linux/man-pages/man1/kill.1.html) | Terminate process with ID number |
+| `kill %1` | Will kill the first process in background mode (use `jobs -l` to list jobs) 
+| [`w`](https://www.man7.org/linux/man-pages/man1/w.1.html) | Show who is connected and what process is running, uptime, CPU load |
+| [`who`](https://www.man7.org/linux/man-pages/man1/who.1.html) | Show who is logged in |
+| [`top`](https://www.man7.org/linux/man-pages/man1/top.1.html) | Show top processes running | 
+| [`printenv`](https://www.man7.org/linux/man-pages/man1/printenv.1.html) | Prints user environment variables |
 
 ## Other utilities
 | Command | Description |
 | :-: | :-- |
-| [`cal 10 2022`](https://www.man7.org/linux/man-pages/man1/cal.1.html) | Displays a calendar |
+| [`cal 10 2022`](https://www.man7.org/linux/man-pages/man1/cal.1.html) | Displays a calendar for October 2022 |
 | [`date`](https://www.man7.org/linux/man-pages/man1/date.1.html) | Displays system date and time | 
 | [`bc -il (ENTER)`](https://www.man7.org/linux/man-pages/man1/bc.1p.html) | Arbitrary precision calculator |
 
@@ -222,6 +244,7 @@ Please explore the possible text editors included in your system:
 
 * [vim text editor](https://en.wikipedia.org/wiki/Vim_(text_editor)): [vim help](https://readthedocs.org/projects/vimguide/downloads/pdf/latest/) | [vim 101](https://www.linux.com/training-tutorials/vim-101-beginners-guide-vim/). Vim is a free and open-source, screen-based text editor program.
 * [pico text editor](https://en.wikipedia.org/wiki/Pico_(text_editor)): [pico editor manual](https://documentation.its.umich.edu/node/241). Pico is a text editor for Unix and Unix-like computer systems. 
+* [GNU nano text editor](https://en.wikipedia.org/wiki/GNU_nano): [Nano documentation](https://nano-editor.org/dist/latest/nano.html). GNU nano is a small and friendly text editor. [Nano emulates the Pico editor](https://nano-editor.org/dist/latest/nano.html#Pico-Compatibility).
 * [Emacs](https://en.wikipedia.org/wiki/Emacs) : [Basic Emacs](https://www.cs.colostate.edu/helpdocs/emacs.html) | [Emacs HowTo](https://tldp.org/HOWTO/pdf/Emacs-Beginner-HOWTO.pdf). Emacs or EMACS is a family of text editors that are characterized by their extensibility. 
 * [Atom text editor](https://en.wikipedia.org/wiki/Atom_(text_editor)) | [Atom basics](https://flight-manual.atom.io/getting-started/sections/atom-basics/). Atom is a free and open-source text and source code editor for macOS, Linux, and Microsoft Windows with support for plug-ins written in Node.js, and embedded Git Control, developed by GitHub. 
 * [Visual Studio Code](https://code.visualstudio.com/) | [Docs](https://code.visualstudio.com/docs). Visual Studio Code, also commonly referred to as VS Code, is a source-code editor made by Microsoft for Windows, Linux and macOS. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git.
@@ -237,6 +260,7 @@ Please explore the possible text editors included in your system:
 * [Linux Commands Cheat Sheet. Option 2](https://linuxconfig.org/linux-commands-cheat-sheet)
 
 **Other resources**
+* [Introduction to Linux](https://www.bu.edu/tech/files/2018/05/2018-Summer-Tutorial-Intro-to-Linux.pdf). Augustine Abaris. Boston University.
 * [Neuro Imaging Workshop](https://bitbucket.org/dpat/neuro4rii/src/main/). Dianne K. Patterson, UofA
 * [UNIX Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/). M.Stonebank@surrey.ac.uk.
 * [UNIX Camp for Neuroimagers. Openclass.ai.](https://arizona.openclass.ai/classes/unix-camp-for-neuroimagers).  Dianne K. Patterson, UofA. 
@@ -245,7 +269,7 @@ Please explore the possible text editors included in your system:
 ***
 
 Created: 02/24/2022 (C. Lizárraga); 
-Updated: 10/10/2022 (C. Lizárraga).
+Updated: 10/12/2022 (C. Lizárraga).
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
