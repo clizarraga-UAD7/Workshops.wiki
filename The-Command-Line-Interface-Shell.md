@@ -173,13 +173,14 @@ they are related with file type and permissions.
 
 To turn on/off the permission octal bits, use the [`chmod`](https://www.man7.org/linux/man-pages/man1/chmod.1.html) command. 
 
-Numeric octal bits :
-* 7 = 2^2 + 2^1 + 2^0 = 4 + 2 + 1 -> ('rwx')
-* 6 = 2^2 + 2^1 +   0 = 4 + 2 + 0 -> ('rw-')
-* 5 = 2^2 +   0 + 2^0 = 4 + 0 + 1 -> ('r-x')
-* 4 = 2^2 +   0 +   0 = 4 + 0 + 0 -> ('r--')
-* 0 =   0 +   0 +   0 = 0 + 0 + 0 -> ('---')
-
+Numeric octal bits (0-7):
+```
+7 = 2^2 + 2^1 + 2^0 = 4 + 2 + 1 -> ('rwx')
+6 = 2^2 + 2^1 +   0 = 4 + 2 + 0 -> ('rw-')
+5 = 2^2 +   0 + 2^0 = 4 + 0 + 1 -> ('r-x')
+4 = 2^2 +   0 +   0 = 4 + 0 + 0 -> ('r--')
+0 =   0 +   0 +   0 = 0 + 0 + 0 -> ('---')
+```
 Examples 
 
   1. Text files: `chmod 644 filename`, gives 'rw' permission to _owner_, 'r' permissions to the _group_ and _other_ ('-rw-r--r--')
