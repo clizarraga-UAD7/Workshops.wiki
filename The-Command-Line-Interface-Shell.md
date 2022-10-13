@@ -169,7 +169,7 @@ The UNIX/Linux Shell handles special symbols:
 | or `chmod 755 filename` | 
 
 <details>
-  <summary>:memo: **More on file permissions: Click to expand!**</summary>
+  <summary>:memo: More on file permissions: Click to expand!</summary>
   
 #### File permissions
 
