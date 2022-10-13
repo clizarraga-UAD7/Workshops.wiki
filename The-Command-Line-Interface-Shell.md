@@ -101,10 +101,10 @@ In the following table we present a minimum set of commands to get started.
 | :-:     |   :--         |
 | [`man command1`](https://www.man7.org/linux/man-pages/man1/man.1.html) | Show manual entry for `command1` |
 | `command1 --help` | Will show the syntax on how to use `command1` |
-| [`apropos`](https://www.man7.org/linux/man-pages/man1/apropos.1.html) | Search the manual pages and descriptions |
+| [`apropos keyword`](https://www.man7.org/linux/man-pages/man1/apropos.1.html) | Search the manual pages and descriptions that include `keyword` |
 | [`pwd`](https://www.man7.org/linux/man-pages/man1/pwd.1.html) | Present working directory |
 | [`cd`](https://www.man7.org/linux/man-pages/man1/cd.1p.html) | Change to directory |
-| `cd` or `cd ~` | Change to Home directory |
+| `cd` or `cd ~` | Change to _Home_ directory |
 | `cd ..` | Change to parent directory |
 | `cd -` | Change to previous visited directory | 
 | [`ls -al`](https://www.man7.org/linux/man-pages/man1/ls.1.html) | List all files in directory |
@@ -233,6 +233,8 @@ By default, the system will create directories with '755' permissions and regula
 ## Other utilities
 | Command | Description |
 | :-: | :-- |
+| [`df -h`](https://www.man7.org/linux/man-pages/man1/df.1.html) | Available system disk space, human readable | 
+| [`du -h`](https://www.man7.org/linux/man-pages/man1/du.1.html) | Approximate disk use of current directory, human readable | 
 | [`cal 10 2022`](https://www.man7.org/linux/man-pages/man1/cal.1.html) | Displays a calendar for October 2022 |
 | [`date`](https://www.man7.org/linux/man-pages/man1/date.1.html) | Displays system date and time | 
 | [`bc -il (ENTER)`](https://www.man7.org/linux/man-pages/man1/bc.1p.html) | Arbitrary precision calculator |
