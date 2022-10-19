@@ -1,4 +1,4 @@
-## A brief introduction to Docker
+## A brief introduction to Docker Containers
 
 :construction:
 
@@ -38,6 +38,14 @@ Docker objects are various entities used to assemble an application in Docker. O
 * A _Docker container_ is a standardized, encapsulated environment that runs applications, and is managed using the Docker API or CLI.
 * A _Docker image_ is a read-only template used to build containers used to store and ship applications.
 * A _Docker service_ allows containers to be scaled across multiple Docker daemons, resulting in what is known as a [Docker swarm](https://docs.docker.com/engine/swarm/), a set of cooperating daemons that communicate through the Docker API.
+
+An important distinction is between _base_ and _child_ images. 
+* A _base image_ is an images that has no parent image, usually are images with some OS version installed (ubuntu, busybox, debian, etc.)
+* A _child image_ is build on a base image with some extra functionality integrated.
+
+Then we can find _official_ and _user_ images. 
+* _Official images_ are maintained and supported by the staff at Docker. 
+* _User images_ are images build on _base images_ with extra functionalities, created and shared by general users. These images can be identified as `user/image-name`.  
 
 **Registries**: A [Docker registry](https://docs.docker.com/registry/) is a repository for Docker images. 
 
