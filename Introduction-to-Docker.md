@@ -18,6 +18,7 @@ In other words, Docker is a platform used to containerize your software. With it
 
 [Representation of Docker Architecture](https://docs.docker.com/get-started/overview/)
 
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/DockerContainerizedApplications.png" title="Docker Containerized Apps" width=480></p>
 
 The [Docker software as a service](https://hub.docker.com) consists of three components:
 
@@ -40,12 +41,12 @@ Docker objects are various entities used to assemble an application in Docker. O
 * A _Docker service_ allows containers to be scaled across multiple Docker daemons, resulting in what is known as a [Docker swarm](https://docs.docker.com/engine/swarm/), a set of cooperating daemons that communicate through the Docker API.
 
 An important distinction is between _base_ and _child_ images. 
-* A _base image_ is an images that has no parent image, usually are images with some OS version installed (ubuntu, busybox, debian, etc.)
+* A _base image_ is an images that has no parent image, usually are images with some OS version installed (`busybox`, `alpine`, `ubuntu`, `centos`, `amazonlinux`, `debian`, etc.)
 * A _child image_ is build on a base image with some extra functionality integrated.
 
 Then we can find _official_ and _user_ images. 
-* _Official images_ are maintained and supported by the staff at Docker. 
-* _User images_ are images build on _base images_ with extra functionalities, created and shared by general users. These images can be identified as `user/image-name`.  
+* [_Official images_](https://hub.docker.com/search?q=&image_filter=official&page=1) are maintained and supported by the staff at Docker. 
+* _User images_ are images build on _base images_ with extra functionalities, created and shared by general users. These images can be identified as `user/image-name`. You can find [_certified users_](https://hub.docker.com/search?q=&image_filter=store) and general users.  
 
 **Registries**: A [Docker registry](https://docs.docker.com/registry/) is a repository for Docker images. 
 
