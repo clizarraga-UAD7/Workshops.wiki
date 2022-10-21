@@ -397,6 +397,7 @@ https://localhost:80
 
 ### Basic References :whale:
 
+**Official Docs**
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * [Docker Hub - Container Images Library](https://hub.docker.com)
 * [Docker overview](https://docs.docker.com/get-started/overview/)
@@ -404,10 +405,16 @@ https://localhost:80
 * [Docker Documentation](https://docs.docker.com)
 * [Docker command line reference](https://docs.docker.com/engine/reference/commandline/cli/)
 * [Docker Community](https://www.docker.com/community/)
+
+**Supplementary**
+
+* [CyVerse: Container Camp 2021](https://cyverse-container-camp.readthedocs-hosted.com/en/latest/index.html).  
+* [CyVerse: Container Camp Spring 2022](https://cyverse-learning-materials.github.io/container-camp/).
+* [Docker for beginners](https://docker-curriculum.com/#introduction). [Prakhar Srivastav](https://prakhar.me/).
 * [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
 * [Awesome Docker](https://awesome-docker.netlify.app)
 * [Why use Docker Containers for Machine Learning Development](https://aws.amazon.com/blogs/opensource/why-use-docker-containers-for-machine-learning-development/). Shashank Prasanna, AWS.
-* [Container Camp 2021](https://cyverse-container-camp.readthedocs-hosted.com/en/latest/index.html). Workshop by Cyverse. 
+
 
 
 ***
