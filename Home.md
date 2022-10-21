@@ -39,6 +39,10 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
 
 ***
+** More resources**
+
+* [Data Learning Resources](https://www.sesync.org/resources/data-learning-resources-0). SESYNC, University of Maryland. 
+***
 
 [Visit our available Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki)
 
