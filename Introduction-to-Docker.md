@@ -408,8 +408,7 @@ https://localhost:80
 
 **Supplementary**
 
-* [CyVerse: Container Camp 2021](https://cyverse-container-camp.readthedocs-hosted.com/en/latest/index.html).  
-* [CyVerse: Container Camp Spring 2022](https://cyverse-learning-materials.github.io/container-camp/).
+* [CyVerse: Container Camp Spring 2022](https://cyverse-learning-materials.github.io/container-camp/docker/intro/).
 * [Docker for beginners](https://docker-curriculum.com/#introduction). [Prakhar Srivastav](https://prakhar.me/).
 * [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
 * [Awesome Docker](https://awesome-docker.netlify.app)
