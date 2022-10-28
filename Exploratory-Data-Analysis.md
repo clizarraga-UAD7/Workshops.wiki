@@ -32,6 +32,9 @@ Turkey also gives a criteria for defining outlier data. If _Q<sub>1_, and _Q<sub
 
 ***
 
+
+***
+
 We enlist some functions which are useful in a EDA. We will find some function previously used. 
 
 | Function | Description |
@@ -199,6 +202,7 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 ## General References
 
 * [Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) Wikipedia article.
+* [Exploratory Data Analysis](https://www.epa.gov/caddis-vol4/exploratory-data-analysis). Causal Analysis/Diagnosis Decision Information System (CADDIS), U.S. Environmental Protection Agency.
 * [Exploratory Data Analysis](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf). Engineering Statistics Handbook. NIST.gov.
 * [Pandas Cookbook](https://pandas.pydata.org/docs/user_guide/cookbook.html?highlight=scaling)
 * [Seaborn Visualization Library](https://seaborn.pydata.org/examples/index.html)
@@ -208,7 +212,7 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 ***
 
 Created: 01/30/2022 (C. Lizárraga); 
-Last update: 10/10/2022 (C. Lizárraga)
+Last update: 10/28/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
