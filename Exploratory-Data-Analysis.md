@@ -18,7 +18,7 @@
 
 ### What is Exploratory Data Analysis (EDA)?
 
-Exploratory Data Analysis is a Statistics approach of analyzing data sets in order to quickly summarize their main characteristics, and may be supported with simple data visualization like [box plots](https://en.wikipedia.org/wiki/Box_plot), [histograms](https://en.wikipedia.org/wiki/Histogram), or [scatter plots](https://en.wikipedia.org/wiki/Scatter_plot), among others. 
+Exploratory Data Analysis is a Statistics approach of analyzing data sets in order to quickly summarize their main characteristics, and may be supported with simple data visualization like [box plots](https://en.wikipedia.org/wiki/Box_plot), [histograms](https://en.wikipedia.org/wiki/Histogram),[scatter plots](https://en.wikipedia.org/wiki/Scatter_plot), [cummulative distribution functions](https://en.wikipedia.org/wiki/Cumulative_distribution_function), [quantile-quantile (Q-Q) plots](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot), among others. 
 
 [John W. Tukey](https://en.wikipedia.org/wiki/John_Tukey) wrote the book Exploratory Data Analysis in 1977, where he held that too much emphasis in statistics was placed on statistical hypothesis testing and more emphasis needed to be placed on using data to suggest hypotheses to test. Exploratory Data Analysis does not need any previous assumption on the statistical distribution of the underlying data.
 
@@ -32,6 +32,21 @@ Turkey also gives a criteria for defining outlier data. If _Q<sub>1_, and _Q<sub
 
 ***
 
+#### Common plots.
+
+**Histograms** summarize the distribution of the data, by placing observations into intervals (bins) and counting the number of observations in each interval.
+
+
+**Boxplots** are a box and whisker plot, which provides a compact summary of the distribution of a variable. A standard boxplot consists of:
+- a box defined by the 25th and 75th percentiles, 
+- a horizontal line or point on the box at the median, and 
+- vertical lines (whiskers) drawn from each hinge (quartile) to the extreme value.
+
+The **cumulative distribution function (CDF)** is a function F(X) that is the probability that the observations of a variable are not larger than a specified value.
+
+A **quantile-quantile (Q-Q) plot**, or probability plot, is a graphical means for comparing a variable to a particular, theoretical distribution or to compare it to the distribution of another variable. One common application of the Q-Q plot is to check whether a variable is normally distributed.
+
+**Scatterplots**  are graphical displays of matched data plotted with one variable on the horizontal axis and the other variable on the vertical axis. 
 
 ***
 
