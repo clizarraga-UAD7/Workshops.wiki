@@ -244,8 +244,9 @@ print(sns.get_dataset_names())
 * [Google Colab Tips](https://amitness.com/2020/06/google-colaboratory-tips/). [Amit Chaudhary](https://amitness.com/)
 * [VSCode on Google Colab](https://amitness.com/vscode-on-colab/). [Amit Chaudhary](https://amitness.com/) 
 
-**Extra:** [Nbtutor](https://github.com/lgpage/nbtutor). Visualize Python code execution (line-by-line) in Jupyter Notebooks. 
-
+**Extra:** 
+* [Nbtutor](https://github.com/lgpage/nbtutor). Visualize Python code execution (line-by-line) in Jupyter Notebooks. 
+* [Create a presentation from a Jupyter Notebook](https://mljar.com/blog/jupyter-notebook-presentation/). Aleksandra Płońska, Piotr Płoński.
 More on the [Data Science Learning Resources Wiki](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
