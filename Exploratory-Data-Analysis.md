@@ -32,7 +32,7 @@ Turkey also gives a criteria for defining outlier data. If _Q<sub>1_, and _Q<sub
 
 ***
 
-#### Common plots.
+### Common plots.
 
 **Histograms** summarize the distribution of the data, by placing observations into intervals (bins) and counting the number of observations in each interval.
 
@@ -49,6 +49,8 @@ A **quantile-quantile (Q-Q) plot**, or probability plot, is a graphical means fo
 **Scatterplots**  are graphical displays of matched data plotted with one variable on the horizontal axis and the other variable on the vertical axis. 
 
 ***
+
+## Data analysis with Pandas 
 
 We enlist some functions which are useful in a EDA. We will find some function previously used. 
 
@@ -72,7 +74,7 @@ We enlist some functions which are useful in a EDA. We will find some function p
 | [pd.Series.unique()](https://pandas.pydata.org/docs/reference/api/pandas.Series.unique.html?highlight=unique) | Returns unique values from the series |
 
 
-| Pandas Tools | Situations |
+| Additional Pandas Tools | Situations |
 | :-: | :-- |
 | [merge, join, concatenate and compare](https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html) |  Forms of combining different data frames |
 | [Working with missing data](https://pandas.pydata.org/pandas-docs/stable/user_guide/missing_data.html) | Posible available options when missing data | 
@@ -80,7 +82,7 @@ We enlist some functions which are useful in a EDA. We will find some function p
 
 ***
 
-## Sidetable Library for Pandas
+### Sidetable Library for Pandas
 
 There is another library we can use in doing Exploratory Data Analysis, this is the [Sidetable Library](https://github.com/chris1610/sidetable) written by Chris Moffitt. 
 
@@ -181,6 +183,8 @@ The [Seaborn Library](https://seaborn.pydata.org/examples/index.html) is based o
 
 There are [several types of graphics that we can produce with Seaborn](https://seaborn.pydata.org/api.html), we will only show a small set of them, that can be used in performing an Exploratory Data Analysis.
 
+### Seaborn standard plotting functions
+
 | Function | Description |
 | :-:      | :--         |
 | **Relational Plots** |     |
@@ -206,6 +210,40 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 | [sns.FacetGrid()](https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid) | Multi-plot grid for plotting conditional relationships |
 | [sns.pairplot()](https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot) | Plot pairwise relationships in a dataset |
 | [sns.joint.plot()](https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot) | Draw a plot of two variables with bivariate and univariate graphs |
+
+### Seaborn objects interface
+
+The `seaborn.objects` are a new interface for making Seaborn plots. It offers a more consistent and flexible API, comprising a collection of composable classes for transforming and plotting data.
+
+The objects interface should be imported with the following convention:
+```
+import seaborn.objects as so
+```
+The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#) the most important. You specify plots by instantiating a [Plot](https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#seaborn.objects.Plot) object and calling its methods.
+
+| Object | Description |
+| :-: |  :--        |
+| [so.Plot()](https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#)  | An interface for declaratively specifying statistical graphics. |
+| [so.Dot](https://seaborn.pydata.org/generated/seaborn.objects.Dot.html) | A mark suitable for dot plots or less-dense scatterplots.   |
+| [so.Dots()](https://seaborn.pydata.org/generated/seaborn.objects.Dots.html) | A dot mark defined by strokes to better handle overplotting. |
+| [so.Line()](https://seaborn.pydata.org/generated/seaborn.objects.Line.html) |  A mark connecting data points with sorting along the orientation axis. |
+| [so.Lines()](https://seaborn.pydata.org/generated/seaborn.objects.Lines.html) |  A faster but less-flexible mark for drawing many lines. |
+| [so.Path()](https://seaborn.pydata.org/generated/seaborn.objects.Path.html) |  A mark connecting data points in the order they appear. |
+| [so.Paths()](https://seaborn.pydata.org/generated/seaborn.objects.Paths.html) |  A faster but less-flexible mark for drawing many paths. |
+| [so.Dash()](https://seaborn.pydata.org/generated/seaborn.objects.Dash.html) |  A line mark drawn as an oriented segment for each datapoint. |
+| [so.Range()](https://seaborn.pydata.org/generated/seaborn.objects.Range.html) |  An oriented line mark drawn between min/max values. |
+| [so.Bar()](https://seaborn.pydata.org/generated/seaborn.objects.Bar.html) | A bar mark drawn between baseline and data values. |
+| [so.Bars()](https://seaborn.pydata.org/generated/seaborn.objects.Bars.html) |  A faster bar mark with defaults more suitable histograms. |
+| [so.Area()](https://seaborn.pydata.org/generated/seaborn.objects.Area.html) |  A fill mark drawn from a baseline to data values. |
+| [so.Band()]() |  https://seaborn.pydata.org/generated/seaborn.objects.Band.html |
+| [so.Text()](https://seaborn.pydata.org/generated/seaborn.objects.Text.html) | A textual mark to annotate or represent data values.  |
+| [so.Agg(_func='mean'_)](https://seaborn.pydata.org/generated/seaborn.objects.Agg.html) | Aggregate data along the value axis using given method.  |
+| [so.Est()](https://seaborn.pydata.org/generated/seaborn.objects.Est.html) | Calculate a point estimate and error bar interval.  |
+| [so.Count()](https://seaborn.pydata.org/generated/seaborn.objects.Count.html) |  Count distinct observations within groups. |
+| [so.Hist](https://seaborn.pydata.org/generated/seaborn.objects.Hist.html) |  Bin observations, count them, and optionally normalize or cumulate. |
+| [so.Perc(_k=5, method='linear'_)](https://seaborn.pydata.org/generated/seaborn.objects.Perc.html) | Replace observations with percentile values.  |
+| []() |   |
+| []() |   |
 
 
 ***
