@@ -235,15 +235,18 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 | [so.Bar()](https://seaborn.pydata.org/generated/seaborn.objects.Bar.html) | A bar mark drawn between baseline and data values. |
 | [so.Bars()](https://seaborn.pydata.org/generated/seaborn.objects.Bars.html) |  A faster bar mark with defaults more suitable histograms. |
 | [so.Area()](https://seaborn.pydata.org/generated/seaborn.objects.Area.html) |  A fill mark drawn from a baseline to data values. |
-| [so.Band()]() |  https://seaborn.pydata.org/generated/seaborn.objects.Band.html |
+| [so.Band()](https://seaborn.pydata.org/generated/seaborn.objects.Band.html) |   A fill mark representing an interval between values.|
 | [so.Text()](https://seaborn.pydata.org/generated/seaborn.objects.Text.html) | A textual mark to annotate or represent data values.  |
 | [so.Agg(_func='mean'_)](https://seaborn.pydata.org/generated/seaborn.objects.Agg.html) | Aggregate data along the value axis using given method.  |
 | [so.Est()](https://seaborn.pydata.org/generated/seaborn.objects.Est.html) | Calculate a point estimate and error bar interval.  |
 | [so.Count()](https://seaborn.pydata.org/generated/seaborn.objects.Count.html) |  Count distinct observations within groups. |
 | [so.Hist](https://seaborn.pydata.org/generated/seaborn.objects.Hist.html) |  Bin observations, count them, and optionally normalize or cumulate. |
 | [so.Perc(_k=5, method='linear'_)](https://seaborn.pydata.org/generated/seaborn.objects.Perc.html) | Replace observations with percentile values.  |
-| []() |   |
-| []() |   |
+| [so.PolyFit(_order=2, gridsize=100_)](https://seaborn.pydata.org/generated/seaborn.objects.PolyFit.html) |  Fit a polynomial of the given order and resample data onto predicted curve. |
+| [so.Dodge(_empty='keep', gap=0, by=None_)](https://seaborn.pydata.org/generated/seaborn.objects.Dodge.html) | Displacement and narrowing of overlapping marks along orientation axis.  |
+| [so.Norm(_func='max', where=None, by=None, percent=False_)](https://seaborn.pydata.org/generated/seaborn.objects.Norm.html) | Divisive scaling on the value axis after aggregating within groups.  |
+| [so.Stack()](https://seaborn.pydata.org/generated/seaborn.objects.Stack.html) | Displacement of overlapping bar or area marks along the value axis.  |
+
 
 
 ***
