@@ -250,8 +250,10 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 
 
 ***
+### Jupyter Notebook Examples
 
-**Open or download the** [**Exploratory Data Analysis Jupyter Notebook**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysisExample.ipynb). 
+* [Exploratory Data Analysis with Seaborn & Seaborn.objects](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysis-Seaborn.ipynb)
+* [Exploratory Data Analysis Jupyter Notebook (Pandas/Seaborn)](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysisExample.ipynb). 
 
 *** 
 
@@ -260,15 +262,18 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 * [Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) Wikipedia article.
 * [Exploratory Data Analysis](https://www.epa.gov/caddis-vol4/exploratory-data-analysis). Causal Analysis/Diagnosis Decision Information System (CADDIS), U.S. Environmental Protection Agency.
 * [Exploratory Data Analysis](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf). Engineering Statistics Handbook. NIST.gov.
+* [Introduction to Data Visualization](https://aeturrell.github.io/coding-for-economists/vis-intro.html#). Coding for Economists, Arthur Turrell. 
 * [Pandas Cookbook](https://pandas.pydata.org/docs/user_guide/cookbook.html?highlight=scaling)
-* [Seaborn Visualization Library](https://seaborn.pydata.org/examples/index.html)
+* [Seaborn Visualization Library Examples](https://seaborn.pydata.org/examples/index.html)
+* [Introduction to Seaborn Tutorial](https://seaborn.pydata.org/tutorial/introduction.html#)
+* [Seaborn.objects.Plot](https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#)
 * [Matplotlib Visualization Library](https://matplotlib.org/stable/gallery/index)
 
 
 ***
 
 Created: 01/30/2022 (C. Lizárraga); 
-Last update: 10/28/2022 (C. Lizárraga)
+Last update: 11/01/2022 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
