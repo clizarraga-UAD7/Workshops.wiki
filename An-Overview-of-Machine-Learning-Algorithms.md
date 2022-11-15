@@ -108,6 +108,7 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 - [Machine Learning Tutorial](https://techvidvan.com/tutorials/machine-learning-tutorial/). TechVidvan.
 - [Scikit-Learn Library](https://scikit-learn.org/stable/). 
 - [What is Scikit-Learn](https://databasecamp.de/en/python-coding/scikit-learns). DatabaseCamp.de.
+- [Introduction to Machine Learning](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning). 
 
 ***
 
