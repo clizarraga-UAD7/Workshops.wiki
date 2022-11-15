@@ -80,6 +80,7 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Ensemble_learning)
 
+## Classical Machine Learning
 
 Classical Machine Learning Methods can be classified into 3 major classes:
 
@@ -87,7 +88,7 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 
 - [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). In [unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html), the algorithms learn to detect regularity or patterns from untagged data.
     
--[Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data.
+- [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data.
 
 
 ## References
