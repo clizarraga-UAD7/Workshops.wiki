@@ -90,6 +90,10 @@ Classical Machine Learning Methods can be classified into 3 major classes:
     
 - [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data.
 
+***
+### Jupyter Notebook Examples
+
+[Download the Jupyter Notebook from Github](https://github.com/clizarraga-UAD7/Notebooks/blob/main/OverviewMLAlgorithms.ipynb)
 
 ## References
 
