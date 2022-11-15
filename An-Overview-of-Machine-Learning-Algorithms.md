@@ -4,6 +4,8 @@
 
 [Image credit: AI Lab Page](https://vinodsblog.com/2018/11/28/machine-learningml-introduction-to-basics/)
 
+***
+
 #### Learning Problems
 
 1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data (Ex. classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images).
@@ -80,6 +82,8 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Ensemble_learning)
 
+***
+
 ## Classical Machine Learning
 
 Classical Machine Learning Methods can be classified into 3 major classes:
@@ -91,9 +95,12 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 - [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data.
 
 ***
+
 ### Jupyter Notebook Examples
 
 [Download the Jupyter Notebook from Github](https://github.com/clizarraga-UAD7/Notebooks/blob/main/OverviewMLAlgorithms.ipynb)
+
+***
 
 ## References
 
