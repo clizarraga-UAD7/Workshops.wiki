@@ -8,7 +8,17 @@
 
 #### Learning Problems
 
-1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data (Ex. classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images).
+1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data.
+
+There are two main types of supervised learning problems: they are classification that involves predicting a class label and regression that involves predicting a numerical value.
+
+* Classification: Supervised learning problem that involves predicting a class label.
+* Regression: Supervised learning problem that involves predicting a numerical label.
+
+Both classification and regression problems may have one or more input variables and input variables may be any data type, such as numerical or categorical.
+
+
+Ex. classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
 
 <p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" height=300><br>
 
@@ -18,13 +28,30 @@
 
 [Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
-2. [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures in order to be able to classify the data into groups that have the same properties as far as possible. (Ex. when you want to divide customers into groups based on common characteristics. For example, order frequency or order amount can be used for this purpose. However, it is up to the model itself to decide which characteristics it uses).
+2. [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures in order to be able to classify the data into groups that have the same properties as far as possible. 
+
+There are many types of unsupervised learning, although there are two main problems that are often encountered by a practitioner: they are clustering that involves finding groups in the data and density estimation that involves summarizing the distribution of data.
+
+* Clustering: Unsupervised learning problem that involves finding groups in data.
+* Density Estimation: Unsupervised learning problem that involves summarizing the distribution of data.
+
+Clustering and density estimation may be performed to learn about the patterns in the data.
+
+Additional unsupervised methods may also be used, such as visualization that involves graphing or plotting data in different ways and projection methods that involves reducing the dimensionality of the data.
+
+* Visualization: Unsupervised learning problem that involves creating plots of data.
+* Projection: Unsupervised learning problem that involves creating lower-dimensional representations of data.
+
+
+Ex. when you want to divide customers into groups based on common characteristics. For example, order frequency or order amount can be used for this purpose. However, it is up to the model itself to decide which characteristics it uses.
 
 <p><img src="https://miro.medium.com/max/977/1*5f8VujKLQKhQZRafA2t9hw.png" height=300><br>
 
 [Image credit: Prerna Aditi - Medium](https://aditi22prerna.medium.com/unsupervised-learning-a24caf362e79)
 
 3.[Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). The main difference is that the model does not need much data to train. It learns structures by being rewarded for desired behaviors and punished for bad ones.
+
+The use of an environment means that there is no fixed training dataset, rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
 
 <p><img src="https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/08/Reinforcement-Learning-in-ML-TV.jpg" height= 300><br>
 
@@ -88,11 +115,50 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 Classical Machine Learning Methods can be classified into 3 major classes:
 
-- [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input.
+[Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input.
+
+Example problems are [classification](https://en.wikipedia.org/wiki/Statistical_classification) and [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis).
+
+The most widely used learning algorithms are:
+
+* [Support-vector machines](https://en.wikipedia.org/wiki/Support-vector_machine)
+* [Linear regression](https://en.wikipedia.org/wiki/Linear_regression)
+* [Logistic regression](https://en.wikipedia.org/wiki/Logistic_regression)
+* [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+* [Linear discriminant analysis](https://en.wikipedia.org/wiki/Linear_discriminant_analysis)
+* [Decision trees](https://en.wikipedia.org/wiki/Decision_tree_learning)
+* [K-nearest neighbor algorithm](https://en.wikipedia.org/wiki/K-nearest_neighbor_algorithm)
+* [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network) ([Multilayer perceptron](https://en.wikipedia.org/wiki/Multilayer_perceptron))
+* [Similarity learning](https://en.wikipedia.org/wiki/Similarity_learning)
+
 
 - [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). In [unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html), the algorithms learn to detect regularity or patterns from untagged data.
+
+Some of the most common algorithms used in unsupervised learning include: (1) Clustering, (2) Anomaly detection, (3) Approaches for learning latent variable models. Each approach uses several methods as follows:
+
+* [Clustering](https://en.wikipedia.org/wiki/Data_clustering) methods include: 
+[hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering),
+[k-means](https://en.wikipedia.org/wiki/K-means),
+[mixture models](https://en.wikipedia.org/wiki/Mixture_models), 
+[DBSCAN](https://en.wikipedia.org/wiki/DBSCAN), and 
+[OPTICS algorithm](https://en.wikipedia.org/wiki/OPTICS_algorithm)
+
+* [Anomaly detection](https://en.wikipedia.org/wiki/Anomaly_detection) methods include: 
+[Local Outlier Factor](https://en.wikipedia.org/wiki/Local_Outlier_Factor), and 
+[Isolation Forest](https://en.wikipedia.org/wiki/Isolation_Forest)
+
+* Approaches for learning [latent variable models](https://en.wikipedia.org/wiki/Latent_variable_model) such as 
+[Expectation–maximization algorithm](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) (EM),  [Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics)), and  [Blind signal separation](https://en.wikipedia.org/wiki/Blind_signal_separation) techniques ([Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis), [Independent component analysis](https://en.wikipedia.org/wiki/Independent_component_analysis), [Non-negative matrix factorization](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization), [Singular value decomposition](https://en.wikipedia.org/wiki/Singular_value_decomposition))
+
     
 - [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data.
+
+Examples of reinforcement learning algorithms:
+* [Monte Carlo](https://en.wikipedia.org/wiki/Monte_Carlo_method)
+* [Q-learning](https://en.wikipedia.org/wiki/Q-learning)
+* [SARSA](https://en.wikipedia.org/wiki/State%E2%80%93action%E2%80%93reward%E2%80%93state%E2%80%93action)
+* [Deep Q-learning](https://en.wikipedia.org/wiki/Q-learning#Deep_Q-learning)
+* [Deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning)
 
 ***
 
