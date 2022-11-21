@@ -314,7 +314,7 @@ Fitting supervised and unsupervised learning models onto data.
 
 * Supervised Learning
 
-Fit the model to the data
+[Fit the model](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html?highlight=fit#sklearn.linear_model.LinearRegression.fit) to the data
 
 ```
 lr.fit(X, y)
@@ -331,7 +331,7 @@ Fit the model to the data
  k_means.fit(X_train)
 ```
 
-Fit the data, then transform it
+[Fit the data, then transform it](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html?highlight=fit_transform#sklearn.decomposition.PCA.fit_transform)
 
 ```
 pca_model = pca.fit_transform(X_train)
