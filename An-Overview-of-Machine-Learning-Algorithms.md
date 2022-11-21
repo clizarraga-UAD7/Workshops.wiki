@@ -360,7 +360,7 @@ y_pred = lr.predict(X_test)
 y_pred = k_means.predict(X_test)
 `````
 
-* Estimate probability of a label](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html?highlight=predict_proba#sklearn.neighbors.KNeighborsClassifier.predict_proba)
+* [Estimate probability of a label](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html?highlight=predict_proba#sklearn.neighbors.KNeighborsClassifier.predict_proba)
 
 ```
 y_pred = knn.predict_proba(X_test)
