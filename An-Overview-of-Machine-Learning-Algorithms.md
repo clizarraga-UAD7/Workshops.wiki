@@ -173,6 +173,8 @@ Scikit-learn is a machine learning library for the Python. It features various [
 
 #### Steps in building a ML Model
 
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/MLProcess.png?raw=true">
+
 1. **Loading the data**
 
 Load the as a standard Pandas dataframe.
