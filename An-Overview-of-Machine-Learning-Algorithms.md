@@ -258,7 +258,7 @@ imp.fit_transform(X_train)
 
 Generate a new feature matrix consisting of all polynomial combinations of the features with degrees less than or equal to the specified degree.
 
-_Function:_ [klearn.preprocessing.PolynomialFeatures](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+_Function:_ [sklearn.preprocessing.PolynomialFeatures](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
 
 ````
 from sklearn.preprocessing import PolynomialFeatures
