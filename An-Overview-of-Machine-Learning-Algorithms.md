@@ -161,6 +161,322 @@ Examples of reinforcement learning algorithms:
 * [Deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning)
 
 ***
+### Using the Scikit-Learn to build ML models.
+
+Scikit-learn is a machine learning library for the Python. It features various [classification](https://en.wikipedia.org/wiki/Statistical_classification), [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis), [cluster analysis](https://en.wikipedia.org/wiki/Cluster_analysis), and efficient tools for [data mining](https://en.wikipedia.org/wiki/Data_mining) and [data analysis](https://en.wikipedia.org/wiki/Data_analysis). It’s built on [NumPy](https://en.wikipedia.org/wiki/NumPy), [SciPy](https://en.wikipedia.org/wiki/SciPy), and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
+
+#### Steps in building a ML Model
+
+1. **Loading the data**
+
+Load the as a standard Pandas dataframe.
+
+```
+import pandas as pd
+df = pd.read_csv(filename)
+```
+2. **Split data: Train & Test** 
+
+Split the dataset into training and test sets for both the X and y variables.
+
+```
+from sklearn.model_selection import train_test_split
+X_train,X_test,y_train,y_test = train_test_split(X, y, test_size=0.2, random_state = 0)
+```
+
+3. **Preprocessing the data**
+
+Getting the data ready before the model is fitted.
+
+* [Standarization](https://en.wikipedia.org/wiki/Standard_score)
+
+Standardize’s the features by removing the mean and scaling to unit variance.
+
+_Functions:_ [sklearn.preprocessing.StandardScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+
+```
+from sklearn.preprocessing import StandardScaler
+scaler = StandardScaler().fit(X_train)
+standarized_X = scaler.transform(X_train)
+standarized_X_test = scaler.transform(X_test)
+```
+* [Normalization](https://en.wikipedia.org/wiki/Normalization_(statistics))
+
+Each sample with at least one non-zero component is rescaled independently of other samples so that its norm equals one.
+
+_Functions:_ [sklearn.preprocessing.Normalizer](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Normalizer.html)
+
+```
+from sklearn.preprocessing import Normalizer
+scaler = Normalizer().fit(X_train)
+normalized_X = scaler.transform(X_train)
+normalized_X_test = scaler.transform(X_test)
+```
+* [Binarization](https://en.wikipedia.org/wiki/Binary_number)
+
+Binarize data (set feature values to 0 or 1) according to a threshold.
+
+_Functions:_ [sklearn.preprocessing.Binarizer](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Binarizer.html)
+
+```
+from sklearn.preprocessing import Binarizer
+binarizer = Binarizer(threshold = 0.0).fit(X)
+binary_X = binarizer.transform(X_test)
+```
+* [Encoding Categorical Features](https://en.wikipedia.org/wiki/Character_encoding)
+
+Encode’s target labels with values between 0 and n_classes-1.
+
+_Functions:_ [sklearn.preprocessing.LabelEncoder](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html)
+
+````
+from sklearn import preprocessing
+le = preprocessing.LabelEncoder()
+le.fit_transform(X_train)
+````
+
+* [Imputing Missing Values](https://en.wikipedia.org/wiki/Imputation_(statistics))
+
+Imputation transformer for completing missing values.
+
+_Functions:_ [sklearn.impute.SimpleImputer](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+
+````
+from sklearn.impute import SimpleImputer
+imp = SimpleImputer(missing_values = 0, strategy = 'mean')
+imp.fit_transform(X_train)
+````
+
+* [Generating Polynomial Features](https://en.wikipedia.org/wiki/Polynomial)
+
+Generate a new feature matrix consisting of all polynomial combinations of the features with degrees less than or equal to the specified degree.
+
+_Functions:_ [klearn.preprocessing.PolynomialFeatures](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+
+````
+from sklearn.preprocessing import PolynomialFeatures
+poly = PolynomialFeatures(5)
+poly.fit_transform(X)
+````
+
+4. **Create the model**
+
+Creation of various supervised and unsupervised learning models.
+
+##### Supervised Learning
+
+* [Linear Regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
+
+````
+from sklearn.linear_model import LinearRegression
+lr  = LinearRegression(normalize = True)
+````
+
+* [Linear Support Vector Machines Classifier (SVC)](https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html)
+
+````
+from sklearn.svm import SVC
+svc = SVC(kernel = 'linear')
+````
+* [Gaussian Naive Bayes](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html)
+
+````
+from sklearn.naive_bayes import GaussianNB
+gnb = GaussianNB()
+````
+
+* [k Nearest Neighbors Classifier (k-NN)](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
+
+`````
+from sklearn import neighbors
+knn = neighbors.KNeighborsClassifier(n_neighbors = 5)
+`````
+##### Unsupervised Learning
+
+* [Dimension Reduction: Principal Component Analysis (PCA)](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html)
+
+````
+from sklearn.decomposition import PCA
+pca = PCA(n_components = 0.95)
+
+````
+
+* [Cluster: K Means](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)
+
+````
+from sklearn.cluster import KMeans
+k_means = KMeans(n_clusters = 3, random_state = 0)
+````
+
+5. **Fit the model**
+
+Fitting supervised and unsupervised learning models onto data.
+
+* Supervised Learning
+
+Fit the model to the data
+
+```
+lr.fit(X, y)
+knn.fit(X_train,y_train)
+svc.fit(X_train,y_train)
+```
+
+
+* Unsupervised Learning
+
+Fit the model to the data
+
+```
+ k_means.fit(X_train)
+```
+
+Fit the data, then transform it
+
+```
+pca_model = pca.fit_transform(X_train)
+````
+
+
+
+6. **Making predictions**
+
+Predicting test sets using trained models.
+
+* [Predict labels](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html?highlight=predict#sklearn.linear_model.LinearRegression.predict)
+
+````
+#Supervised Estimators
+y_pred = lr.predict(X_test)
+
+#Unsupervised Estimators
+y_pred = k_means.predict(X_test)
+`````
+
+* Estimate probability of a label](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html?highlight=predict_proba#sklearn.neighbors.KNeighborsClassifier.predict_proba)
+
+```
+y_pred = knn.predict_proba(X_test)
+```
+
+7. **Evaluating model performance**
+
+Various regression and classification metrics that determine how well a model performed on a test set.
+
+###### Classification Metrics
+
+* [Accuracy Score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html)
+
+```
+knn.score(X_test,y_test)
+
+from sklearn.metrics import accuracy_score
+accuracy_score(y_test,y_pred)
+````
+
+* [Classification Report](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html)
+
+````
+from sklearn.metrics import classification_report
+print(classification_report(y_test,y_pred))
+`````
+
+* [Confusion Matrix](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html)
+
+```
+from sklearn .metrics import confusion_matrix
+print(confusion_matrix(y_test,y_pred))
+````
+
+###### Regression Metrics
+
+* [Mean Absolute Error](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html)
+
+```
+from sklearn.metrics import mean_absolute_error
+mean_absolute_error(y_test,y_pred)
+````
+
+* [Mean Squared Error](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)
+
+```
+from sklearn.metrics import mean_squared_error
+mean_squared_error(y_test,y_pred)
+````
+
+* [R² Score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)
+
+```
+from sklearn.metrics import r2_score
+r2_score(y_test, y_pred)
+````
+
+###### Clustering Metrics
+
+* [Adjusted Rand Index](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html)
+
+```
+from sklearn.metrics import adjusted_rand_score
+adjusted_rand_score(y_test,y_pred)
+````
+
+* [Homogeneity Score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.homogeneity_score.html)
+
+```
+from sklearn.metrics import homogeneity_score
+homogeneity_score(y_test,y_pred)
+````
+
+* [V-measure Score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.v_measure_score.html)
+
+```
+from sklearn.metrics import v_measure_score
+v_measure_score(y_test,y_pred)
+````
+
+###### Cross-Validation Score
+
+Evaluate a [score by cross-validation](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.cross_val_score.html)
+
+```
+from sklearn.model_selection import cross_val_score
+print(cross_val_score(knn, X_train, y_train, cv=4))
+````
+
+
+8. **Model tuning** 
+
+Finding correct parameter values that will maximize a model’s prediction accuracy.
+
+###### Grid Search
+
+A [Grid Search](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) is an exhaustive search over specified parameter values for an estimator. The example below attempts to find the right amount of clusters to specify for `knn` to maximize the model’s accuracy.
+
+```
+from sklearn.model_selection import GridSearchCV
+
+params = {'n_neighbors': np.arange(1,3), 'metric':['euclidean','cityblock']}
+
+grid = GridSearchCV(estimator = knn, param_grid = params)
+grid.fit(X_train, y_train)
+print(grid.best_score_)
+print(grid.best_estimator_.n_neighbors)
+````
+
+###### Randomized Parameter Optimization
+
+[Randomized search](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.RandomizedSearchCV.html) on hyperparameters. In contrast to Grid Search, not all parameter values are tried out, but rather a fixed number of parameter settings is sampled from the specified distributions. The number of parameter settings that are tried is given by `n_iter`.
+
+```
+from sklearn.model_selection import RandomizedSearchCV
+params = {'n_neighbors':range(1,5), 'weights':['uniform','distance']}
+rsearch = RandomizedSearchCV(estimator = knn, param_distributions = params, cv = 4, n_iter = 8, random_state = 5)
+rseach.fit(X_train, y_train)
+print(rsearch.best_score_)
+````
+
+
+***
 
 ### Jupyter Notebook Examples
 
