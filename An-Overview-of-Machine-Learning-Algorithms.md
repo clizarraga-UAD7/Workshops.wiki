@@ -185,6 +185,7 @@ df = pd.read_csv(filename)
 
 Split the dataset into training and test sets for both the X and y variables.
 
+_Function:_ [sklearn.model_selection.train_test_split](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html)
 ```
 from sklearn.model_selection import train_test_split
 X_train,X_test,y_train,y_test = train_test_split(X, y, test_size=0.2, random_state = 0)
@@ -198,7 +199,7 @@ Getting the data ready before the model is fitted.
 
 Standardize’s the features by removing the mean and scaling to unit variance.
 
-_Functions:_ [sklearn.preprocessing.StandardScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
+_Function:_ [sklearn.preprocessing.StandardScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
 
 ```
 from sklearn.preprocessing import StandardScaler
@@ -210,7 +211,7 @@ standarized_X_test = scaler.transform(X_test)
 
 Each sample with at least one non-zero component is rescaled independently of other samples so that its norm equals one.
 
-_Functions:_ [sklearn.preprocessing.Normalizer](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Normalizer.html)
+_Function:_ [sklearn.preprocessing.Normalizer](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Normalizer.html)
 
 ```
 from sklearn.preprocessing import Normalizer
@@ -222,7 +223,7 @@ normalized_X_test = scaler.transform(X_test)
 
 Binarize data (set feature values to 0 or 1) according to a threshold.
 
-_Functions:_ [sklearn.preprocessing.Binarizer](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Binarizer.html)
+_Function:_ [sklearn.preprocessing.Binarizer](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.Binarizer.html)
 
 ```
 from sklearn.preprocessing import Binarizer
@@ -233,7 +234,7 @@ binary_X = binarizer.transform(X_test)
 
 Encode’s target labels with values between 0 and n_classes-1.
 
-_Functions:_ [sklearn.preprocessing.LabelEncoder](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html)
+_Function:_ [sklearn.preprocessing.LabelEncoder](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html)
 
 ````
 from sklearn import preprocessing
@@ -245,7 +246,7 @@ le.fit_transform(X_train)
 
 Imputation transformer for completing missing values.
 
-_Functions:_ [sklearn.impute.SimpleImputer](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
+_Function:_ [sklearn.impute.SimpleImputer](https://scikit-learn.org/stable/modules/generated/sklearn.impute.SimpleImputer.html)
 
 ````
 from sklearn.impute import SimpleImputer
@@ -257,7 +258,7 @@ imp.fit_transform(X_train)
 
 Generate a new feature matrix consisting of all polynomial combinations of the features with degrees less than or equal to the specified degree.
 
-_Functions:_ [klearn.preprocessing.PolynomialFeatures](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
+_Function:_ [klearn.preprocessing.PolynomialFeatures](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html)
 
 ````
 from sklearn.preprocessing import PolynomialFeatures
@@ -500,8 +501,8 @@ print(rsearch.best_score_)
 
 ***
 
-Created: 11-14-2022<br>
-Last update: 11-15-2022
+Created: 11/14/2022<br>
+Last update: 11/25/2022
 
 Carlos Lizárraga
 
