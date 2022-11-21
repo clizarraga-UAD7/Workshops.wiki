@@ -1,8 +1,8 @@
 ## What is Machine Learning?
 
-<p><img src="https://i0.wp.com/vinodsblog.com/wp-content/uploads/2018/11/ML-1.png" height=400><br> 
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/JPM_MLAI.png" height=400><br> 
 
-[Image credit: AI Lab Page](https://vinodsblog.com/2018/11/28/machine-learningml-introduction-to-basics/)
+[Image credit: J.P.Morgan Macro QDS](https://www.cfasociety.org/cleveland/Lists/Events%20Calendar/Attachments/1045/BIG-Data_AI-JPMmay2017.pdf)
 
 ***
 
