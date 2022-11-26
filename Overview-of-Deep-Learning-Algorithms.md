@@ -28,7 +28,7 @@ $$
  \sum_{i=1}^{m}  w_{i} x_{i} + bias = w_{0} + w_{1} x_{1} + w_{2} x_{2} + \ldots + w_{m} x_{m}  
 $$
 
-The above equation for the prediction value $\hat{y}$ can be expressed as a dot product of a weight vector $\vec{w} \in R^{d}$ and a feature vector $\vec{x} \in R^{d}$ plus some bias or intercept $b$.
+The above equation for the prediction value $\hat{y}$ can be expressed as a dot product of a weight vector $\vec{w} \in R^{d}$ and a feature vector $\vec{x} \in R^{d}$ plus some bias or intercept $b$. Both $\vec{w}$ and $\vec{x}$ are elements of a real $d$-dimensional space.
 
 $$
 \hat{y} = \vec{w}^{T} \vec{x} + b
@@ -75,6 +75,22 @@ In summary:
   $\hat{y} = 2$, which is greater than zero.
 
 Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning that we will order pizza (I mean, who doesn't love pizza).  
+
+##### Loss function
+
+Loss functions quantify the distance between the real and predicted values of the target. The loss will usually be a non-negative number where smaller values are better and perfect predictions incur a loss of 0. For regression problems, the most common loss function is squared error.
+
+<p><img src="https://d2l.ai/_images/fit-linreg.svg">
+
+[Image Credit: d2l.ai](https://d2l.ai/chapter_linear-regression/linear-regression.html)
+
+When we measure the loss as a sum of squares of the differences, we may end up with large quatities, specially when there are some outlier data. To measure the quality of a model on the entire dataset of $n$ examples, we simply average (or equivalently, sum) the losses on the training set:
+
+$$
+
+L(\bar{w},b) = \frac{1}{n} \sum_{i=}^{n} l^{(i)} (\vec{w},b) = \frac{1}{n} \sum_{i=}^{n} \frac{1}{2} \left( \vec{w}^{T} \vec{x}^{(i)} + b - y^{(i)} \right)^{2}
+
+$$
 
 #### Multi-layer Neural Network
 
