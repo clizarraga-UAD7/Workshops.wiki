@@ -22,10 +22,16 @@ From Wikipedia:
 
 [Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
 
-At a basic level, a neural network is comprised of four main components: inputs, weights, a bias or threshold, and an output. Similar to [linear regression](https://en.wikipedia.org/wiki/Linear_regression), the algebraic formula would look something like this:
+At a basic level, a neural network is comprised of four main components: inputs, weights, a bias (or threshold or intercept), and an output. Similar to [linear regression](https://en.wikipedia.org/wiki/Linear_regression), the algebraic formula would look something like this:
 
 $$
-S = \sum_{i=1}^{m}  w_{i} x_{i} + bias = w_{0} + w_{1} x_{1} + w_{2} x_{2} + \ldots + w_{m} x_{m}
+ \sum_{i=1}^{m}  w_{i} x_{i} + bias = w_{0} + w_{1} x_{1} + w_{2} x_{2} + \ldots + w_{m} x_{m}  
+$$
+
+The above equation for the prediction value $\hat{y}$ can be expressed as a dot product of a weight vector $\vec{w} \in R^{d}$ and a feature vector $\vec{x} \in R^{d}$ plus some bias or intercept $b$.
+
+$$
+\hat{y} = \vec{w}^{T} \vec{x} + b
 $$
 
 **Example:** Whether or not you should order a pizza for dinner. This will be our predicted outcome, or $\hat{y}$. 
