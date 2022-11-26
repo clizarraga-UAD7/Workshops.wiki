@@ -38,6 +38,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 * [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 * [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
+* [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
 ***
 ## More online resources
@@ -48,7 +49,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 11/14/2022 (C. Lizarraga)
+Last update: 11/26/2022 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
