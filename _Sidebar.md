@@ -18,6 +18,7 @@
 1. [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 1. [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 1. [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
+1. [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
 ***
 
