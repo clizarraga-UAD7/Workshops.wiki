@@ -1,0 +1,98 @@
+## What is Deep Learning?
+
+<p><img src="https://miro.medium.com/max/1400/1*Jw65b47kTwPdC-9qhe5qfQ.jpeg" width=480> 
+
+[Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
+
+***
+
+From Wikipedia: 
+
+> Deep learning is part of a broader family of [machine learning](https://en.wikipedia.org/wiki/Machine_learning) methods based on [artificial neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network) with [representation learning](https://en.wikipedia.org/wiki/Representation_learning). Learning can be [supervised](https://en.wikipedia.org/wiki/Supervised_learning), [semi-supervised](https://en.wikipedia.org/wiki/Semi-supervised_learning) or [unsupervised](https://en.wikipedia.org/wiki/Unsupervised_learning).
+
+> Deep-learning architectures such as [deep neural networks](https://en.wikipedia.org/wiki/Deep_learning#Deep_neural_networks), [deep belief networks](https://en.wikipedia.org/wiki/Deep_belief_network), [deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning), [recurrent neural networks](https://en.wikipedia.org/wiki/Recurrent_neural_networks), [convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_networks) and [Transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) have been applied to fields including [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing), [machine translation](https://en.wikipedia.org/wiki/Machine_translation), [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics), [drug design](https://en.wikipedia.org/wiki/Drug_design), [medical image analysis](https://en.wikipedia.org/wiki/Medical_image_analysis), [climate science](https://en.wikipedia.org/wiki/Climatology), and [board game](https://en.wikipedia.org/wiki/Board_game) programs, where they have produced results comparable to and in some cases surpassing human expert performance.
+
+#### Single Layer Neural Network
+
+<p><img src="https://github.com/rasbt/python-machine-learning-book/blob/master/code/ch12/images/12_01.png" width=640> 
+
+At a basic level, a neural network is comprised of four main components: inputs, weights, a bias or threshold, and an output. Similar to [linear regression](https://en.wikipedia.org/wiki/Linear_regression), the algebraic formula would look something like this:
+
+$$
+S = \sum_{i=1}^{m}  w_{i} x_{i} + bias = w_{0} + w_{1} x_{1} + w_{2} x_{2} + \ldots + w_{m} x_{m}
+$$
+
+**Example:** Whether or not you should order a pizza for dinner. This will be our predicted outcome, or $\hat{y}$. 
+
+Let’s assume that there are three main factors that will influence your decision:
+
+* If you will save time by ordering out (Yes: 1; No: 0)
+* If you will lose weight by ordering a pizza (Yes: 1; No: 0)
+* If you will save money (Yes: 1; No: 0)
+
+Then, let’s assume the following, giving us the following inputs:
+
+* $x_1 = 1$, since you’re not making dinner
+* $x_2 = 0$, since we’re getting ALL the toppings
+* $x_3 = 1$, since we’re only getting 2 slices
+
+For simplicity purposes, our inputs will have a binary value of 0 or 1. This technically defines it as a perceptron as neural networks primarily leverage sigmoid neurons.
+
+Next need to assign some weights to determine importance. Larger weights make a single input’s contribution to the output more significant compared to other inputs.
+
+* $w_1 = 5$, since you value time
+* $w_2 = 3$, since you value staying in shape
+* $w_3 = 2$, since you've got money in the bank
+
+Finally, we’ll also assume a threshold value of 5, which would translate to a bias value of –5.
+
+Using the following activation function, we can now calculate the output (i.e., our decision to order pizza):
+
+$$ 
+{\rm output}: \ \ \ f(x) =  1 \ \  if \ \ S \ge 0 \ \ \  else \ \ \ f(x) = 0  \\
+$$
+
+In summary:
+
+  $\hat{y}$ (our predicted outcome) = Decide to order pizza or not
+
+  $\hat{y} = (5 * 1) + (3 * 0) + (2 * 1) - 5$
+
+  $\hat{y} = 5 + 0 + 2 – 5$
+
+  $\hat{y} = 2$, which is greater than zero.
+
+Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning that we will order pizza (I mean, who doesn't love pizza).  
+
+#### Multi-layer Neural Network
+
+<p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_02.png" width=640>
+
+Let's examplify with a neural network with L=3 layers.
+
+<p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_03.png" width=640>
+
+
+
+
+## References
+
+* [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
+* [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
+* [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
+
+
+***
+
+Created: 11/25/2022 
+
+Updated: 11/29/2022
+
+Carlos Lizárraga
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+University of Arizona. Data Science Institute, 2022.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
