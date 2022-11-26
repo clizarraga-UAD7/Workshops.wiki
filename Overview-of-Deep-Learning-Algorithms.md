@@ -12,9 +12,15 @@ From Wikipedia:
 
 > Deep-learning architectures such as [deep neural networks](https://en.wikipedia.org/wiki/Deep_learning#Deep_neural_networks), [deep belief networks](https://en.wikipedia.org/wiki/Deep_belief_network), [deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning), [recurrent neural networks](https://en.wikipedia.org/wiki/Recurrent_neural_networks), [convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_networks) and [Transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) have been applied to fields including [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing), [machine translation](https://en.wikipedia.org/wiki/Machine_translation), [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics), [drug design](https://en.wikipedia.org/wiki/Drug_design), [medical image analysis](https://en.wikipedia.org/wiki/Medical_image_analysis), [climate science](https://en.wikipedia.org/wiki/Climatology), and [board game](https://en.wikipedia.org/wiki/Board_game) programs, where they have produced results comparable to and in some cases surpassing human expert performance.
 
+<p><img src="https://greydanus.github.io/assets/what-is/bio_vs_dl.png" width=640>
+
+[Image credit: Sam Greydanus.](https://greydanus.github.io/2016/08/05/what-is/)
+
 #### Single Layer Neural Network
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book/blob/master/code/ch12/images/12_01.png" width=640> 
+
+[Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
 
 At a basic level, a neural network is comprised of four main components: inputs, weights, a bias or threshold, and an output. Similar to [linear regression](https://en.wikipedia.org/wiki/Linear_regression), the algebraic formula would look something like this:
 
@@ -68,19 +74,27 @@ Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_02.png" width=640>
 
-Let's examplify with a neural network with L=3 layers.
+[Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
+
+Let's exemplify with a neural network with L=3 layers.
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_03.png" width=640>
 
-
+[Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
 
 
 ## References
 
 * [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
+* [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
+* [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
 
+### Cheat Sheets
+
+* [CS-229 Machine Learning](https://stanford.edu/~shervine/teaching/cs-229/). Shervine Amidi, Stanford University; Afshine Amidi, MIT.
+* [CS-230 Deep Learning](https://stanford.edu/~shervine/teaching/cs-230/). Shervine Amidi, Stanford University; Afshine Amidi, MIT.
 
 ***
 
