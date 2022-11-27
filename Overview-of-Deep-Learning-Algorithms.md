@@ -16,7 +16,16 @@ From Wikipedia:
 
 [Image credit: Sam Greydanus.](https://greydanus.github.io/2016/08/05/what-is/)
 
-#### Single Layer Neural Network
+### What is the difference between Machine Learning and Deep Learning?.
+
+<p><img src="https://miro.medium.com/max/1400/1*WwcRvBluU8YXligP8Rhzvg.png" width=640>
+
+[Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
+
+The process of trainig a model in Deep Learning is directly inputing the data into the model. The model will learn and perform the classification. 
+
+
+### Single Layer Neural Network
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book/blob/master/code/ch12/images/12_01.png" width=640> 
 
@@ -33,6 +42,8 @@ The above equation for the prediction value $\hat{y}$ can be expressed as a dot 
 $$
 \hat{y} = \vec{w}^{T} \vec{x} + b
 $$
+
+***
 
 **Example:** Whether or not you should order a pizza for dinner. This will be our predicted outcome, or $\hat{y}$. 
 
@@ -74,9 +85,11 @@ In summary:
 
   $\hat{y} = 2$, which is greater than zero.
 
-Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning that we will order pizza (I mean, who doesn't love pizza).  
+Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning that we will order pizza.
 
-##### Loss function
+***
+ 
+#### Loss function
 
 Loss functions quantify the distance between the real and predicted values of the target. The loss will usually be a non-negative number where smaller values are better and perfect predictions incur a loss of 0. For regression problems, the most common loss function is squared error.
 
@@ -98,20 +111,36 @@ $$
 
 When training the model, we want to find the optimal parameters $(\vec{w}^{∗},b^{*})$ that minimize the total loss across all training examples.
 
+#### Stochastic Gradient Descent
 
+The key technique for optimizing nearly any deep learning model, consists of iteratively reducing the error by updating the parameters in the direction that incrementally lowers the loss function. This algorithm is called stochastic gradient descent.
 
+<p><img src="https://optimization.cbe.cornell.edu/images/thumb/f/f8/Visualization_of_stochastic_gradient_descent.png/800px-Visualization_of_stochastic_gradient_descent.png" width=480>
 
-#### Multi-layer Neural Network
+[Image Credit: Cornell's University Computational Optimization Textbook](https://optimization.cbe.cornell.edu/index.php?title=Main_Page)
+
+### Multi-layer Neural Network
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_02.png" width=640>
 
 [Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
+
+The simplest deep networks are called multilayer perceptrons, and they consist of multiple layers of neurons each fully connected to those in the layer below (from which they receive input) and those above (which they, in turn, influence).
 
 Let's exemplify with a neural network with L=3 layers.
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_03.png" width=640>
 
 [Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
+
+### From Linear to Nonlinear
+
+The model has $m=3+1$ input variables ($3$ variables with $n$ observations each), $\vec{X} \in R^{n \times 3}$, with weight vector $\vec{W}^{(1)} \in R^{3 \times 4} and bias $b^{(1)} \in R^{1 \times 4}
+
+$$
+ \vec{H} = \vec{X} \vec{W}^{(1)} + b^{(1)}
+$$
+
 
 
 ## References
