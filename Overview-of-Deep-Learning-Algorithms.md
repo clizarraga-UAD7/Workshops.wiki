@@ -132,10 +132,11 @@ Let's exemplify with a neural network with L=3 layers.
 
 [Image credit: Sebastian Raschka](https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/ch12.ipynb)
 
-### From Linear to Nonlinear
+### From Linear to Nonlinear Equations
 
-The above model with m=3 input variables (3 variables with $n$ observations each), 1 hidden layer with d=4 hidden units and t=3 output units. 
-if $\vec{X} \in R^{n \times m}$, with a weight vector $\vec{W}^{(1)} \in R^{m \times d}$ and bias $b^{(1)} \in R^{1 \times d}$, then the 3 layer neural network model equations can be written as
+The above model with m=3 input variables (3 variables with $n$ observations each), 1 hidden layer with d=4 hidden units and t=3 output units.
+ 
+If $\vec{X} \in R^{n \times m}$ represents the input variable, with a weight vector $\vec{W}^{(1)} \in R^{m \times d}$ and bias $b^{(1)} \in R^{1 \times d}$, then this 3 layer neural network model can be describes by the set of equations
 
 $$
 \begin{eqnarray}
@@ -144,8 +145,40 @@ $$
 \end{eqnarray}
 $$
 
-where $\vec{H} \in R^{n \times d}$ are the variables values in the hidden layer, and 
-$\vec{W}^{(2) \in R^{d \times t}$ with bias $b^{(2)} \in R^{1 \times t}. The prediction of the model is given by the output vector $\vec{O} \in R^{n \times t}.
+where $\vec{H} \in R^{n \times d}$ are the variables values in the hidden layer, with a corresponding weight vector  
+$\vec{W}^{(2)}\in R^{d \times t}$ and bias $b^{(2)} \in R^{1 \times t}$. 
+
+The prediction of the model is given by the output vector $\vec{O} \in R^{n \times t}$.
+
+### Activation Functions
+
+In order to realize the potential of multilayer architectures, we need one more key ingredient: a nonlinear activation function $σ$ to be applied to each hidden unit following the affine transformation. For instance, a popular choice is the ReLU (Rectified Linear Unit) activation function $σ(x) = max(0,x)$ operating on its arguments element-wise. The outputs of activation functions $σ(⋅)$  are called activations. In general, with activation functions in place, it is no longer possible to collapse our multilayer neural network into a linear model:
+
+$$
+\begin{eqnarray}
+\vec{H} & = & \sigma (\vec{X} \vec{W}^{(1)} + b^{(1)}) \\
+\vec{O} & = & \vec{H} \vec{W}^{(2)} + b^{(2)} \\
+\end{eqnarray}
+$$
+
+To build more general multilayer neural networks, we can continue stacking such hidden layers, e.g., 
+$\vec{H}^{(1)} = \sigma_1 (\vec{X} \vec{W}^{(1)} + b^{(1)})$ and $\vec{H}^{(2)} = \sigma_2 (\vec{H}^{(1)} \vec{W}^{(2)} + b^{(2)})$, one atop another, yielding ever more expressive models.
+
+There are several options for selecting activation functions:
+* _Rectified Linear Unit_ (ReLU): 
+$$
+ReLU(x) = \max(0,x)
+$$
+
+* The _sigmoid function_ transforms its inputs, for which values lie in the domain R, to outputs that lie on the interval (0, 1): 
+$$
+sigmoid = \frac{1}{1 + \exp(-x)}
+$$
+
+* Like the sigmoid function, the _tanh_ (hyperbolic tangent) function also squashes its inputs, transforming them into elements on the interval between -1 and 1:
+$$
+\tanh(x) = \frac{1 - \exp(-2x)}{1 + \exp(-2x)}
+$$
 
 ## References
 
