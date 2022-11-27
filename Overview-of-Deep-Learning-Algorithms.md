@@ -105,13 +105,14 @@ $$
 \begin{eqnarray}
 L(\vec{w},b) & = & \frac{1}{n} \sum_{i=1}^{n} l^{(i)} (\vec{w},b) \\
              & = & \frac{1}{n} \sum_{i=}^{n} \frac{1}{2} ( \vec{w}^{T} \vec{x}^{(i)} + b - y^{(i)} )^{2} \\
+\end{eqnarray}
 $$
 
 When training the model, we want to find the optimal parameters $(\vec{w}^{∗},b^{*})$ that minimize the total loss across all training examples.
 
 #### Stochastic Gradient Descent
 
-The key technique for optimizing nearly any deep learning model, consists of iteratively reducing the error by updating the parameters in the direction that incrementally lowers the loss function. This algorithm is called stochastic gradient descent.
+The key technique for optimizing nearly any deep learning model consists of iteratively reducing the error by updating the parameters in a direction that incrementally lowers the loss function. This algorithm is called stochastic gradient descent.
 
 <p><img src="https://optimization.cbe.cornell.edu/images/thumb/f/f8/Visualization_of_stochastic_gradient_descent.png/800px-Visualization_of_stochastic_gradient_descent.png" width=480>
 
