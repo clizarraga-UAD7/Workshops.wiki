@@ -87,14 +87,20 @@ Loss functions quantify the distance between the real and predicted values of th
 When we measure the loss as a sum of squares of the differences, we may end up with large quantities, especially when there are some outlier data. To measure the quality of a model on the entire dataset of $n$ examples, we simply average (or equivalently, sum) the losses on the training set:
 
 $$
-L(\bar{w},b) = \frac{1}{n} \sum_{i=1}^{n} l^{(i)} (\vec{w},b) 
+L(\vec{w},b) = \frac{1}{n} \sum_{i=1}^{n} l^{(i)} (\vec{w},b) 
 $$
 
 or 
 
 $$
-L(\bar{w},b) = \frac{1}{n} \sum_{i=}^{n} \frac{1}{2} ( \vec{w}^{T} \vec{x}^{(i)} + b - y^{(i)} )^{2}
+L(\vec{w},b) = \frac{1}{n} \sum_{i=}^{n} \frac{1}{2} ( \vec{w}^{T} \vec{x}^{(i)} + b - y^{(i)} )^{2}
 $$
+
+When training the model, we want to find the optimal parameters $(\vec{w}^{∗},b^{*})$ that minimize the total loss across all training examples.
+
+
+
+
 #### Multi-layer Neural Network
 
 <p><img src="https://github.com/rasbt/python-machine-learning-book-3rd-edition/blob/master/ch12/images/12_02.png" width=640>
@@ -113,6 +119,7 @@ Let's exemplify with a neural network with L=3 layers.
 * [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
 * [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
+* [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and ALexander J. Smola.
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
 * [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
 
