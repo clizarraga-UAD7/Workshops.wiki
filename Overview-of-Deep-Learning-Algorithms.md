@@ -135,10 +135,14 @@ Let's exemplify with a neural network with L=3 layers.
 
 ### From Linear to Nonlinear
 
-The model has $m=3+1$ input variables ($3$ variables with $n$ observations each), $\vec{X} \in R^{n \times 3}$, with weight vector $\vec{W}^{(1)} \in R^{3 \times 4} and bias $b^{(1)} \in R^{1 \times 4}
+The above model has $m=3+1$ input variables (3 variables with $n$ observations each, plus bias), 
+$\vec{X} \in R^{n \times 3}$, with weight vector $\vec{W}^{(1)} \in R^{3 \times 4}$ and bias $b^{(1)} \in R^{1 \times 4}$
 
 $$
- \vec{H} = \vec{X} \vec{W}^{(1)} + b^{(1)}
+\begin{eqnarray}
+\vec{H} & = & \vec{X} \vec{W}^{(1)} + b^{(1)} \\
+\vec{O} & = & \vec{H} \vec{W}^{(2)} + b^{(2)} \\
+\end{eqnarray}
 $$
 
 
@@ -148,7 +152,7 @@ $$
 * [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
 * [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
-* [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and ALexander J. Smola.
+* [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and Alexander J. Smola.
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
 * [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
 
