@@ -79,11 +79,13 @@ In summary:
 
   $\hat{y}$ (our predicted outcome) = Decide to order pizza or not
 
-  $\hat{y} = (5 * 1) + (3 * 0) + (2 * 1) - 5$
-
-  $\hat{y} = 5 + 0 + 2 – 5$
-
-  $\hat{y} = 2$, which is greater than zero.
+$$
+\begin{eqnarray}
+ \hat{y} & = & (5 * 1) + (3 * 0) + (2 * 1) - 5 \\
+         & = & 5 + 0 + 2 – 5 \\
+         & = & 2, which is greater than zero. \\
+\end{eqnarray}
+$$
 
 Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning that we will order pizza.
 
@@ -100,13 +102,9 @@ Loss functions quantify the distance between the real and predicted values of th
 When we measure the loss as a sum of squares of the differences, we may end up with large quantities, especially when there are some outlier data. To measure the quality of a model on the entire dataset of $n$ examples, we simply average (or equivalently, sum) the losses on the training set:
 
 $$
-L(\vec{w},b) = \frac{1}{n} \sum_{i=1}^{n} l^{(i)} (\vec{w},b) 
-$$
-
-or 
-
-$$
-L(\vec{w},b) = \frac{1}{n} \sum_{i=}^{n} \frac{1}{2} ( \vec{w}^{T} \vec{x}^{(i)} + b - y^{(i)} )^{2}
+\begin{eqnarray}
+L(\vec{w},b) & = & \frac{1}{n} \sum_{i=1}^{n} l^{(i)} (\vec{w},b) \\
+             & = & \frac{1}{n} \sum_{i=}^{n} \frac{1}{2} ( \vec{w}^{T} \vec{x}^{(i)} + b - y^{(i)} )^{2} \\
 $$
 
 When training the model, we want to find the optimal parameters $(\vec{w}^{∗},b^{*})$ that minimize the total loss across all training examples.
