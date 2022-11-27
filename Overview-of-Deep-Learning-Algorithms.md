@@ -114,6 +114,8 @@ When training the model, we want to find the optimal parameters $(\vec{w}^{∗},
 
 The key technique for optimizing nearly any deep learning model consists of iteratively reducing the error by updating the parameters in a direction that incrementally lowers the loss function. This algorithm is called stochastic gradient descent.
 
+<p><img src="https://optimization.cbe.cornell.edu/images/thumb/6/69/Gradient_Descent_Visualization.png/800px-Gradient_Descent_Visualization.png" width=480>
+
 <p><img src="https://optimization.cbe.cornell.edu/images/thumb/f/f8/Visualization_of_stochastic_gradient_descent.png/800px-Visualization_of_stochastic_gradient_descent.png" width=480>
 
 [Image Credit: Cornell's University Computational Optimization Textbook](https://optimization.cbe.cornell.edu/index.php?title=Main_Page)
@@ -164,12 +166,19 @@ $$
 To build more general multilayer neural networks, we can continue stacking such hidden layers, e.g.,  $\vec{H}^{(1)} = \sigma_1 (\vec{X} \vec{W}^{(1)} + b^{(1)})$ and 
 $\vec{H}^{(2)} = \sigma_2 (\vec{H}^{(1)} \vec{W}^{(2)} + b^{(2)})$, one atop another, yielding ever more expressive models.
 
+There is no definitive guide for which activation function works best on specific problems. It’s a trial and error process where one should try different set of functions and see which one works best on the problem at hand.
+
 There are several options for selecting activation functions:
+
 * _Rectified Linear Unit_ (ReLU): 
 
 $$
 ReLU(x) = \max(0,x)
 $$
+
+<p><img src="https://d2l.ai/_images/output_mlp_76f463_15_0.svg" width=480>
+
+[Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
 
 * The _sigmoid function_ transforms its inputs, for which values lie in the domain R, to outputs that lie on the interval (0, 1):
  
@@ -177,11 +186,40 @@ $$
 sigmoid = \frac{1}{1 + \exp(-x)}
 $$
 
+<p><img src="https://d2l.ai/_images/output_mlp_76f463_39_0.svg" width=480>
+
+[Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
+
 * Like the sigmoid function, the _tanh_ (hyperbolic tangent) function also squashes its inputs, transforming them into elements on the interval between -1 and 1:
 
 $$
 \tanh(x) = \frac{1 - \exp(-2x)}{1 + \exp(-2x)}
 $$
+
+<p><img src="https://d2l.ai/_images/output_mlp_76f463_63_0.svg" width=480>
+
+[Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
+
+### Forward propagation
+
+The input $\vec{X}$ provides the initial information that then propagates to the hidden units at each layer and finally produce the output $\hat{y}$. 
+
+The architecture of the network entails determining its depth, width, and activation functions used on each layer. _Depth_ is the number of hidden layers. _Width_ is the number of units (nodes) on each hidden layer since we don’t control neither input layer nor output layer dimensions.
+
+ Research has proven that deeper networks outperform networks with more hidden units. Therefore, it’s always better and won’t hurt to train a deeper network.
+
+If we have a multi-layer neural network, we can picture forward propagation (passing the input signal through a network while multiplying it by the respective weights to compute an output) as follows:
+
+<p><img src="https://sebastianraschka.com/images/faq/visual-backpropagation/forward-propagation.png" width=480>
+
+And in backpropagation, we “simply” backpropagate the error (the “cost” that we compute by comparing the calculated output and the known, correct target output, which we then use to update the model parameters):
+
+<p><img src="https://sebastianraschka.com/images/faq/visual-backpropagation/backpropagation.png" width=480>
+
+[Images credit: Sebastian Raschka](https://sebastianraschka.com/faq/docs/visual-backpropagation.html)
+
+
+
 
 ## References
 
