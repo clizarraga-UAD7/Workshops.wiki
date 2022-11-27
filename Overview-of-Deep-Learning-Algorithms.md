@@ -34,7 +34,7 @@ The process of trainig a model in Deep Learning is directly inputing the data in
 At a basic level, a neural network is comprised of four main components: inputs, weights, a bias (or threshold or intercept), and an output. Similar to [linear regression](https://en.wikipedia.org/wiki/Linear_regression), the algebraic formula would look something like this:
 
 $$
- \sum_{i=1}^{m}  w_{i} x_{i} + bias = w_{0} + w_{1} x_{1} + w_{2} x_{2} + \ldots + w_{m} x_{m}  
+ \hat{y} = \sum_{i=1}^{m}  w_{i} x_{i} + bias = w_{0} + w_{1} x_{1} + w_{2} x_{2} + \ldots + w_{m} x_{m}  
 $$
 
 The above equation for the prediction value $\hat{y}$ can be expressed as a dot product of a weight vector $\vec{w} \in R^{d}$ and a feature vector $\vec{x} \in R^{d}$ plus some bias or intercept $b$. Both $\vec{w}$ and $\vec{x}$ are elements of a real $d$-dimensional space.
@@ -72,7 +72,7 @@ Finally, we’ll also assume a threshold value of 5, which would translate to a 
 Using the following activation function, we can now calculate the output (i.e., our decision to order pizza):
 
 $$ 
-{\rm output}: \ \ \ f(x) =  1 \ \  if \ \ S \ge 0 \ \ \  else \ \ \ f(x) = 0  \\
+{\rm output}: \ \ \ f(x) =  1 \ \  if \ \ \hat{y} \ge 0 \ \ \  else \ \ \ f(x) = 0  \\
 $$
 
 In summary:
@@ -83,7 +83,7 @@ $$
 \begin{eqnarray}
  \hat{y} & = & (5 * 1) + (3 * 0) + (2 * 1) - 5 \\
          & = & 5 + 0 + 2 – 5 \\
-         & = & 2, which is greater than zero. \\
+         & = & 2 \\
 \end{eqnarray}
 $$
 
@@ -133,8 +133,8 @@ Let's exemplify with a neural network with L=3 layers.
 
 ### From Linear to Nonlinear
 
-The above model has $m=3+1$ input variables (3 variables with $n$ observations each, plus bias), 
-$\vec{X} \in R^{n \times 3}$, with weight vector $\vec{W}^{(1)} \in R^{3 \times 4}$ and bias $b^{(1)} \in R^{1 \times 4}$
+The above model with m=3 input variables (3 variables with $n$ observations each), 1 hidden layer with d=4 hidden units and t=3 output units. 
+if $\vec{X} \in R^{n \times m}$, with a weight vector $\vec{W}^{(1)} \in R^{m \times d}$ and bias $b^{(1)} \in R^{1 \times d}$, then the 3 layer neural network model equations can be written as
 
 $$
 \begin{eqnarray}
@@ -143,7 +143,8 @@ $$
 \end{eqnarray}
 $$
 
-
+where $\vec{H} \in R^{n \times d}$ are the variables values in the hidden layer, and 
+$\vec{W}^{(2) \in R^{d \times t}$ with bias $b^{(2)} \in R^{1 \times t}. The prediction of the model is given by the output vector $\vec{O} \in R^{n \times t}.
 
 ## References
 
