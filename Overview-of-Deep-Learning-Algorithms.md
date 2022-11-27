@@ -16,13 +16,13 @@ From Wikipedia:
 
 [Image credit: Sam Greydanus.](https://greydanus.github.io/2016/08/05/what-is/)
 
-### What is the difference between Machine Learning and Deep Learning?.
+### What is the difference between Machine Learning and Deep Learning?
 
 <p><img src="https://miro.medium.com/max/1400/1*WwcRvBluU8YXligP8Rhzvg.png" width=640>
 
 [Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
 
-The process of trainig a model in Deep Learning is directly inputing the data into the model. The model will learn and perform the classification. 
+The process of training a model in Deep Learning is directly inputting the data into the model. The model will learn and perform the classification. 
 
 
 ### Single Layer Neural Network
@@ -136,7 +136,7 @@ Let's exemplify with a neural network with L=3 layers.
 
 ### From Linear to Nonlinear Equations
 
-The above model with m=3 input variables (3 variables with $n$ observations each), 1 hidden layer with d=4 hidden units and t=3 output units.
+The above model with m=3 input variables (3 variables with $n$ observations each), 1 hidden layer with d=4 hidden units, and t=3 output units.
  
 If $\vec{X} \in R^{n \times m}$ represents the input variable, with a weight vector $\vec{W}^{(1)} \in R^{m \times d}$ and bias $b^{(1)} \in R^{1 \times d}$, then this 3 layers neural network model can be described by the set of equations
 
@@ -166,7 +166,7 @@ $$
 To build more general multilayer neural networks, we can continue stacking such hidden layers, e.g.,  $\vec{H}^{(1)} = \sigma_1 (\vec{X} \vec{W}^{(1)} + b^{(1)})$ and 
 $\vec{H}^{(2)} = \sigma_2 (\vec{H}^{(1)} \vec{W}^{(2)} + b^{(2)})$, one atop another, yielding ever more expressive models.
 
-There is no definitive guide for which activation function works best on specific problems. It’s a trial and error process where one should try different set of functions and see which one works best on the problem at hand.
+There is no definitive guide for which activation function works best on specific problems. It’s a trial and error process where one should try a different set of functions and see which one works best on the problem at hand.
 
 There are several options for selecting activation functions:
 
@@ -200,11 +200,11 @@ $$
 
 [Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
 
-### Forward propagation
+### Forward & Backward propagation
 
-The input $\vec{X}$ provides the initial information that then propagates to the hidden units at each layer and finally produce the output $\hat{y}$. 
+The input $\vec{X}$ provides the initial information that then propagates to the hidden units at each layer and finally produces the output $\hat{y}$. 
 
-The architecture of the network entails determining its depth, width, and activation functions used on each layer. _Depth_ is the number of hidden layers. _Width_ is the number of units (nodes) on each hidden layer since we don’t control neither input layer nor output layer dimensions.
+The architecture of the network entails determining its depth, width, and activation functions used on each layer. _Depth_ is the number of hidden layers. _Width_ is the number of units (nodes) on each hidden layer since we don’t control either the input layer or output layer dimensions.
 
  Research has proven that deeper networks outperform networks with more hidden units. Therefore, it’s always better and won’t hurt to train a deeper network.
 
@@ -246,6 +246,6 @@ Carlos Lizárraga
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-University of Arizona. Data Science Institute, 2022.
+The University of Arizona. Data Science Institute, 2022.
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
