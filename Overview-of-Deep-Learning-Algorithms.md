@@ -43,7 +43,9 @@ $$
 \hat{y} = \vec{w}^{T} \vec{x} + b
 $$
 
-***
+
+<details><summary>Example</summary>
+<p>
 
 **Example:** Whether or not you should order a pizza for dinner. This will be our predicted outcome, or $\hat{y}$. 
 
@@ -89,7 +91,9 @@ $$
 
 Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning that we will order pizza.
 
-***
+</p>
+</details>
+
  
 #### Loss function
 
@@ -212,7 +216,7 @@ If we have a multi-layer neural network, we can picture forward propagation (pas
 
 <p><img src="https://sebastianraschka.com/images/faq/visual-backpropagation/forward-propagation.png" width=480>
 
-And in backpropagation, we “simply” backpropagate the error (the “cost” that we compute by comparing the calculated output and the known, correct target output, which we then use to update the model parameters):
+And in [backpropagation](https://en.wikipedia.org/wiki/Backpropagation), we “simply” backpropagate the error (the “cost” that we compute by comparing the calculated output and the known, correct target output, which we then use to update the model parameters):
 
 <p><img src="https://sebastianraschka.com/images/faq/visual-backpropagation/backpropagation.png" width=480>
 
@@ -231,7 +235,7 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ff.png" height=200>
 
-A [feedforward neural network](https://deepai.org/machine-learning-glossary-and-terms/feed-forward-neural-network) is an artificial neural network wherein connections between the nodes do not form a cycle. As such, it is different from its descendant: recurrent neural networks. The feedforward neural network was the first and simplest type of artificial neural network devised.
+A [feedforward neural network](https://en.wikipedia.org/wiki/Feedforward_neural_network) is an artificial neural network wherein connections between the nodes do not form a cycle. As such, it is different from its descendant: recurrent neural networks. The feedforward neural network was the first and simplest type of artificial neural network devised.
 
 </p>
 </details>
@@ -244,7 +248,7 @@ A [feedforward neural network](https://deepai.org/machine-learning-glossary-and-
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rbf.png" height=200>
 
-The popular type of feed-forward network is the [radial basis function (RBF) network](https://deepai.org/machine-learning-glossary-and-terms/radial-basis-function-network). It has two layers, not counting the input layer, and contrasts from a multilayer perceptron in the method that the hidden units implement computations.
+In the field of mathematical modeling, a [radial basis function network](https://en.wikipedia.org/wiki/Radial_basis_function_network) is an artificial neural network that uses radial basis functions as activation functions. The output of the network is a linear combination of radial basis functions of the inputs and neuron parameters.
 
 </p>
 </details>
@@ -256,7 +260,7 @@ The popular type of feed-forward network is the [radial basis function (RBF) net
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rnn.png" height=200>
 
-A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neural-network) is a class of artificial neural networks where connections between nodes can create a cycle, allowing output from some nodes to affect subsequent input to the same nodes. This allows it to exhibit temporal dynamic behavior.
+A [recurrent neural network](https://en.wikipedia.org/wiki/Recurrent_neural_network) is a class of artificial neural networks where connections between nodes can create a cycle, allowing output from some nodes to affect subsequent input to the same nodes. This allows it to exhibit temporal dynamic behavior.
 
 </p>
 </details>
@@ -269,8 +273,7 @@ A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neu
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lstm.png" height=200>
 
-[Long short-term memory](https://developer.nvidia.com/discover/lstm) is an artificial neural network used in the fields of artificial intelligence and deep learning. Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network can process not only single data points but also entire sequences of data.
-
+[Long short-term memory](https://en.wikipedia.org/wiki/Long_short-term_memory) is an artificial neural network used in the fields of artificial intelligence and deep learning. Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network can process not only single data points but also entire sequences of data.
 
 </p>
 </details>
@@ -283,7 +286,7 @@ A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neu
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gru.png"  height=200>
 
-A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-terms/gated-recurrent-unit) is a gating mechanism in recurrent neural networks (RNN) similar to a long short-term memory (LSTM) unit but without an output gate. GRUs try to solve the vanishing gradient problem that can come with standard recurrent neural networks.
+[Gated recurrent units](https://en.wikipedia.org/wiki/Gated_recurrent_unit) are a gating mechanism in recurrent neural networks, introduced in 2014 by Kyunghyun Cho et al. The GRU is like a long short-term memory with a forget gate, but has fewer parameters than LSTM, as it lacks an output gate.
 
 </p>
 </details>
@@ -296,7 +299,7 @@ A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-
 
 <p><img src="https://images.deepai.org/glossary-terms/8d1e2044880e4017babab4f023ba26ec/bidirectionalrnn.png" height=200>
 
-[Bidirectional recurrent neural networks](https://deepai.org/machine-learning-glossary-and-terms/bidirectional-recurrent-neural-networks) connect two hidden layers of opposite directions to the same output. With this form of generative deep learning, the output layer can get information from past and future states simultaneously.
+[Bidirectional recurrent neural networks](https://en.wikipedia.org/wiki/Bidirectional_recurrent_neural_networks) connect two hidden layers of opposite directions to the same output. With this form of generative deep learning, the output layer can get information from past and future states simultaneously.
 
 </p>
 </details>
@@ -308,7 +311,7 @@ A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ae.png"  height=200>
 
-An [autoencoder](https://deepai.org/machine-learning-glossary-and-terms/autoencoder) is a type of artificial neural network used to learn efficient codings of unlabeled data. The encoding is validated and refined by attempting to regenerate the input from the encoding. The autoencoder learns a representation for a set of data, typically for dimensionality reduction, by training the network to ignore insignificant data.
+An [autoencoder](https://en.wikipedia.org/wiki/Autoencoder) is a type of artificial neural network used to learn efficient codings of unlabeled data. The encoding is validated and refined by attempting to regenerate the input from the encoding. The autoencoder learns a representation for a set of data, typically for dimensionality reduction, by training the network to ignore insignificant data.
 
 </p>
 </details>
@@ -332,7 +335,7 @@ In machine learning, a [variational autoencoder](https://en.wikipedia.org/wiki/V
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dae.png"  height=200>
 
-The [Denoising Autoencoder (DAE)](https://www.techopedia.com/definition/33286/denoising-autoencoder-dae)  approach is based on the addition of noise to the input image to corrupt the data and to mask some of the values, which is followed by image reconstruction.
+The [Denoising Autoencoder (DAE)(https://en.wikipedia.org/wiki/Autoencoder#Regularized_autoencoders)  approach is based on the addition of noise to the input image to corrupt the data and to mask some of the values, which is followed by image reconstruction.
 
 </p>
 </details>
@@ -344,7 +347,7 @@ The [Denoising Autoencoder (DAE)](https://www.techopedia.com/definition/33286/de
 
 <p><img src = "https://www.asimovinstitute.org/wp-content/uploads/2016/09/sae.png"  height=200>
 
-A [sparse autoencoder](https://www.techopedia.com/definition/33287/sparse-autoencoder-sae) is one of a range of types of autoencoder artificial neural networks that work on the principle of unsupervised machine learning. Autoencoders are a type of deep network that can be used for dimensionality reduction – and to reconstruct a model through backpropagation.
+A [sparse autoencoder](https://en.wikipedia.org/wiki/Autoencoder#Regularized_autoencoders) is one of a range of types of autoencoder artificial neural networks that work on the principle of unsupervised machine learning. Autoencoders are a type of deep network that can be used for dimensionality reduction – and to reconstruct a model through backpropagation.
 
 </p>
 </details>
@@ -416,7 +419,7 @@ In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png"  height=200>
 
-In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNN's are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
+In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNNs are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
 
 </p>
 </details>
