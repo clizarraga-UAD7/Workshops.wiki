@@ -223,6 +223,8 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 
 <p><img src="https://pic1.zhimg.com/v2-4894a8aaa7c56fd11c0cca6355943b33_b.jpg" width=640>
 
+[Image credit: zhuanlan.Zhihu.com](https://zhuanlan.zhihu.com/p/108722416)
+
 There is a [wide variety of deep learning libraries](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software), 
 but currently, you will find that many applications use one of the following:
 
