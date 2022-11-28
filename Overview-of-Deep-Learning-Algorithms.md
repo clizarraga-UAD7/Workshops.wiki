@@ -574,6 +574,8 @@ In artificial neural networks, [attention](https://en.wikipedia.org/wiki/Attenti
 </details>
 
 
+<p><img src="https://www.mdpi.com/diagnostics/diagnostics-11-01523/article_deploy/html/images/diagnostics-11-01523-g003-550.jpg" width=480>
+
 
 ## Most commonly used Deep Learning Libraries
 
