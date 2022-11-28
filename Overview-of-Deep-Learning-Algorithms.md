@@ -219,11 +219,15 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 [Images credit: Sebastian Raschka](https://sebastianraschka.com/faq/docs/visual-backpropagation.html)
 
 
-## Most common used Deep Learning Libraries
+## Most commonly used Deep Learning Libraries
 
-There is a [wide variety of deep learning libraries](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software), but currently you will find that many applications use one of the following:
+<p><img src="https://pic1.zhimg.com/v2-4894a8aaa7c56fd11c0cca6355943b33_b.jpg" width=640>
+
+There is a [wide variety of deep learning libraries](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software), 
+but currently, you will find that many applications use one of the following:
 
 * [Tensorflow](https://en.wikipedia.org/wiki/TensorFlow) developed by [Google Brain](https://en.wikipedia.org/wiki/Google_Brain), 
+* [Keras](https://keras.io), a user-friendly framework that works on top of Tensorflow 2.0.
 * [Pytorch](https://en.wikipedia.org/wiki/PyTorch) developed originally by [Meta AI](https://en.wikipedia.org/wiki/Meta_AI) and now under the umbrella of the [Linux Foundation](https://en.wikipedia.org/wiki/Linux_Foundation), and 
 * [Apache MXNet](https://en.wikipedia.org/wiki/Apache_MXNet).
 
@@ -231,7 +235,7 @@ There is a [wide variety of deep learning libraries](https://en.wikipedia.org/wi
 
 The latest version is [Tensorflow 2.0](https://www.tensorflow.org). 
 
-You can find all the Tensorflow documentation and learning resources [in this link](https://www.tensorflow.org/resources/learn-ml).
+You can find all the Tensorflow documentation and learning resources [in this link](https://www.tensorflow.org/resources/learn-ml). 
 
 More Tensorflow resources:
 
