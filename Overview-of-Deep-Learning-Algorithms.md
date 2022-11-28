@@ -224,11 +224,21 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 
 [Image credit: Fjodor Van Veen](https://www.asimovinstitute.org/neural-network-zoo/)
 
+<details><summary>Feedforward neural networks (FF or FFNN) and perceptrons (P)</summary>
+<p>
+
 ### Feedforward neural networks (FF or FFNN) and perceptrons (P)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ff.png" height=200>
 
 A [feedforward neural network](https://deepai.org/machine-learning-glossary-and-terms/feed-forward-neural-network) is an artificial neural network wherein connections between the nodes do not form a cycle. As such, it is different from its descendant: recurrent neural networks. The feedforward neural network was the first and simplest type of artificial neural network devised.
+
+</p>
+</details>
+
+
+<details><summary>Radial Basis Function (RBF)</summary>
+<p>
 
 ### Radial Basis Function (RBF)
 
@@ -236,26 +246,30 @@ A [feedforward neural network](https://deepai.org/machine-learning-glossary-and-
 
 The popular type of feed-forward network is the [radial basis function (RBF) network](https://deepai.org/machine-learning-glossary-and-terms/radial-basis-function-network). It has two layers, not counting the input layer, and contrasts from a multilayer perceptron in the method that the hidden units implement computations.
 
+</p>
+</details>
+
+
 ### Recurrent neural networks (RNN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rnn.png" height=200>
 
 A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neural-network) is a class of artificial neural networks where connections between nodes can create a cycle, allowing output from some nodes to affect subsequent input to the same nodes. This allows it to exhibit temporal dynamic behavior.
 
-### Long / short term memory (LSTM)
+### Long / short-term memory (LSTM)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lstm.png" height=200>
 
-[Long short-term memory](https://developer.nvidia.com/discover/lstm) is an artificial neural network used in the fields of artificial intelligence and deep learning. Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network can process not only single data points, but also entire sequences of data.
+[Long short-term memory](https://developer.nvidia.com/discover/lstm) is an artificial neural network used in the fields of artificial intelligence and deep learning. Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network can process not only single data points but also entire sequences of data.
 
 ### Gated recurrent units (GRU)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gru.png"  height=200>
 
-A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-terms/gated-recurrent-unit) is a gating mechanism in recurrent neural networks (RNN) similar to a long short-term memory (LSTM) unit but without an output gate. GRU's try to solve the vanishing gradient problem that can come with standard recurrent neural networks.
+A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-terms/gated-recurrent-unit) is a gating mechanism in recurrent neural networks (RNN) similar to a long short-term memory (LSTM) unit but without an output gate. GRUs try to solve the vanishing gradient problem that can come with standard recurrent neural networks.
 
 
-### Bidirectional recurrent neural networks, bidirectional long / short term memory networks and bidirectional gated recurrent units (BiRNN, BiLSTM and BiGRU respectively)
+### Bidirectional recurrent neural networks, bidirectional long/short-term memory networks, and bidirectional gated recurrent units (BiRNN, BiLSTM, and BiGRU respectively)
 
 <p><img src="https://images.deepai.org/glossary-terms/8d1e2044880e4017babab4f023ba26ec/bidirectionalrnn.png" height=200>
 
@@ -320,34 +334,80 @@ In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png"  height=200>
 
-In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural network, most commonly applied to analyze visual imagery. CNNs are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
+In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNN's are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
 
 ### Deconvolutional networks (DN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dn.png"  height=200>
 
-[Deconvolutional networks](https://www.techopedia.com/definition/33290/deconvolutional-neural-network-dnn are convolutional neural networks (CNN) that work in a reversed process. Deconvolutional networks, also known as deconvolutional neural networks, are very similar in nature to CNNs run in reverse but are a distinct application of artificial intelligence. 
+[Deconvolutional networks](https://www.techopedia.com/definition/33290/deconvolutional-neural-network-dnn are convolutional neural networks (CNN) that work in a reversed process. Deconvolutional networks, also known as deconvolutional neural networks, are very similar in nature to CNN's run in reverse but are a distinct application of artificial intelligence. 
 
 ### Deep convolutional inverse graphics networks (DCIGN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dcign.png"  height=200>
 
-The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedia.com/definition/33291/deep-convolutional-inverse-graphics-network-dc-ign) is a particular type of convolutional neural network that is aimed at relating graphics representations to images. Experts explain that a deep convolutional inverse graphics network uses a “vision as inverse graphics” paradigm that uses elements like lighting, object location, texture and other aspects of image design for very sophisticated image processing.
+The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedia.com/definition/33291/deep-convolutional-inverse-graphics-network-dc-ign) is a particular type of convolutional neural network that is aimed at relating graphics representations to images. Experts explain that a deep convolutional inverse graphics network uses a “vision as inverse graphics” paradigm that uses elements like lighting, object location, texture, and other aspects of image design for very sophisticated image processing.
 
 ### Generative adversarial networks (GAN) 
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gan.png"  height=200>
 
-A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contest with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
+A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contesting with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
 
 ### Liquid state machines (LSM)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lsm.png"  height=200>
 
-A [liquid state machine](https://en.wikipedia.org/wiki/Liquid_state_machine) is a type of reservoir computer that uses a spiking neural network. An LSM consists of a large collection of units. Each node receives time varying input from external sources as well as from other nodes. Nodes are randomly connected to each other.
+A [liquid state machine](https://en.wikipedia.org/wiki/Liquid_state_machine) is a type of reservoir computer that uses a spiking neural network. An LSM consists of a large collection of units. Each node receives time-varying input from external sources as well as from other nodes. Nodes are randomly connected to each other.
 
 ### Extreme learning machines (ELM)
 
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/elm.png" height=200>
+
+[Extreme learning machines](https://en.wikipedia.org/wiki/Extreme_learning_machine) are feedforward neural networks for classification, regression, clustering, sparse approximation, compression and feature learning with a single layer or multiple layers of hidden nodes, where the parameters of hidden nodes need not be tuned.
+
+### Echo state networks (ESN)
+
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/esn.png" height=200>
+
+An [echo state network](https://en.wikipedia.org/wiki/Echo_state_network) is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer. The connectivity and weights of hidden neurons are fixed and randomly assigned. The weights of output neurons can be learned so that the network can produce or reproduce specific temporal patterns.
+
+### Deep residual networks (DRN)
+
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/drn.png" height=200>
+
+A [residual neural network](https://en.wikipedia.org/wiki/Residual_neural_network) is an artificial neural network. It is a gateless or open-gated variant of the HighwayNet, the first working very deep feedforward neural network with hundreds of layers, much deeper than previous neural networks. Skip connections or shortcuts are used to jump over some layers.
+
+### Neural Turing machines (NTM)
+
+<p><img src="" height=200>
+
+A [Neural Turing machine](https://en.wikipedia.org/wiki/Neural_Turing_machine) is a recurrent neural network model of a Turing machine. The approach was published by Alex Graves et al. in 2014. NTMs combine the fuzzy pattern-matching capabilities of neural networks with the algorithmic power of programmable computers.
+
+### Differentiable Neural Computers (DNC)
+
+<p><img src="" height=200>
+
+In artificial intelligence, a [differentiable neural computer](https://en.wikipedia.org/wiki/Differentiable_neural_computer) is a memory-augmented neural network architecture, which is typically recurrent in its implementation. The model was published in 2016 by Alex Graves et al. of DeepMind.
+
+
+### Capsule Networks (CapsNet)
+
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2019/04/CN-1400x792.png" height=200>
+
+A [Capsule Neural Network](https://en.wikipedia.org/wiki/Capsule_neural_network) is a machine learning system that is a type of artificial neural network that can be used to better model hierarchical relationships. The approach is an attempt to mimic biological neural organization.
+
+### Self-organising (feature) map SOM (SOFM) 
+
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/kn.png" height=200>
+
+A [self-organizing map or self-organizing feature map](https://en.wikipedia.org/wiki/Self-organizing_map) is an unsupervised machine learning technique used to produce a low-dimensional representation of a higher dimensional data set while preserving the topological structure of the data.
+
+### Attention networks (AN)
+
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2019/04/AN-1400x702.png" height=200>
+
+In artificial neural networks, [attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)) is a technique that is meant to mimic cognitive attention. The effect enhances some parts of the input data while diminishing other parts — the motivation being that the network should devote more focus to the small, but important, parts of the data.
 
 
 
