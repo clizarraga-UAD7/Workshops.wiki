@@ -249,6 +249,8 @@ The popular type of feed-forward network is the [radial basis function (RBF) net
 </p>
 </details>
 
+<details><summary>Recurrent neural networks (RNN)</summary>
+<p>
 
 ### Recurrent neural networks (RNN)
 
@@ -256,11 +258,26 @@ The popular type of feed-forward network is the [radial basis function (RBF) net
 
 A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neural-network) is a class of artificial neural networks where connections between nodes can create a cycle, allowing output from some nodes to affect subsequent input to the same nodes. This allows it to exhibit temporal dynamic behavior.
 
+</p>
+</details>
+
+
+<details><summary>Long / short-term memory (LSTM)</summary>
+<p>
+
 ### Long / short-term memory (LSTM)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lstm.png" height=200>
 
 [Long short-term memory](https://developer.nvidia.com/discover/lstm) is an artificial neural network used in the fields of artificial intelligence and deep learning. Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network can process not only single data points but also entire sequences of data.
+
+
+</p>
+</details>
+
+
+<details><summary>Gated recurrent units (GRU)</summary>
+<p>
 
 ### Gated recurrent units (GRU)
 
@@ -268,6 +285,12 @@ A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neu
 
 A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-terms/gated-recurrent-unit) is a gating mechanism in recurrent neural networks (RNN) similar to a long short-term memory (LSTM) unit but without an output gate. GRUs try to solve the vanishing gradient problem that can come with standard recurrent neural networks.
 
+</p>
+</details>
+
+
+<details><summary>Bidirectional recurrent neural networks, bidirectional long/short-term memory networks, and bidirectional gated recurrent units</summary>
+<p>
 
 ### Bidirectional recurrent neural networks, bidirectional long/short-term memory networks, and bidirectional gated recurrent units (BiRNN, BiLSTM, and BiGRU respectively)
 
@@ -275,11 +298,23 @@ A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-
 
 [Bidirectional recurrent neural networks](https://deepai.org/machine-learning-glossary-and-terms/bidirectional-recurrent-neural-networks) connect two hidden layers of opposite directions to the same output. With this form of generative deep learning, the output layer can get information from past and future states simultaneously.
 
+</p>
+</details>
+
+<details><summary>Autoencoders (AE)</summary>
+<p>
+
 ### Autoencoders (AE) 
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ae.png"  height=200>
 
 An [autoencoder](https://deepai.org/machine-learning-glossary-and-terms/autoencoder) is a type of artificial neural network used to learn efficient codings of unlabeled data. The encoding is validated and refined by attempting to regenerate the input from the encoding. The autoencoder learns a representation for a set of data, typically for dimensionality reduction, by training the network to ignore insignificant data.
+
+</p>
+</details>
+
+<details><summary>Variational autoencoders (VAE)</summary>
+<p>
 
 ### Variational autoencoders (VAE) 
 
@@ -287,11 +322,23 @@ An [autoencoder](https://deepai.org/machine-learning-glossary-and-terms/autoenco
 
 In machine learning, a [variational autoencoder](https://en.wikipedia.org/wiki/Variational_autoencoder), is an artificial neural network architecture introduced by Diederik P. Kingma and Max Welling, belonging to the families of probabilistic graphical models and variational Bayesian methods.
 
+</p>
+</details>
+
+<details><summary>Denoising autoencoders (DAE)</summary>
+<p>
+
 ### Denoising autoencoders (DAE)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dae.png"  height=200>
 
 The [Denoising Autoencoder (DAE)](https://www.techopedia.com/definition/33286/denoising-autoencoder-dae)  approach is based on the addition of noise to the input image to corrupt the data and to mask some of the values, which is followed by image reconstruction.
+
+</p>
+</details>
+
+<details><summary>Sparse autoencoders (SAE)</summary>
+<p>
 
 ### Sparse autoencoders (SAE)
 
@@ -299,11 +346,23 @@ The [Denoising Autoencoder (DAE)](https://www.techopedia.com/definition/33286/de
 
 A [sparse autoencoder](https://www.techopedia.com/definition/33287/sparse-autoencoder-sae) is one of a range of types of autoencoder artificial neural networks that work on the principle of unsupervised machine learning. Autoencoders are a type of deep network that can be used for dimensionality reduction – and to reconstruct a model through backpropagation.
 
+</p>
+</details>
+
+<details><summary>Markov chains (MC or discrete time Markov Chain, DTMC)</summary>
+<p>
+
 ### Markov chains (MC or discrete time Markov Chain, DTMC)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/mc.png"  height=200>
 
 In probability, a [Markov chain](https://en.wikipedia.org/wiki/Discrete-time_Markov_chain) is a sequence of random variables, known as a stochastic process, in which the value of the next variable depends only on the value of the current variable, and not any variables in the past. For instance, a machine may have two states, A and E.
+
+</p>
+</details>
+
+<details><summary>Hopfield network (HN)</summary>
+<p>
 
 ### Hopfield network (HN)
 
@@ -311,6 +370,11 @@ In probability, a [Markov chain](https://en.wikipedia.org/wiki/Discrete-time_Mar
 
 A [Hopfield network](https://en.wikipedia.org/wiki/Hopfield_network) is a form of recurrent artificial neural network and a type of spin glass system popularised by John Hopfield in 1982 as described earlier by Little in 1974 based on Ernst Ising's work with Wilhelm Lenz on the Ising model.
 
+</p>
+</details>
+
+<details><summary>Boltzmann machines (BM)</summary>
+<p>
 
 ### Boltzmann machines (BM) 
 
@@ -318,11 +382,23 @@ A [Hopfield network](https://en.wikipedia.org/wiki/Hopfield_network) is a form o
 
 A [Boltzmann machine](https://en.wikipedia.org/wiki/Boltzmann_machine) is a stochastic spin-glass model with an external field, i.e., a Sherrington–Kirkpatrick model, that is a stochastic Ising Model. It is a statistical physics technique applied in the context of cognitive science. It is also classified as Markov random field.
 
+</p>
+</details>
+
+<details><summary>Restricted Boltzmann machines (RBM)</summary>
+<p>
+
 ### Restricted Boltzmann machines (RBM)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rbm.png"  height=200>
 
 A [restricted Boltzmann machine](https://en.wikipedia.org/wiki/Restricted_Boltzmann_machine) is a generative stochastic artificial neural network that can learn a probability distribution over its set of inputs. RBMs were initially invented under the name Harmonium by Paul Smolensky in 1986 and rose to prominence after Geoffrey Hinton and collaborators invented fast learning algorithms for them in the mid-2000.
+
+</p>
+</details>
+
+<details><summary>Deep belief networks (DBN)</summary>
+<p>
 
 ### Deep belief networks (DBN)
 
@@ -330,11 +406,23 @@ A [restricted Boltzmann machine](https://en.wikipedia.org/wiki/Restricted_Boltzm
 
 In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_belief_network) is a generative graphical model, or alternatively a class of deep neural network, composed of multiple layers of latent variables, with connections between the layers but not between units within each layer.
 
+</p>
+</details>
+
+<details><summary>Convolutional neural networks</summary>
+<p>
+
 ### Convolutional neural networks (CNN or deep convolutional neural networks, DCNN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png"  height=200>
 
 In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNN's are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
+
+</p>
+</details>
+
+<details><summary>Deconvolutional networks (DN)</summary>
+<p>
 
 ### Deconvolutional networks (DN)
 
@@ -342,11 +430,23 @@ In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki
 
 [Deconvolutional networks](https://www.techopedia.com/definition/33290/deconvolutional-neural-network-dnn are convolutional neural networks (CNN) that work in a reversed process. Deconvolutional networks, also known as deconvolutional neural networks, are very similar in nature to CNN's run in reverse but are a distinct application of artificial intelligence. 
 
+</p>
+</details>
+
+<details><summary>Deep convolutional inverse graphics networks (DCIGN)</summary>
+<p>
+
 ### Deep convolutional inverse graphics networks (DCIGN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dcign.png"  height=200>
 
 The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedia.com/definition/33291/deep-convolutional-inverse-graphics-network-dc-ign) is a particular type of convolutional neural network that is aimed at relating graphics representations to images. Experts explain that a deep convolutional inverse graphics network uses a “vision as inverse graphics” paradigm that uses elements like lighting, object location, texture, and other aspects of image design for very sophisticated image processing.
+
+</p>
+</details>
+
+<details><summary>Generative adversarial networks (GAN)</summary>
+<p>
 
 ### Generative adversarial networks (GAN) 
 
@@ -354,11 +454,23 @@ The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedi
 
 A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contesting with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
 
+</p>
+</details>
+
+<details><summary>Liquid state machines (LSM)</summary>
+<p>
+
 ### Liquid state machines (LSM)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lsm.png"  height=200>
 
 A [liquid state machine](https://en.wikipedia.org/wiki/Liquid_state_machine) is a type of reservoir computer that uses a spiking neural network. An LSM consists of a large collection of units. Each node receives time-varying input from external sources as well as from other nodes. Nodes are randomly connected to each other.
+
+</p>
+</details>
+
+<details><summary>Extreme learning machines (ELM)</summary>
+<p>
 
 ### Extreme learning machines (ELM)
 
@@ -366,11 +478,23 @@ A [liquid state machine](https://en.wikipedia.org/wiki/Liquid_state_machine) is 
 
 [Extreme learning machines](https://en.wikipedia.org/wiki/Extreme_learning_machine) are feedforward neural networks for classification, regression, clustering, sparse approximation, compression and feature learning with a single layer or multiple layers of hidden nodes, where the parameters of hidden nodes need not be tuned.
 
+</p>
+</details>
+
+<details><summary>Echo state networks (ESN)E</summary>
+<p>
+
 ### Echo state networks (ESN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/esn.png" height=200>
 
 An [echo state network](https://en.wikipedia.org/wiki/Echo_state_network) is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer. The connectivity and weights of hidden neurons are fixed and randomly assigned. The weights of output neurons can be learned so that the network can produce or reproduce specific temporal patterns.
+
+</p>
+</details>
+
+<details><summary>Deep residual networks (DRN)</summary>
+<p>
 
 ### Deep residual networks (DRN)
 
@@ -378,11 +502,23 @@ An [echo state network](https://en.wikipedia.org/wiki/Echo_state_network) is a t
 
 A [residual neural network](https://en.wikipedia.org/wiki/Residual_neural_network) is an artificial neural network. It is a gateless or open-gated variant of the HighwayNet, the first working very deep feedforward neural network with hundreds of layers, much deeper than previous neural networks. Skip connections or shortcuts are used to jump over some layers.
 
+</p>
+</details>
+
+<details><summary>Neural Turing machines (NTM)</summary>
+<p>
+
 ### Neural Turing machines (NTM)
 
 <p><img src="" height=200>
 
 A [Neural Turing machine](https://en.wikipedia.org/wiki/Neural_Turing_machine) is a recurrent neural network model of a Turing machine. The approach was published by Alex Graves et al. in 2014. NTMs combine the fuzzy pattern-matching capabilities of neural networks with the algorithmic power of programmable computers.
+
+</p>
+</details>
+
+<details><summary>Differentiable Neural Computers (DNC)</summary>
+<p>
 
 ### Differentiable Neural Computers (DNC)
 
@@ -390,6 +526,11 @@ A [Neural Turing machine](https://en.wikipedia.org/wiki/Neural_Turing_machine) i
 
 In artificial intelligence, a [differentiable neural computer](https://en.wikipedia.org/wiki/Differentiable_neural_computer) is a memory-augmented neural network architecture, which is typically recurrent in its implementation. The model was published in 2016 by Alex Graves et al. of DeepMind.
 
+</p>
+</details>
+
+<details><summary>Capsule Networks (CapsNet)</summary>
+<p>
 
 ### Capsule Networks (CapsNet)
 
@@ -397,11 +538,23 @@ In artificial intelligence, a [differentiable neural computer](https://en.wikipe
 
 A [Capsule Neural Network](https://en.wikipedia.org/wiki/Capsule_neural_network) is a machine learning system that is a type of artificial neural network that can be used to better model hierarchical relationships. The approach is an attempt to mimic biological neural organization.
 
+</p>
+</details>
+
+<details><summary>Self-organising (feature) map SOM (SOFM)</summary>
+<p>
+
 ### Self-organising (feature) map SOM (SOFM) 
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/kn.png" height=200>
 
-A [self-organizing map or self-organizing feature map](https://en.wikipedia.org/wiki/Self-organizing_map) is an unsupervised machine learning technique used to produce a low-dimensional representation of a higher dimensional data set while preserving the topological structure of the data.
+A [self-organizing map or self-organizing feature map](https://en.wikipedia.org/wiki/Self-organizing_map) is an unsupervised machine learning technique used to produce a low-dimensional representation of a higher dimensional data set while preserving the topological structure of the data. These are also known as Kohonen networks.
+
+</p>
+</details>
+
+<details><summary>Attention networks (AN)</summary>
+<p>
 
 ### Attention networks (AN)
 
@@ -409,7 +562,8 @@ A [self-organizing map or self-organizing feature map](https://en.wikipedia.org/
 
 In artificial neural networks, [attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)) is a technique that is meant to mimic cognitive attention. The effect enhances some parts of the input data while diminishing other parts — the motivation being that the network should devote more focus to the small, but important, parts of the data.
 
-
+</p>
+</details>
 
 
 
