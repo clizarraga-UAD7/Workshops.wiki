@@ -94,7 +94,7 @@ Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning
 </p>
 </details>
 
- :note: [Try this visual interactive neural network](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
+ :computer: [Try this visual interactive neural network](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
 
 #### Loss function
 
@@ -340,7 +340,7 @@ In machine learning, a [variational autoencoder](https://en.wikipedia.org/wiki/V
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dae.png"  height=200>
 
-The [Denoising Autoencoder (DAE)(https://en.wikipedia.org/wiki/Autoencoder#Regularized_autoencoders)  approach is based on the addition of noise to the input image to corrupt the data and to mask some of the values, which is followed by image reconstruction.
+The [Denoising Autoencoder (DAE)(https://en.wikipedia.org/wiki/Autoencoder#Regularized_autoencoders)  approach is based on the addition of noise to the input image to corrupt the data and masking some of the values, which is followed by image reconstruction.
 
 </p>
 </details>
@@ -424,7 +424,7 @@ In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png"  height=200>
 
-In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNNs are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
+In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNN's are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
 
 </p>
 </details>
@@ -460,7 +460,7 @@ The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedi
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gan.png"  height=200>
 
-A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contesting with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
+A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contest with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
 
 </p>
 </details>
@@ -484,7 +484,7 @@ A [liquid state machine](https://en.wikipedia.org/wiki/Liquid_state_machine) is 
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/elm.png" height=200>
 
-[Extreme learning machines](https://en.wikipedia.org/wiki/Extreme_learning_machine) are feedforward neural networks for classification, regression, clustering, sparse approximation, compression and feature learning with a single layer or multiple layers of hidden nodes, where the parameters of hidden nodes need not be tuned.
+[Extreme learning machines](https://en.wikipedia.org/wiki/Extreme_learning_machine) are feedforward neural networks for classification, regression, clustering, sparse approximation, compression, and feature learning with a single layer or multiple layers of hidden nodes, where the parameters of hidden nodes need not be tuned.
 
 </p>
 </details>
@@ -626,7 +626,11 @@ More Apache MXNet resources:
 * [Documentation and Tutorials](https://mxnet.apache.org/versions/1.9.1/api)
 * [Apache MXNet Github Repo](https://github.com/apache/mxnet) 
 
+***
 
+## Neural Network Applications
+
+Neural Networks are used in every field: data science, cybersecurity, aviation, education,health sciences,  manufacturing,  
 ***
 
 ## References
