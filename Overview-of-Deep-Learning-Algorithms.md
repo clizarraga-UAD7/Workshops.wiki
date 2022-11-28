@@ -218,6 +218,12 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 
 [Images credit: Sebastian Raschka](https://sebastianraschka.com/faq/docs/visual-backpropagation.html)
 
+## Neural Network Types
+
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2019/04/NeuralNetworkZoo20042019.png" width=640>
+
+[Image credit: Fjodor Van Veen](https://www.asimovinstitute.org/neural-network-zoo/)
+
 
 ## Most commonly used Deep Learning Libraries
 
@@ -277,6 +283,8 @@ More Apache MXNet resources:
 
 * [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
+* [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/). Jay Alammar.
+* [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute. 
 * [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
 * [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and Alexander J. Smola.
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
