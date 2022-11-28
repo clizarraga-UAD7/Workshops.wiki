@@ -237,6 +237,10 @@ And in [backpropagation](https://en.wikipedia.org/wiki/Backpropagation), we “s
 
 A [feedforward neural network](https://en.wikipedia.org/wiki/Feedforward_neural_network) is an artificial neural network wherein connections between the nodes do not form a cycle. As such, it is different from its descendant: recurrent neural networks. The feedforward neural network was the first and simplest type of artificial neural network devised.
 
+Examples: 
+* [Single Layer Perceptron](https://en.wikipedia.org/wiki/Perceptron)
+* [Multi-layer Perceptron (MLP)](https://en.wikipedia.org/wiki/Multilayer_perceptron)
+
 </p>
 </details>
 
