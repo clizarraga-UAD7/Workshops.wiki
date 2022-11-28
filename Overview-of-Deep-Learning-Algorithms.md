@@ -226,25 +226,25 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 
 ### Feedforward neural networks (FF or FFNN) and perceptrons (P)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ff.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ff.png">
 
 A [feedforward neural network](https://deepai.org/machine-learning-glossary-and-terms/feed-forward-neural-network) is an artificial neural network wherein connections between the nodes do not form a cycle. As such, it is different from its descendant: recurrent neural networks. The feedforward neural network was the first and simplest type of artificial neural network devised.
 
 ### Radial Basis Function (RBF)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rbf.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rbf.png">
 
 The popular type of feed-forward network is the [radial basis function (RBF) network](https://deepai.org/machine-learning-glossary-and-terms/radial-basis-function-network). It has two layers, not counting the input layer, and contrasts from a multilayer perceptron in the method that the hidden units implement computations.
 
 ### Recurrent neural networks (RNN)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rnn.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rnn.png">
 
 A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neural-network) is a class of artificial neural networks where connections between nodes can create a cycle, allowing output from some nodes to affect subsequent input to the same nodes. This allows it to exhibit temporal dynamic behavior.
 
 ### Long / short term memory (LSTM)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lstm.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lstm.png">
 
 [Long short-term memory](https://developer.nvidia.com/discover/lstm) is an artificial neural network used in the fields of artificial intelligence and deep learning. Unlike standard feedforward neural networks, LSTM has feedback connections. Such a recurrent neural network can process not only single data points, but also entire sequences of data.
 
