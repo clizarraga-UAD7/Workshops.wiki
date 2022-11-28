@@ -219,7 +219,53 @@ And in backpropagation, we “simply” backpropagate the error (the “cost” 
 [Images credit: Sebastian Raschka](https://sebastianraschka.com/faq/docs/visual-backpropagation.html)
 
 
+## Most common used Deep Learning Libraries
 
+There is a [wide variety of deep learning libraries](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software), but currently you will find that many applications use one of the following:
+
+* [Tensorflow](https://en.wikipedia.org/wiki/TensorFlow) developed by [Google Brain](https://en.wikipedia.org/wiki/Google_Brain), 
+* [Pytorch](https://en.wikipedia.org/wiki/PyTorch) developed originally by [Meta AI](https://en.wikipedia.org/wiki/Meta_AI) and now under the umbrella of the [Linux Foundation](https://en.wikipedia.org/wiki/Linux_Foundation), and 
+* [Apache MXNet](https://en.wikipedia.org/wiki/Apache_MXNet).
+
+### Tensorflow
+
+The latest version is [Tensorflow 2.0](https://www.tensorflow.org). 
+
+You can find all the Tensorflow documentation and learning resources [in this link](https://www.tensorflow.org/resources/learn-ml).
+
+More Tensorflow resources:
+
+* [Models and datasets](https://www.tensorflow.org/resources/models-datasets)
+* [Tools](https://www.tensorflow.org/resources/tools)
+* [Libraries extensions](https://www.tensorflow.org/resources/libraries-extensions)
+* [Responsible AI](https://www.tensorflow.org/responsible_ai)
+* [Tensorflow Github Repo](https://github.com/tensorflow/tensorflow)
+
+### Pytorch
+
+The latest version is [Pytorch 1.13](https://pytorch.org). 
+
+You can find the Pytorch Learning Resources [in this link](https://pytorch.org/tutorials/). 
+
+More Pytorch resources:
+
+* [Getting started](https://pytorch.org/get-started/locally/)
+* [Documentation](https://pytorch.org/docs/stable/index.html)
+* [Resources](https://pytorch.org/resources/)
+* [Pytorch Github Repo](https://github.com/pytorch/pytorch)
+
+### Apache MXNet
+
+The latest version is [MXNet 1.9.1](https://mxnet.apache.org/versions/1.9.1/). 
+ 
+More Apache MXNet resources:
+
+* [Getting started](https://mxnet.apache.org/versions/1.9.1/get_started?)
+* [Documentation and Tutorials](https://mxnet.apache.org/versions/1.9.1/api)
+* [Apache MXNet Github Repo](https://github.com/apache/mxnet) 
+
+
+***
 
 ## References
 
