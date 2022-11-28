@@ -94,7 +94,8 @@ Since $\hat{y}$ is 2, the output from the activation function will be 1, meaning
 </p>
 </details>
 
- 
+ :note: [Try this visual interactive neural network](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
+
 #### Loss function
 
 Loss functions quantify the distance between the real and predicted values of the target. The loss will usually be a non-negative number where smaller values are better and perfect predictions incur a loss of 0. For regression problems, the most common loss function is squared error.
@@ -632,6 +633,7 @@ More Apache MXNet resources:
 
 * [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
+* [Neural Network 101](https://neuralnetwork101.com). NeuralNetwork101.com. 
 * [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/). Jay Alammar.
 * [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute. 
 * [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
