@@ -250,99 +250,99 @@ A [recurrent neural network](https://developer.nvidia.com/discover/recurrent-neu
 
 ### Gated recurrent units (GRU)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gru.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gru.png"  height=200>
 
 A [gated recurrent unit (GRU)](https://deepai.org/machine-learning-glossary-and-terms/gated-recurrent-unit) is a gating mechanism in recurrent neural networks (RNN) similar to a long short-term memory (LSTM) unit but without an output gate. GRU's try to solve the vanishing gradient problem that can come with standard recurrent neural networks.
 
 
 ### Bidirectional recurrent neural networks, bidirectional long / short term memory networks and bidirectional gated recurrent units (BiRNN, BiLSTM and BiGRU respectively)
 
-<p><img src="https://images.deepai.org/glossary-terms/8d1e2044880e4017babab4f023ba26ec/bidirectionalrnn.png" width=480>
+<p><img src="https://images.deepai.org/glossary-terms/8d1e2044880e4017babab4f023ba26ec/bidirectionalrnn.png" height=200>
 
 [Bidirectional recurrent neural networks](https://deepai.org/machine-learning-glossary-and-terms/bidirectional-recurrent-neural-networks) connect two hidden layers of opposite directions to the same output. With this form of generative deep learning, the output layer can get information from past and future states simultaneously.
 
 ### Autoencoders (AE) 
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ae.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/ae.png"  height=200>
 
 An [autoencoder](https://deepai.org/machine-learning-glossary-and-terms/autoencoder) is a type of artificial neural network used to learn efficient codings of unlabeled data. The encoding is validated and refined by attempting to regenerate the input from the encoding. The autoencoder learns a representation for a set of data, typically for dimensionality reduction, by training the network to ignore insignificant data.
 
 ### Variational autoencoders (VAE) 
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/vae.png"  width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/vae.png"  height=200>
 
 In machine learning, a [variational autoencoder](https://en.wikipedia.org/wiki/Variational_autoencoder), is an artificial neural network architecture introduced by Diederik P. Kingma and Max Welling, belonging to the families of probabilistic graphical models and variational Bayesian methods.
 
 ### Denoising autoencoders (DAE)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dae.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dae.png"  height=200>
 
 The [Denoising Autoencoder (DAE)](https://www.techopedia.com/definition/33286/denoising-autoencoder-dae)  approach is based on the addition of noise to the input image to corrupt the data and to mask some of the values, which is followed by image reconstruction.
 
 ### Sparse autoencoders (SAE)
 
-<p><img src = "https://www.asimovinstitute.org/wp-content/uploads/2016/09/sae.png" width=480>
+<p><img src = "https://www.asimovinstitute.org/wp-content/uploads/2016/09/sae.png"  height=200>
 
 A [sparse autoencoder](https://www.techopedia.com/definition/33287/sparse-autoencoder-sae) is one of a range of types of autoencoder artificial neural networks that work on the principle of unsupervised machine learning. Autoencoders are a type of deep network that can be used for dimensionality reduction – and to reconstruct a model through backpropagation.
 
 ### Markov chains (MC or discrete time Markov Chain, DTMC)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/mc.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/mc.png"  height=200>
 
 In probability, a [Markov chain](https://en.wikipedia.org/wiki/Discrete-time_Markov_chain) is a sequence of random variables, known as a stochastic process, in which the value of the next variable depends only on the value of the current variable, and not any variables in the past. For instance, a machine may have two states, A and E.
 
 ### Hopfield network (HN)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/hn.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/hn.png"  height=200>
 
 A [Hopfield network](https://en.wikipedia.org/wiki/Hopfield_network) is a form of recurrent artificial neural network and a type of spin glass system popularised by John Hopfield in 1982 as described earlier by Little in 1974 based on Ernst Ising's work with Wilhelm Lenz on the Ising model.
 
 
 ### Boltzmann machines (BM) 
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/bm.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/bm.png"  height=200>
 
 A [Boltzmann machine](https://en.wikipedia.org/wiki/Boltzmann_machine) is a stochastic spin-glass model with an external field, i.e., a Sherrington–Kirkpatrick model, that is a stochastic Ising Model. It is a statistical physics technique applied in the context of cognitive science. It is also classified as Markov random field.
 
 ### Restricted Boltzmann machines (RBM)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rbm.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rbm.png"  height=200>
 
-A [restricted Boltzmann machine](https://en.wikipedia.org/wiki/Restricted_Boltzmann_machine) is a generative stochastic artificial neural network that can learn a probability distribution over its set of inputs. RBMs were initially invented under the name Harmonium by Paul Smolensky in 1986, and rose to prominence after Geoffrey Hinton and collaborators invented fast learning algorithms for them in the mid-2000.
+A [restricted Boltzmann machine](https://en.wikipedia.org/wiki/Restricted_Boltzmann_machine) is a generative stochastic artificial neural network that can learn a probability distribution over its set of inputs. RBMs were initially invented under the name Harmonium by Paul Smolensky in 1986 and rose to prominence after Geoffrey Hinton and collaborators invented fast learning algorithms for them in the mid-2000.
 
 ### Deep belief networks (DBN)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dbn.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dbn.png"  height=200>
 
 In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_belief_network) is a generative graphical model, or alternatively a class of deep neural network, composed of multiple layers of latent variables, with connections between the layers but not between units within each layer.
 
 ### Convolutional neural networks (CNN or deep convolutional neural networks, DCNN)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png"  height=200>
 
 In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural network, most commonly applied to analyze visual imagery. CNNs are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
 
 ### Deconvolutional networks (DN)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dn.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dn.png"  height=200>
 
 [Deconvolutional networks](https://www.techopedia.com/definition/33290/deconvolutional-neural-network-dnn are convolutional neural networks (CNN) that work in a reversed process. Deconvolutional networks, also known as deconvolutional neural networks, are very similar in nature to CNNs run in reverse but are a distinct application of artificial intelligence. 
 
 ### Deep convolutional inverse graphics networks (DCIGN)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dcign.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/dcign.png"  height=200>
 
 The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedia.com/definition/33291/deep-convolutional-inverse-graphics-network-dc-ign) is a particular type of convolutional neural network that is aimed at relating graphics representations to images. Experts explain that a deep convolutional inverse graphics network uses a “vision as inverse graphics” paradigm that uses elements like lighting, object location, texture and other aspects of image design for very sophisticated image processing.
 
 ### Generative adversarial networks (GAN) 
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gan.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gan.png"  height=200>
 
 A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contest with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
 
 ### Liquid state machines (LSM)
 
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lsm.png" width=480>
+<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lsm.png"  height=200>
 
 A [liquid state machine](https://en.wikipedia.org/wiki/Liquid_state_machine) is a type of reservoir computer that uses a spiking neural network. An LSM consists of a large collection of units. Each node receives time varying input from external sources as well as from other nodes. Nodes are randomly connected to each other.
 
