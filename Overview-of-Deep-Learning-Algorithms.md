@@ -602,7 +602,7 @@ In artificial neural networks, [attention](https://en.wikipedia.org/wiki/Attenti
 <p><img src="https://www.mdpi.com/diagnostics/diagnostics-11-01523/article_deploy/html/images/diagnostics-11-01523-g003-550.jpg" width=480>
 
 
-## Most commonly used Deep Learning Libraries
+## Most commonly used general Deep Learning Libraries
 
 <p><img src="https://pic1.zhimg.com/v2-4894a8aaa7c56fd11c0cca6355943b33_b.jpg" width=640>
 
@@ -692,13 +692,13 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 12. [Gesture recognition](https://en.wikipedia.org/wiki/Gesture_recognition). Gesture recognition is a topic in computer science and language technology with the goal of interpreting human gestures via mathematical algorithms. It is a subdiscipline of computer vision. Gestures can originate from any bodily motion or state, but commonly originate from the face or hand.
 
 
-### Deep Neural Network Examples
+### Special Deep Neural Network Examples
 
 * [Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/). AI image generation.
 * [HuggingFace](https://huggingface.co) | [Tasks Library](https://huggingface.co/tasks) | [Models](https://huggingface.co/models)
 * [Transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)). A transformer is a deep learning model that adopts the mechanism of [self-attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)), differentially weighting the significance of each part of the input data. It is used primarily in the fields of natural language processing and computer vision. Examples: Google's [Bidirectional Encoder Representations from Transformers (BERT)](https://en.wikipedia.org/wiki/BERT_(language_model)), OpenAI's[Generative Pre-trained Transformer 3 (GPT-3)](https://en.wikipedia.org/wiki/GPT-3), Google's [Language Model for Dialogue Applications (LaMDA)](https://en.wikipedia.org/wiki/LaMDA)
 
-### Deep Neural Network by method (PapersWithCode (PWC))
+### Deep Neural Network by method (PapersWithCode - PWC)
 
 * [Computer Vision - PWC](https://paperswithcode.com/methods/area/computer-vision). [Computer vision](https://en.wikipedia.org/wiki/Computer_vision) is an interdisciplinary scientific field that deals with how computers can gain high-level understanding from digital images or videos. From the perspective of engineering, it seeks to understand and automate tasks that the human visual system can do.
 * [Natural Language Processing - PWC](https://paperswithcode.com/methods/area/natural-language-processing). [Natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.
@@ -721,6 +721,7 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 * [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and Alexander J. Smola.
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
 * [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
+* [PapersWithCode](https://paperswithcode.com). Free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
 
 ### Cheat Sheets
 
