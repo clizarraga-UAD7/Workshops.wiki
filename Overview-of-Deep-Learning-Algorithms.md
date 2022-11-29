@@ -117,13 +117,20 @@ When training the model, we want to find the optimal parameters $(\vec{w}^{∗},
 
 #### Stochastic Gradient Descent
 
-The key technique for optimizing nearly any deep learning model consists of iteratively reducing the error by updating the parameters in a direction that incrementally lowers the loss function. This algorithm is called stochastic gradient descent.
+[Optimization algorithms](https://en.wikipedia.org/wiki/Mathematical_optimization#Solvers) train neural networks. These algorithms are also called optimizers. There are [various types of optimizers](https://neuralnetwork101.com/algorithms); each type has its characteristics. The performance-optimizing algorithms depend on the processing speed, memory requirement, and computational accuracy. The process of optimization can either be one-dimensional or multidimensional.
+
+The key technique for optimizing nearly any deep learning model consists of iteratively reducing the error by updating the parameters in a direction that incrementally lowers the [loss function](https://en.wikipedia.org/wiki/Loss_function).
+This algorithm is called [stochastic gradient descent](https://en.wikipedia.org/wiki/Stochastic_gradient_descent).
 
 <p><img src="https://optimization.cbe.cornell.edu/images/thumb/6/69/Gradient_Descent_Visualization.png/800px-Gradient_Descent_Visualization.png" width=480>
 
 <p><img src="https://optimization.cbe.cornell.edu/images/thumb/f/f8/Visualization_of_stochastic_gradient_descent.png/800px-Visualization_of_stochastic_gradient_descent.png" width=480>
 
 [Image Credit: Cornell's University Computational Optimization Textbook](https://optimization.cbe.cornell.edu/index.php?title=Main_Page)
+
+[Gradient descent](https://en.wikipedia.org/wiki/Gradient_descent) is typically the slowest training algorithm. The [Levenberg-Marquardt algorithm](https://en.wikipedia.org/wiki/Levenberg–Marquardt_algorithm) may be the fastest one, but it typically takes a lot of memory. The [quasi-Newton approach](https://en.wikipedia.org/wiki/Quasi-Newton_method) could be a reasonable compromise. The Levenberg-Marquardt algorithm might be the best choice if we have many neural networks to train. The quasi-Newton approach would fit well in the majority of the scenarios.
+
+
 
 ### Multi-layer Neural Network
 
@@ -181,9 +188,15 @@ $$
 ReLU(x) = \max(0,x)
 $$
 
+<details><summary>View function</summary>
+<p>
+
 <p><img src="https://d2l.ai/_images/output_mlp_76f463_15_0.svg" width=480>
 
 [Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
+
+</p>
+</details>
 
 * The _sigmoid function_ transforms its inputs, for which values lie in the domain R, to outputs that lie on the interval (0, 1):
  
@@ -191,9 +204,15 @@ $$
 sigmoid = \frac{1}{1 + \exp(-x)}
 $$
 
+<details><summary>View function</summary>
+<p>
+
 <p><img src="https://d2l.ai/_images/output_mlp_76f463_39_0.svg" width=480>
 
 [Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
+
+</p>
+</details>
 
 * Like the sigmoid function, the _tanh_ (hyperbolic tangent) function also squashes its inputs, transforming them into elements on the interval between -1 and 1:
 
@@ -201,9 +220,15 @@ $$
 \tanh(x) = \frac{1 - \exp(-2x)}{1 + \exp(-2x)}
 $$
 
+<details><summary>View function</summary>
+<p>
+
 <p><img src="https://d2l.ai/_images/output_mlp_76f463_63_0.svg" width=480>
 
 [Image credit: d2l.ai](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html)
+
+</p>
+</details>
 
 ### Forward & Backward propagation
 
@@ -297,7 +322,7 @@ A [recurrent neural network](https://en.wikipedia.org/wiki/Recurrent_neural_netw
 </details>
 
 
-<details><summary>Bidirectional recurrent neural networks, bidirectional long/short-term memory networks, and bidirectional gated recurrent units</summary>
+<details><summary>Bidirectional recurrent neural networks, bidirectional long/short-term memory networks, and bidirectional gated recurrent units (BiRNN, BiLSTM, and BiGRU respectively)</summary>
 <p>
 
 ### Bidirectional recurrent neural networks, bidirectional long/short-term memory networks, and bidirectional gated recurrent units (BiRNN, BiLSTM, and BiGRU respectively)
@@ -460,7 +485,7 @@ The [deep convolutional inverse graphics network (DC-IGN)](https://www.techopedi
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gan.png"  height=200>
 
-A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contest with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
+A [generative adversarial network](https://en.wikipedia.org/wiki/Generative_adversarial_network) is a class of machine learning frameworks designed by Ian Goodfellow and his colleagues in June 2014. Two neural networks contesting with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.
 
 </p>
 </details>
@@ -632,7 +657,29 @@ More Apache MXNet resources:
 
 ## Neural Network Applications
 
-Neural Networks are used in every field: data science, cybersecurity, aviation, education,health sciences,  manufacturing, 
+Neural Networks are used in every field: data science, cybersecurity, aviation, education, health sciences,  manufacturing, geosciences, finances, to mention a few. 
+
+[Speach recognition](https://en.wikipedia.org/wiki/Speech_recognition). Speech recognition is an interdisciplinary subfield of computer science and computational linguistics that develops methodologies and technologies that enable the recognition and translation of spoken language into text by computers with the main benefit of searchability.
+
+[Facial recognition systems](https://en.wikipedia.org/wiki/Facial_recognition_system). A facial recognition system is a technology capable of matching a human face from a digital image or a video frame against a database of faces. Such a system is typically employed to authenticate users through ID verification services, and works by pinpointing and measuring facial features from a given image. Development began on similar systems in the 1960s, beginning as a form of computer application. Since their inception, facial recognition systems have seen wider uses in recent times on smartphones and in other forms of technology, such as robotics.
+
+[Optical character recognition](https://en.wikipedia.org/wiki/Optical_character_recognition). Optical character recognition or optical character reader is the electronic or mechanical conversion of images of typed, handwritten or printed text into machine-encoded text, whether from a scanned document, a photo of a document, a scene-photo or from subtitle text superimposed on an image.
+
+1. [Signature recognition](https://en.wikipedia.org/wiki/Signature_recognition). Signature recognition is an example of behavioral biometrics that identifies a person based on their handwriting. It can be operated in two different ways: Static: In this mode, users write their signature on paper, and after the writing is complete, it is digitized through an optical scanner or a camera to turn the signature image into bits
+
+1. [Machine translation](https://en.wikipedia.org/wiki/Machine_translation). Machine translation, sometimes referred to by the abbreviation MT, is a sub-field of computational linguistics that investigates the use of software to translate text or speech from one language to another.
+
+1. [Natural language generation](https://en.wikipedia.org/wiki/Natural_language_generation). Natural language generation is a software process that produces natural language output. In one of the most widely-cited survey of NLG methods, NLG is characterized as "the subfield of artificial intelligence and computational linguistics that is concerned with the construction of computer systems than can produce understandable texts in English or other human languages from some underlying non-linguistic representation of information".
+
+1. [Text-to-image](https://en.wikipedia.org/wiki/Text-to-image_model). A text-to-image model is a machine learning model which takes as input a natural language description and produces an image matching that description. Such models began to be developed in the mid-2010s, as a result of advances in deep neural networks.
+
+Text-to-image models have been built using a variety of architectures. The text encoding step may be performed with a [recurrent neural network](https://en.wikipedia.org/wiki/Recurrent_neural_network) such as a [long short-term memory](https://en.wikipedia.org/wiki/Long_short-term_memory) (LSTM) network, though [transformer](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) models have since become a more popular option.
+
+For the image generation step, conditional [generative adversarial networks](https://en.wikipedia.org/wiki/Generative_adversarial_network) have been commonly used, with [diffusion models](https://en.wikipedia.org/wiki/Diffusion_model) also becoming a popular option in recent years
+
+1. [Behavioral analytics](https://en.wikipedia.org/wiki/Behavioral_analytics). Behavioral analysis focuses on understanding how consumers act and why, enabling accurate predictions about how they are likely to act in the future. It enables marketers to make the right offers to the right consumer segments at the right time. Behavioral analytics can be useful for authentication as for security purposes. 
+
+
 
 
 
