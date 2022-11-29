@@ -417,7 +417,7 @@ In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_
 </p>
 </details>
 
-<details><summary>Convolutional neural networks</summary>
+<details><summary>Convolutional neural networks (CNN)</summary>
 <p>
 
 ### Convolutional neural networks (CNN or deep convolutional neural networks, DCNN)
@@ -632,7 +632,24 @@ More Apache MXNet resources:
 
 ## Neural Network Applications
 
-Neural Networks are used in every field: data science, cybersecurity, aviation, education,health sciences,  manufacturing,  
+Neural Networks are used in every field: data science, cybersecurity, aviation, education,health sciences,  manufacturing, 
+
+
+
+### Deep Neural Network Examples
+
+* [Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/). AI image generation.
+* [HuggingFace]()
+
+### Deep Neural Network by method (PaperWithCode)
+
+* [Computer Vision](https://paperswithcode.com/methods/area/computer-vision). [Computer vision](https://en.wikipedia.org/wiki/Computer_vision) is an interdisciplinary scientific field that deals with how computers can gain high-level understanding from digital images or videos. From the perspective of engineering, it seeks to understand and automate tasks that the human visual system can do.
+* [Natural Language Processing](https://paperswithcode.com/methods/area/natural-language-processing). [Natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.
+* [Reinforcement Learning](https://paperswithcode.com/methods/area/reinforcement-learning). [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning) is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward. Reinforcement learning is one of three basic machine learning paradigms, alongside supervised learning and unsupervised learning.
+* [Audio](https://paperswithcode.com/methods/area/audio). [Audio signal processing](https://en.wikipedia.org/wiki/Audio_signal_processing) is a subfield of signal processing that is concerned with the electronic manipulation of audio signals. Audio signals are electronic representations of sound waves—longitudinal waves which travel through air, consisting of compressions and rarefactions.
+* [Sequential](https://paperswithcode.com/methods/area/sequential). [Sequential pattern mining](https://en.wikipedia.org/wiki/Sequential_pattern_mining) is a topic of data mining concerned with finding statistically relevant patterns between data examples where the values are delivered in a sequence. It is usually presumed that the values are discrete, and thus time series mining is closely related, but usually considered a different activity.
+* [Graphs](https://paperswithcode.com/methods/area/graphs). In computer science, a [graph](https://en.wikipedia.org/wiki/Graph_(abstract_data_type)) is an abstract data type that is meant to implement the undirected graph and directed graph concepts from the field of graph theory within mathematics. A graph data structure consists of a finite set of vertices, together with a set of unordered pairs of these vertices for an undirected graph or a set of ordered pairs for a directed graph. 
+ 
 ***
 
 ## References
@@ -641,7 +658,8 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
 * [Neural Network 101](https://neuralnetwork101.com). NeuralNetwork101.com. 
 * [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/). Jay Alammar.
-* [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute. 
+* [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute.
+* [Deep Learning Methods](https://www.wolfram.com/language/introduction-machine-learning/deep-learning-methods/). Wolfram Research. 
 * [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
 * [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and Alexander J. Smola.
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
