@@ -618,6 +618,8 @@ but currently, you will find that many applications use one of the following:
 
 ### Tensorflow
 
+TensorFlow has become the foremost popular Deep Learning framework. It supports multiple languages for creating deep learning models. Researchers of the Google brain team have developed this with the machine intelligence organization of Google.
+
 The latest version is [Tensorflow 2.0](https://www.tensorflow.org). 
 
 You can find all the Tensorflow documentation and learning resources [in this link](https://www.tensorflow.org/resources/learn-ml). 
@@ -632,6 +634,8 @@ More Tensorflow resources:
 
 ### Pytorch
 
+PyTorch is the prime software tool after tensorflow. It operates with a dynamically updated graph. It supports data parallelism and distributed learning models. PyTorch is better for small projects and prototyping. 
+
 The latest version is [Pytorch 1.13](https://pytorch.org). 
 
 You can find the Pytorch Learning Resources [in this link](https://pytorch.org/tutorials/). 
@@ -645,6 +649,8 @@ More Pytorch resources:
 
 ### Apache MXNet
 
+MXNet is another high-level library like [Keras](https://keras.io). It supports distributed computing. MXNet allows users to train networks over multiple GPU/CPU machines. 
+
 The latest version is [MXNet 1.9.1](https://mxnet.apache.org/versions/1.9.1/). 
  
 More Apache MXNet resources:
@@ -657,28 +663,31 @@ More Apache MXNet resources:
 
 ## Neural Network Applications
 
-Neural Networks are used in every field: data science, cybersecurity, aviation, education, health sciences,  manufacturing, geosciences, finances, to mention a few. 
+Neural Networks are used in every field: data science, cybersecurity, aviation, education, health sciences,  manufacturing, geosciences, and finances, to mention a few. 
 
 1. [Speech recognition](https://en.wikipedia.org/wiki/Speech_recognition). Speech recognition is an interdisciplinary subfield of computer science and computational linguistics that develops methodologies and technologies that enable the recognition and translation of spoken language into text by computers with the main benefit of searchability.
 
-2. [Facial recognition systems](https://en.wikipedia.org/wiki/Facial_recognition_system). A facial recognition system is a technology capable of matching a human face from a digital image or a video frame against a database of faces. Such a system is typically employed to authenticate users through ID verification services, and works by pinpointing and measuring facial features from a given image. Development began on similar systems in the 1960s, beginning as a form of computer application. Since their inception, facial recognition systems have seen wider uses in recent times on smartphones and in other forms of technology, such as robotics.
+2. [Facial recognition systems](https://en.wikipedia.org/wiki/Facial_recognition_system). A facial recognition system is a technology capable of matching a human face from a digital image or a video frame against a database of faces. Such a system is typically employed to authenticate users through ID verification services and works by pinpointing and measuring facial features from a given image. Development began on similar systems in the 1960s, beginning as a form of computer application. Since their inception, facial recognition systems have seen wider uses in recent times on smartphones and in other forms of technology, such as robotics.
 
-3. [Optical character recognition](https://en.wikipedia.org/wiki/Optical_character_recognition). Optical character recognition or optical character reader is the electronic or mechanical conversion of images of typed, handwritten or printed text into machine-encoded text, whether from a scanned document, a photo of a document, a scene-photo or from subtitle text superimposed on an image.
+3. [Optical character recognition](https://en.wikipedia.org/wiki/Optical_character_recognition). Optical character recognition or optical character reader is the electronic or mechanical conversion of images of typed, handwritten, or printed text into machine-encoded text, whether from a scanned document, a photo of a document, a scene photo or from subtitle text superimposed on an image.
 
 4. [Signature recognition](https://en.wikipedia.org/wiki/Signature_recognition). Signature recognition is an example of behavioral biometrics that identifies a person based on their handwriting. It can be operated in two different ways: Static: In this mode, users write their signature on paper, and after the writing is complete, it is digitized through an optical scanner or a camera to turn the signature image into bits
 
 5. [Machine translation](https://en.wikipedia.org/wiki/Machine_translation). Machine translation, sometimes referred to by the abbreviation MT, is a sub-field of computational linguistics that investigates the use of software to translate text or speech from one language to another.
 
-6. [Natural language generation](https://en.wikipedia.org/wiki/Natural_language_generation). Natural language generation is a software process that produces natural language output. In one of the most widely-cited survey of NLG methods, NLG is characterized as "the subfield of artificial intelligence and computational linguistics that is concerned with the construction of computer systems than can produce understandable texts in English or other human languages from some underlying non-linguistic representation of information".
+6. [Natural language generation](https://en.wikipedia.org/wiki/Natural_language_generation). Natural language generation is a software process that produces natural language output. In one of the most widely-cited surveys of NLG methods, NLG is characterized as "the subfield of artificial intelligence and computational linguistics that is concerned with the construction of computer systems that can produce understandable texts in English or other human languages from some underlying non-linguistic representation of information".
 
 7. [Text-to-image](https://en.wikipedia.org/wiki/Text-to-image_model). A text-to-image model is a machine learning model which takes as input a natural language description and produces an image matching that description. Such models began to be developed in the mid-2010s, as a result of advances in deep neural networks.
 
 8. [Automatic summarization](https://en.wikipedia.org/wiki/Automatic_summarization). Automatic summarization is the process of shortening a set of data computationally, to create a subset that represents the most important or relevant information within the original content. In addition to text, images and videos can also be summarized.
 
-9. [Behavioral analytics](https://en.wikipedia.org/wiki/Behavioral_analytics). Behavioral analysis focuses on understanding how consumers act and why, enabling accurate predictions about how they are likely to act in the future. It enables marketers to make the right offers to the right consumer segments at the right time. Behavioral analytics can be useful for authentication as for security purposes. 
+9. [Behavioral analytics](https://en.wikipedia.org/wiki/Behavioral_analytics). The behavioral analysis focuses on understanding how consumers act and why enabling accurate predictions about how they are likely to act in the future. It enables marketers to make the right offers to the right consumer segments at the right time. Behavioral analytics can be useful for authentication and security purposes. 
 
+10. [Object Detection](https://en.wikipedia.org/wiki/Object_detection). Object detection is a computer technology related to computer vision and image processing that deals with detecting instances of semantic objects of a certain class in digital images and videos. Well-researched domains of object detection include face detection and pedestrian detection. Object detection has applications in many areas of computer vision, including image retrieval and video surveillance.
 
+11. [Image segmentation](https://en.wikipedia.org/wiki/Image_segmentation). In digital image processing and computer vision, image segmentation is the process of partitioning a digital image into multiple image segments, also known as image regions or image objects. The goal of segmentation is to simplify and/or change the representation of an image into something that is more meaningful and easier to analyze.
 
+12. [Gesture recognition](https://en.wikipedia.org/wiki/Gesture_recognition). Gesture recognition is a topic in computer science and language technology with the goal of interpreting human gestures via mathematical algorithms. It is a subdiscipline of computer vision. Gestures can originate from any bodily motion or state, but commonly originate from the face or hand.
 
 
 ### Deep Neural Network Examples
@@ -687,14 +696,14 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 * [HuggingFace](https://huggingface.co) | [Tasks Library](https://huggingface.co/tasks) | [Models](https://huggingface.co/models)
 * [Transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)). A transformer is a deep learning model that adopts the mechanism of [self-attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)), differentially weighting the significance of each part of the input data. It is used primarily in the fields of natural language processing and computer vision. Examples: Google's [Bidirectional Encoder Representations from Transformers (BERT)](https://en.wikipedia.org/wiki/BERT_(language_model)), OpenAI's[Generative Pre-trained Transformer 3 (GPT-3)](https://en.wikipedia.org/wiki/GPT-3), Google's [Language Model for Dialogue Applications (LaMDA)](https://en.wikipedia.org/wiki/LaMDA)
 
-### Deep Neural Network by method (PaperWithCode)
+### Deep Neural Network by method (PapersWithCode (PWC))
 
-* [Computer Vision](https://paperswithcode.com/methods/area/computer-vision). [Computer vision](https://en.wikipedia.org/wiki/Computer_vision) is an interdisciplinary scientific field that deals with how computers can gain high-level understanding from digital images or videos. From the perspective of engineering, it seeks to understand and automate tasks that the human visual system can do.
-* [Natural Language Processing](https://paperswithcode.com/methods/area/natural-language-processing). [Natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.
-* [Reinforcement Learning](https://paperswithcode.com/methods/area/reinforcement-learning). [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning) is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward. Reinforcement learning is one of three basic machine learning paradigms, alongside supervised learning and unsupervised learning.
-* [Audio](https://paperswithcode.com/methods/area/audio). [Audio signal processing](https://en.wikipedia.org/wiki/Audio_signal_processing) is a subfield of signal processing that is concerned with the electronic manipulation of audio signals. Audio signals are electronic representations of sound waves—longitudinal waves which travel through air, consisting of compressions and rarefactions.
-* [Sequential](https://paperswithcode.com/methods/area/sequential). [Sequential pattern mining](https://en.wikipedia.org/wiki/Sequential_pattern_mining) is a topic of data mining concerned with finding statistically relevant patterns between data examples where the values are delivered in a sequence. It is usually presumed that the values are discrete, and thus time series mining is closely related, but usually considered a different activity.
-* [Graphs](https://paperswithcode.com/methods/area/graphs). In computer science, a [graph](https://en.wikipedia.org/wiki/Graph_(abstract_data_type)) is an abstract data type that is meant to implement the undirected graph and directed graph concepts from the field of graph theory within mathematics. A graph data structure consists of a finite set of vertices, together with a set of unordered pairs of these vertices for an undirected graph or a set of ordered pairs for a directed graph. 
+* [Computer Vision - PWC](https://paperswithcode.com/methods/area/computer-vision). [Computer vision](https://en.wikipedia.org/wiki/Computer_vision) is an interdisciplinary scientific field that deals with how computers can gain high-level understanding from digital images or videos. From the perspective of engineering, it seeks to understand and automate tasks that the human visual system can do.
+* [Natural Language Processing - PWC](https://paperswithcode.com/methods/area/natural-language-processing). [Natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.
+* [Reinforcement Learning - PWC](https://paperswithcode.com/methods/area/reinforcement-learning). [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning) is an area of machine learning concerned with how intelligent agents ought to take actions in an environment in order to maximize the notion of cumulative reward. Reinforcement learning is one of three basic machine learning paradigms, alongside supervised learning and unsupervised learning.
+* [Audio - PWC](https://paperswithcode.com/methods/area/audio). [Audio signal processing](https://en.wikipedia.org/wiki/Audio_signal_processing) is a subfield of signal processing that is concerned with the electronic manipulation of audio signals. Audio signals are electronic representations of sound waves—longitudinal waves which travel through air, consisting of compressions and rarefactions.
+* [Sequential - PWC](https://paperswithcode.com/methods/area/sequential). [Sequential pattern mining](https://en.wikipedia.org/wiki/Sequential_pattern_mining) is a topic of data mining concerned with finding statistically relevant patterns between data examples where the values are delivered in a sequence. It is usually presumed that the values are discrete, and thus time series mining is closely related, but usually considered a different activity.
+* [Graphs - PWC](https://paperswithcode.com/methods/area/graphs). In computer science, a [graph](https://en.wikipedia.org/wiki/Graph_(abstract_data_type)) is an abstract data type that is meant to implement the undirected graph and directed graph concepts from the field of graph theory within mathematics. A graph data structure consists of a finite set of vertices, together with a set of unordered pairs of these vertices for an undirected graph or a set of ordered pairs for a directed graph. 
  
 ***
 
