@@ -574,7 +574,7 @@ A [Capsule Neural Network](https://en.wikipedia.org/wiki/Capsule_neural_network)
 </p>
 </details>
 
-<details><summary>Self-organising (feature) map SOM (SOFM)</summary>
+<details><summary>Kohonen networks (KN) or Self-organising (feature) map SOM (SOFM)</summary>
 <p>
 
 ### Self-organising (feature) map SOM (SOFM) 
