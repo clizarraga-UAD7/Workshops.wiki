@@ -611,10 +611,12 @@ In artificial neural networks, [attention](https://en.wikipedia.org/wiki/Attenti
 There is a [wide variety of deep learning libraries](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software), 
 but currently, you will find that many applications use one of the following:
 
-* [Tensorflow](https://en.wikipedia.org/wiki/TensorFlow) developed by [Google Brain](https://en.wikipedia.org/wiki/Google_Brain), 
-* [Keras](https://keras.io), a user-friendly framework that works on top of Tensorflow 2.0.
-* [Pytorch](https://en.wikipedia.org/wiki/PyTorch) developed originally by [Meta AI](https://en.wikipedia.org/wiki/Meta_AI) and now under the umbrella of the [Linux Foundation](https://en.wikipedia.org/wiki/Linux_Foundation), and 
-* [Apache MXNet](https://en.wikipedia.org/wiki/Apache_MXNet).
+* [Tensorflow](https://www.tensorflow.org). TensorFlow is a free and open-source software library for machine learning and artificial intelligence. It can be used across a range of tasks but has a particular focus on training and inference of deep neural networks. TensorFlow was developed by the Google Brain team for internal Google use in research and production.
+* [Keras](https://keras.io). Keras is an open-source software library that provides a Python interface for artificial neural networks. Keras acts as an interface for the TensorFlow library.
+* [Pytorch](https://pytorch.org). PyTorch is a machine learning framework based on the Torch library, used for applications such as computer vision and natural language processing, originally developed by Meta AI and now part of the Linux Foundation umbrella. It is free and open-source software released under the modified BSD license. 
+* [Apache MXNet](https://mxnet.apache.org/versions/1.9.1/). Apache MXNet is an open-source deep learning software framework, used to train and deploy deep neural networks. It is scalable, allowing for fast model training and supports a flexible programming model and multiple programming languages. The MXNet library is portable and can scale to multiple GPUs as well as multiple machines. It was co-developed by Carlos Guestrin at University of Washington.
+* [Caffe](http://caffe.berkeleyvision.org). Caffe is a deep learning framework, originally developed at the University of California, Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface.
+* [Google JAX](https://jax.readthedocs.io/en/latest/). Google JAX is a machine learning framework for transforming numerical functions. It is described as bringing together a modified version of autograd and TensorFlow's XLA. It is designed to follow the structure and workflow of NumPy as closely as possible and works with various existing frameworks such as TensorFlow and PyTorch. 
 
 ### Tensorflow
 
