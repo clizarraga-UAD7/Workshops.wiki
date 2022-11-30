@@ -721,12 +721,19 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 * [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and Alexander J. Smola.
 * [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
 * [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
-* [PapersWithCode](https://paperswithcode.com). Free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
+* [PapersWithCode](https://paperswithcode.com). Free and open resource with Machine Learning papers, code, datasets, methods, and evaluation tables.
 
 ### Cheat Sheets
 
 * [CS-229 Machine Learning](https://stanford.edu/~shervine/teaching/cs-229/). Shervine Amidi, Stanford University; Afshine Amidi, MIT.
 * [CS-230 Deep Learning](https://stanford.edu/~shervine/teaching/cs-230/). Shervine Amidi, Stanford University; Afshine Amidi, MIT.
+
+### Research overview papers
+
+* [A guide to machine learning for biologists](https://www.nature.com/articles/s41580-021-00407-0). Greener, J. G., Kandathil, S. M., Moffat, L., & Jones, D. T. (2022). Nature Reviews Molecular Cell Biology, 23(1), 40-55. 
+* [A primer on deep learning in genomics](https://www.nature.com/articles/s41588-018-0295-5#Sec8). Zou, J., Huss, M., Abid, A., Mohammadi, P., Torkamani, A., & Telenti, A. (2019). Nature genetics, 51(1), 12-18.
+* [Deep learning for plant genomics and crop improvement](https://www.sciencedirect.com/science/article/pii/S1369526619301256). Wang, H., Cimen, E., Singh, N., & Buckler, E. (2020). Current opinion in plant biology, 54, 34-41.
+
 
 ***
 
