@@ -714,6 +714,7 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 * [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
 * [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
 * [Neural Network 101](https://neuralnetwork101.com). NeuralNetwork101.com. 
+* [Artificial Neural Networks Explained](https://blog.goodaudience.com/artificial-neural-networks-explained-436fcf36e75) | [Jupyter Notebook](https://github.com/AegeusZerium/DeepLearning/blob/master/Deep%20Learning/Artificial%20Neural%20Network.ipynb). Aegeus Zerium.
 * [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/). Jay Alammar.
 * [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute.
 * [Deep Learning Methods](https://www.wolfram.com/language/introduction-machine-learning/deep-learning-methods/). Wolfram Research. 
