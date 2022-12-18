@@ -259,6 +259,7 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 
 ## General References
 
+* [10 automated EDA libraries in one place](https://medium.com/geekculture/10-automated-eda-libraries-at-one-place-ea5d4c162bbb). Implementation of Exploratory Data Analysis libraries with a few lines of Python code.
 * [Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) Wikipedia article.
 * [Exploratory Data Analysis](https://www.epa.gov/caddis-vol4/exploratory-data-analysis). Causal Analysis/Diagnosis Decision Information System (CADDIS), U.S. Environmental Protection Agency.
 * [Exploratory Data Analysis](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf). Engineering Statistics Handbook. NIST.gov.
