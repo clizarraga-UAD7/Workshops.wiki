@@ -173,6 +173,19 @@ We continue with the Titanic dataset loaded into the dataframe `df`.
 
 ***
 
+## Low code EDA libraries
+
+Automated EDA packages can perform EDA in a few lines of Python code.
+
+Here is a small list of them:
+
+* [DTale](https://github.com/man-group/dtale). 
+* [Pandas Profiling](https://pandas-profiling.ydata.ai/docs/master/)
+* [sweeyviz](https://pypi.org/project/sweetviz/)
+* [autoviz]()
+
+***
+
 ## The Seaborn Visualization Library
 
 [**Please see Slides**](https://tinyurl.com/UAD7-EDA).
