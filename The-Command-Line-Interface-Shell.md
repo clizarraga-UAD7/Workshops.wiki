@@ -263,7 +263,10 @@ Please explore the possible text editors included in your system:
 * [Linux Commands Cheat Sheet. Option 1](https://www.guru99.com/linux-commands-cheat-sheet.html) 
 * [Linux Commands Cheat Sheet. Option 2](https://linuxconfig.org/linux-commands-cheat-sheet)
 
+
 **Other resources**
+
+* [Introduction to Command Line for Bioinformatics](https://ucdavis-bioinformatics-training.github.io/2021-March-Introduction-to-the-Command-Line-for-Bioinformatics/cli/command-line-intro1). UC Davis Bioinformatics Core. 
 * [Introduction to Linux](https://www.bu.edu/tech/files/2018/05/2018-Summer-Tutorial-Intro-to-Linux.pdf). Augustine Abaris. Boston University.
 * [Neuro Imaging Workshop](https://bitbucket.org/dpat/neuro4rii/src/main/). Dianne K. Patterson, UofA
 * [UNIX Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/). M.Stonebank@surrey.ac.uk.
