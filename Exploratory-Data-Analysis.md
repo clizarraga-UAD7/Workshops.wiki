@@ -181,8 +181,14 @@ Here is a small list of them:
 
 * [DTale](https://github.com/man-group/dtale). 
 * [Pandas Profiling](https://pandas-profiling.ydata.ai/docs/master/)
-* [sweeyviz](https://pypi.org/project/sweetviz/)
-* [autoviz]()
+* [sweetviz](https://github.com/fbdesignpro/sweetviz)
+* [autoviz](https://github.com/AutoViML/AutoViz)
+* [dataprep](https://github.com/sfu-db/dataprep)
+* [klib](https://github.com/akanz1/klib)
+* [dabl](https://amueller.github.io/dabl/dev/)
+* [speedML](https://github.com/Speedml/speedml)
+* [eda-viz](https://github.com/ajaymaity/eda-viz)
+* [datatile](https://github.com/polyaxon/datatile)
 
 ***
 
