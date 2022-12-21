@@ -7,7 +7,7 @@
 1. [Introduction to the Command Line Interface Shell](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
 1. [Unix Shell - Command Line Programming](https://github.com/clizarraga-UAD7/Workshops/wiki/UNIX-Shell---Command-Line-Programming)
 1. [Introduction to Github Wikis](https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis)
-1. [introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
+1. [Introduction to Github](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Github)
 1.  [Github Wikis and Github Pages](https://github.com/clizarraga-UAD7/Workshops/wiki/Github-Wikis-and-Github-Pages)
 1. [Introduction to Docker](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Docker)
 
@@ -21,6 +21,14 @@
 1. [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 1. [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
 1. [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
+
+***
+## Data Science in Geosciences
+
+* [Introduction to Geospatial Data Science](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-geo-data-sci.md)
+* [Cloud Native Data in Geosciences](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/cloud-native-data.md)
+* [Introduction to Xarray](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-xarray.md) | [Jupyter Notebook](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/JNBooks/XarrayExample1.ipynb)
+* [List of general Geo-Data Science Applications](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/geo-ds-reads.md)
 
 ***
 
