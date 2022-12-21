@@ -41,6 +41,21 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
 ***
+## Data Science in Geosciences
+
+* [Introduction to Geospacial Data Science](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-geo-data-sci.md)
+* [Cloud Native Data in Geosciences](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/cloud-native-data.md)
+* [Introduction to Xarray](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-xarray.md) | [Jupyter Notebook](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/JNBooks/XarrayExample1.ipynb)
+* [List of general Geo-Data Science Applications](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/geo-ds-reads.md)
+
+***
+
+## Presentations
+
+* [Introduction to Data Analysis & Visualization with Python](https://docs.google.com/presentation/d/1Z7kV-saWUejFH3HEZuz5LV7BmORzWph-LRa_at2Tqww/edit?usp=sharing) | [Jupyter Notebook](https://github.com/clizarraga-UAD7/Notebooks/blob/main/IntroDataAnalysis%26Viz.ipynb)
+* [Data-driven Decisions in Environmental and Earth Sciences](https://docs.google.com/presentation/d/1iEqEn1BF6Wb9GwYBOXfVKiXJqjHSUGhLvRH9m6kqQQg/edit?usp=sharing)
+
+***
 ## More online resources
 
 * [Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki). Data Science Institute. University of Arizona.
@@ -49,7 +64,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 11/26/2022 (C. Lizarraga)
+Last update: 12/20/2022 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
