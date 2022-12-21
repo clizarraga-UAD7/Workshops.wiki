@@ -43,7 +43,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 ## Data Science in Geosciences
 
-* [Introduction to Geospacial Data Science](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-geo-data-sci.md)
+* [Introduction to Geospatial Data Science](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-geo-data-sci.md)
 * [Cloud Native Data in Geosciences](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/cloud-native-data.md)
 * [Introduction to Xarray](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-xarray.md) | [Jupyter Notebook](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/JNBooks/XarrayExample1.ipynb)
 * [List of general Geo-Data Science Applications](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/geo-ds-reads.md)
@@ -58,7 +58,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 ## More online resources
 
-* [Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki). Data Science Institute. University of Arizona.
+* [Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki). Data Science Institute. The University of Arizona.
 * [Data Learning Resources](https://www.sesync.org/resources/data-learning-resources-0). SESYNC, University of Maryland. 
 
 ***
