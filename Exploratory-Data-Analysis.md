@@ -278,10 +278,17 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 
 ## General References
 
+### Exploratory Data Analysis
+
 * [10 automated EDA libraries in one place](https://medium.com/geekculture/10-automated-eda-libraries-at-one-place-ea5d4c162bbb). Implementation of Exploratory Data Analysis libraries with a few lines of Python code.
 * [Exploratory Data Analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) Wikipedia article.
 * [Exploratory Data Analysis](https://www.epa.gov/caddis-vol4/exploratory-data-analysis). Causal Analysis/Diagnosis Decision Information System (CADDIS), U.S. Environmental Protection Agency.
 * [Exploratory Data Analysis](https://www.itl.nist.gov/div898/handbook/toolaids/pff/eda.pdf). Engineering Statistics Handbook. NIST.gov.
+* [The Essential Data Science Reference Notebook](https://towardsdatascience.com/the-essential-data-science-reference-notebook-d71ebba922b6). Eric Onofrey. 
+
+
+### Data Visualization
+
 * [Introduction to Data Visualization](https://aeturrell.github.io/coding-for-economists/vis-intro.html#). Coding for Economists, Arthur Turrell. 
 * [Pandas Cookbook](https://pandas.pydata.org/docs/user_guide/cookbook.html?highlight=scaling)
 * [Seaborn Visualization Library Examples](https://seaborn.pydata.org/examples/index.html)
@@ -293,7 +300,7 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 ***
 
 Created: 01/30/2022 (C. Lizárraga); 
-Last update: 11/01/2022 (C. Lizárraga)
+Last update: 01/17/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
