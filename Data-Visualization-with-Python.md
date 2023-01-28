@@ -228,10 +228,16 @@ Plotnine has several plotting functions, we will only mention some.
 * [Plotnine documentation](https://plotnine.readthedocs.io/en/stable/api.html)
 * [Seaborn Documentation](https://seaborn.pydata.org/api.html) 
 
+#### More on Data Visualization
+
+* [Data Visualization. A practical introduction](https://socviz.co/index.html. Kieran Healy.
+* [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
+* [The misuse of colour in science communication](https://www.nature.com/articles/s41467-020-19160-7.pdf). Fabio Crameri, Grace E. Shephard and Philip J. Heron.
+
 ***
 
 Created: 04/04/2022 (C. Lizárraga);
-Last Update: 04/19/2022 (C. Lizárraga)
+Last Update: 01/27/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
