@@ -230,7 +230,7 @@ Plotnine has several plotting functions, we will only mention some.
 
 #### More on Data Visualization
 
-* [Data Visualization. A practical introduction](https://socviz.co/index.html. Kieran Healy.
+* [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
 * [The misuse of colour in science communication](https://www.nature.com/articles/s41467-020-19160-7.pdf). Fabio Crameri, Grace E. Shephard and Philip J. Heron.
 
