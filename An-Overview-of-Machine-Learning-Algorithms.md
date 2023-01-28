@@ -499,6 +499,7 @@ print(rsearch.best_score_)
 
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.
 - [Machine Learning Tutorial](https://techvidvan.com/tutorials/machine-learning-tutorial/). TechVidvan.
+- [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained). DAIR.AI (Democratizing Artificial Intelligence Research, Education, and Technologies).
 - [Scikit-Learn Library](https://scikit-learn.org/stable/). 
 - [What is Scikit-Learn](https://databasecamp.de/en/python-coding/scikit-learns). DatabaseCamp.de.
 - [Introduction to Machine Learning](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning). 
@@ -506,7 +507,7 @@ print(rsearch.best_score_)
 ***
 
 Created: 11/14/2022<br>
-Last update: 11/25/2022
+Last update: 01/27/2023
 
 Carlos Lizárraga
 
