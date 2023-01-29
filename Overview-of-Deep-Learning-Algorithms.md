@@ -711,18 +711,19 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 
 ## References
 
-* [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
-* [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education.
-* [Neural Network 101](https://neuralnetwork101.com). NeuralNetwork101.com. 
 * [Artificial Neural Networks Explained](https://blog.goodaudience.com/artificial-neural-networks-explained-436fcf36e75) | [Jupyter Notebook](https://github.com/AegeusZerium/DeepLearning/blob/master/Deep%20Learning/Artificial%20Neural%20Network.ipynb). Aegeus Zerium.
 * [A Visual and Interactive Guide to the Basics of Neural Networks](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/). Jay Alammar.
-* [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute.
+* [Deep Learning](https://en.wikipedia.org/wiki/Deep_learning#Neural_networks). Wikipedia. 
+* [Deep Learning](https://www.ibm.com/cloud/learn/deep-learning). IBM Cloud Education. 
 * [Deep Learning Methods](https://www.wolfram.com/language/introduction-machine-learning/deep-learning-methods/). Wolfram Research. 
-* [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
 * [Dive into Deep Learning](https://d2l.ai/index.html). Aston Zhang, Zachary C. Lipton,  Mu Li,  and Alexander J. Smola.
-* [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
-* [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
+* [Neural Network 101](https://neuralnetwork101.com). NeuralNetwork101.com.
 * [PapersWithCode](https://paperswithcode.com). Free and open resource with Machine Learning papers, code, datasets, methods, and evaluation tables.
+* [Python Machine Learning, 3rd. Ed.](https://github.com/rasbt/python-machine-learning-book-3rd-edition), Sebastian Raschka,  and Vahid Mirjalili.
+* [The Neural Network Zoo](https://www.asimovinstitute.org/neural-network-zoo/). Fjodor Van Veen, The Asimov Institute.
+* [The Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Roberts, Daniel A. and Yaida, Sho and Hanin, Boris.
+* [Three Perspectives on Deep Learning](https://greydanus.github.io/2016/08/05/what-is/). Sam Greydanus. 
+* [Understanding Deep Learning](https://udlbook.github.io/udlbook/). Simon J.D. Prince. 
 
 ### Cheat Sheets
 
