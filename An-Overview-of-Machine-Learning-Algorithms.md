@@ -6,7 +6,7 @@
 
 ***
 
-### [A Python for Data Science Refresher](https://tinyurl.com/DataAnalysisPython)
+### Please see: [A Python for Data Science Refresher](https://tinyurl.com/DataAnalysisPython)
 
 ***
 
@@ -14,7 +14,7 @@
 
 1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data.
 
-There are two main types of supervised learning problems: they are classification that involves predicting a class label and regression that involves predicting a numerical value.
+There are two main types of supervised learning problems: they are classification which involves predicting a class label and regression which involves predicting a numerical value.
 
 * Classification: Supervised learning problem that involves predicting a class label.
 * Regression: Supervised learning problem that involves predicting a numerical label.
@@ -34,14 +34,14 @@ Ex. classification of images. Using images that are already assigned to a class,
 
 2. [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures in order to be able to classify the data into groups that have the same properties as far as possible. 
 
-There are many types of unsupervised learning, although there are two main problems that are often encountered by a practitioner: they are clustering that involves finding groups in the data and density estimation that involves summarizing the distribution of data.
+There are many types of unsupervised learning, although there are two main problems that are often encountered by a practitioner: they are clustering which involves finding groups in the data and density estimation which involves summarizing the distribution of data.
 
 * Clustering: Unsupervised learning problem that involves finding groups in data.
 * Density Estimation: Unsupervised learning problem that involves summarizing the distribution of data.
 
 Clustering and density estimation may be performed to learn about the patterns in the data.
 
-Additional unsupervised methods may also be used, such as visualization that involves graphing or plotting data in different ways and projection methods that involves reducing the dimensionality of the data.
+Additional unsupervised methods may also be used, such as visualization whichinvolves graphing or plotting data in different ways and projection methods which involves reducing the dimensionality of the data.
 
 * Visualization: Unsupervised learning problem that involves creating plots of data.
 * Projection: Unsupervised learning problem that involves creating lower-dimensional representations of data.
@@ -55,7 +55,7 @@ Ex. when you want to divide customers into groups based on common characteristic
 
 3.[Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). The main difference is that the model does not need much data to train. It learns structures by being rewarded for desired behaviors and punished for bad ones.
 
-The use of an environment means that there is no fixed training dataset, rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
+The use of an environment means that there is no fixed training dataset, but rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
 
 <p><img src="https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/08/Reinforcement-Learning-in-ML-TV.jpg" height= 300><br>
 
@@ -65,9 +65,9 @@ The use of an environment means that there is no fixed training dataset, rather 
 
 4. [Semi-Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision#Semi-supervised_learning). It is a mixture of [supervised](https://en.wikipedia.org/wiki/Supervised_learning) learning and [unsupervised](https://en.wikipedia.org/wiki/Unsupervised_learning) learning. The model has a relatively small data set with labels available and a much larger data set with unlabeled data. The goal is to learn relationships from the small amount of labeled information and test those relationships in the unlabeled data set to learn from them.
 
-5. [Self-Supervised Learning](https://en.wikipedia.org/wiki/Self-supervised_learning). It learns from unlabeled sample [data](https://en.wikipedia.org/wiki/Data). It can be regarded as an intermediate form between [supervised](https://en.wikipedia.org/wiki/Supervised_learning) and [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning). It is based on an [artificial neural network](https://en.wikipedia.org/wiki/Artificial_neural_network) or other model such as a [decision list](https://en.wikipedia.org/wiki/Decision_list). The model learns in two steps. First, the task is solved based on pseudo-labels which help to initialize the model parameters. Second, the actual task is performed with supervised or unsupervised learning. Self-supervised learning has produced promising results in recent years and has found practical application in [audio processing](https://en.wikipedia.org/wiki/Audio_signal_processing) and is being used by [Facebook](https://en.wikipedia.org/wiki/Facebook) and others for [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition).
+5. [Self-Supervised Learning](https://en.wikipedia.org/wiki/Self-supervised_learning). It learns from the unlabeled sample [data](https://en.wikipedia.org/wiki/Data). It can be regarded as an intermediate form between [supervised](https://en.wikipedia.org/wiki/Supervised_learning) and [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning). It is based on an [artificial neural network](https://en.wikipedia.org/wiki/Artificial_neural_network) or other models such as a [decision list](https://en.wikipedia.org/wiki/Decision_list). The model learns in two steps. First, the task is solved based on pseudo-labels which help to initialize the model parameters. Second, the actual task is performed with supervised or unsupervised learning. Self-supervised learning has produced promising results in recent years and has found practical application in [audio processing](https://en.wikipedia.org/wiki/Audio_signal_processing) and is being used by [Facebook](https://en.wikipedia.org/wiki/Facebook) and others for [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition).
 
-6. [Multi-Instance Learning](https://en.wikipedia.org/wiki/Multiple_instance_learning). It is a type of [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning). Instead of receiving a set of instances which are individually labeled, the learner receives a set of labeled bags, each containing many instances. In the simple case of multiple-instance [binary classification](https://en.wikipedia.org/wiki/Binary_classification), a bag may be labeled negative if all the instances in it are negative. On the other hand, a bag is labeled positive if there is at least one instance in it which is positive. From a collection of labeled bags, the learner tries to either (i) induce a concept that will label individual instances correctly or (ii) learn how to label bags without inducing the concept.
+6. [Multi-Instance Learning](https://en.wikipedia.org/wiki/Multiple_instance_learning). It is a type of [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning). Instead of receiving a set of instances that are individually labeled, the learner receives a set of labeled bags, each containing many instances. In the simple case of multiple-instance [binary classification](https://en.wikipedia.org/wiki/Binary_classification), a bag may be labeled negative if all the instances in it are negative. On the other hand, a bag is labeled positive if there is at least one instance in it that is positive. From a collection of labeled bags, the learner tries to either (i) induce a concept that will label individual instances correctly or (ii) learn how to label bags without inducing the concept.
 
 #### [Statistical Inference](https://en.wikipedia.org/wiki/Statistical_inference). 
 
@@ -76,7 +76,7 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Statistical_inference)
 
-8. [Concept Learning](https://en.wikipedia.org/wiki/Concept_learning). Concept learning is a strategy which requires a learner to compare and contrast groups or categories that contain concept-relevant features with groups or categories that do not contain concept-relevant features. 
+8. [Concept Learning](https://en.wikipedia.org/wiki/Concept_learning). Concept learning is a strategy that requires a learner to compare and contrast groups or categories that contain concept-relevant features with groups or categories that do not contain concept-relevant features. 
 <p><img src="https://blogs.kcl.ac.uk/aflkings/files/2018/08/what-is-a-concept-map-768x650.gif" height=300><br> 
 
 [Image credit: King's Academy](https://blogs.kcl.ac.uk/aflkings/students-directing-their-own-learning/concept-mapping/)
@@ -93,7 +93,7 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 #### Learning Techniques
 
-10. [Multi-Task Learning](https://en.wikipedia.org/wiki/Multi-task_learning).  Multiple learning tasks are solved at the same time, while exploiting commonalities and differences across tasks.
+10. [Multi-Task Learning](https://en.wikipedia.org/wiki/Multi-task_learning).  Multiple learning tasks are solved at the same time while exploiting commonalities and differences across tasks.
 <p><img src="https://miro.medium.com/max/1130/1*iMoxNEoJQgYTj1eyZWYypw.webp" height=300><br> 
 
 [Image credit: Sebastian Ruder](https://ruder.io/multi-task/)
