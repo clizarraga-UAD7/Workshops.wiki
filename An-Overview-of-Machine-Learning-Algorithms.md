@@ -72,17 +72,17 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Statistical_inference)
 
-7. [Concept Learning](https://en.wikipedia.org/wiki/Concept_learning). Concept learning is a strategy which requires a learner to compare and contrast groups or categories that contain concept-relevant features with groups or categories that do not contain concept-relevant features. 
+8. [Concept Learning](https://en.wikipedia.org/wiki/Concept_learning). Concept learning is a strategy which requires a learner to compare and contrast groups or categories that contain concept-relevant features with groups or categories that do not contain concept-relevant features. 
 <p><img src="https://blogs.kcl.ac.uk/aflkings/files/2018/08/what-is-a-concept-map-768x650.gif" height=300><br> 
 
 [Image credit: King's Academy](https://blogs.kcl.ac.uk/aflkings/students-directing-their-own-learning/concept-mapping/)
 
-8. [Deductive Reasoning](https://en.wikipedia.org/wiki/Deductive_reasoning). It is the mental process of drawing deductive [inferences](https://en.wikipedia.org/wiki/Inference). An inference is deductively [valid](https://en.wikipedia.org/wiki/Validity_(logic)) if its conclusion follows logically from its [premises](https://en.wikipedia.org/wiki/Premise), i.e. if it is impossible for the premises to be true and the conclusion to be false.
+9. [Deductive Reasoning](https://en.wikipedia.org/wiki/Deductive_reasoning). It is the mental process of drawing deductive [inferences](https://en.wikipedia.org/wiki/Inference). An inference is deductively [valid](https://en.wikipedia.org/wiki/Validity_(logic)) if its conclusion follows logically from its [premises](https://en.wikipedia.org/wiki/Premise), i.e. if it is impossible for the premises to be true and the conclusion to be false.
 <p><img src="https://oercommons.s3.amazonaws.com/media/courseware/openstax/m49013/CNX_Psych_02_01_Reasoning.jpg" height=300><br> 
 
 [Image credit: OER Commons](https://www.oercommons.org/courseware/module/15299/student/?task=3)
 
-9. [Transductive Learning](https://en.wikipedia.org/wiki/Transduction_(machine_learning)). In logic, statistical inference, and supervised learning, transduction or transductive inference is reasoning from observed, specific (training) cases to specific (test) cases. In contrast, induction is reasoning from observed training cases to general rules, which are then applied to the test cases.
+10. [Transductive Learning](https://en.wikipedia.org/wiki/Transduction_(machine_learning)). In logic, statistical inference, and supervised learning, transduction or transductive inference is reasoning from observed, specific (training) cases to specific (test) cases. In contrast, induction is reasoning from observed training cases to general rules, which are then applied to the test cases.
 <p><img src="https://machinelearningmastery.com/wp-content/uploads/2017/08/Relationship-between-Induction-Deduction-and-Transduction.png" height=300><br> 
 
 [Image credit: Jason Brownlee - Machine Learning Mastery](https://machinelearningmastery.com/transduction-in-machine-learning/)
@@ -113,7 +113,7 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 ## Classical Machine Learning
 
-<p><img src="https://github.com/clizarraga-UAD7/MLWorkshops/blob/main/images/ML-map.jpeg?raw=true" width=640>
+<p><img src="https://github.com/clizarraga-UAD7/MLWorkshops/blob/main/images/ML-map.jpeg?raw=true" width=600>
 
 Classical Machine Learning Methods can be classified into 3 major paradigms:
 
