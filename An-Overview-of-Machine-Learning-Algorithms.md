@@ -113,9 +113,17 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 ## Classical Machine Learning
 
-Classical Machine Learning Methods can be classified into 3 major classes:
+<p><img src="https://github.com/clizarraga-UAD7/MLWorkshops/blob/main/images/ML-map.jpeg?raw=true" width=640>
 
-[Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input.
+Classical Machine Learning Methods can be classified into 3 major paradigms:
+
+* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). 
+* [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning)
+* [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
+
+## Supervised Learning
+
+In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input.
 
 Example problems are [classification](https://en.wikipedia.org/wiki/Statistical_classification) and [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis).
 
@@ -131,10 +139,16 @@ The most widely used learning algorithms are:
 * [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network) ([Multilayer perceptron](https://en.wikipedia.org/wiki/Multilayer_perceptron))
 * [Similarity learning](https://en.wikipedia.org/wiki/Similarity_learning)
 
+## Unsupervised Learning
 
-- [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). In [unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html), the algorithms learn to detect regularity or patterns from untagged data.
+In [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning), the algorithms learn to detect regularity or patterns from untagged data.
 
-Some of the most common algorithms used in unsupervised learning include: (1) Clustering, (2) Anomaly detection, (3) Approaches for learning latent variable models. Each approach uses several methods as follows:
+Some of the most common algorithms used in unsupervised learning include: 
+1. Clustering, 
+2. Anomaly detection,
+3. Approaches for learning latent variable models. 
+
+Each approach uses several methods as follows:
 
 * [Clustering](https://en.wikipedia.org/wiki/Data_clustering) methods include: 
 [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering),
@@ -150,8 +164,13 @@ Some of the most common algorithms used in unsupervised learning include: (1) Cl
 * Approaches for learning [latent variable models](https://en.wikipedia.org/wiki/Latent_variable_model) such as 
 [Expectation–maximization algorithm](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) (EM),  [Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics)), and  [Blind signal separation](https://en.wikipedia.org/wiki/Blind_signal_separation) techniques ([Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis), [Independent component analysis](https://en.wikipedia.org/wiki/Independent_component_analysis), [Non-negative matrix factorization](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization), [Singular value decomposition](https://en.wikipedia.org/wiki/Singular_value_decomposition))
 
-    
-- [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data.
+### Weak Supervised Learning
+   
+- [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited, or imprecise set of data used in supervised training for labeling large amounts of training data.
+
+## Reinforcement Learning
+
+Reinforcement learning (RL) is an area of [machine learning](https://en.wikipedia.org/wiki/Machine_learning) concerned with how [intelligent agents](https://en.wikipedia.org/wiki/Intelligent_agent) ought to take [actions](https://en.wikipedia.org/wiki/Action_selection) in an environment in order to maximize the notion of [cumulative reward](https://en.wikipedia.org/wiki/Reward-based_selection).
 
 Examples of reinforcement learning algorithms:
 * [Monte Carlo](https://en.wikipedia.org/wiki/Monte_Carlo_method)
@@ -161,6 +180,7 @@ Examples of reinforcement learning algorithms:
 * [Deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning)
 
 ***
+
 ### Using the Scikit-Learn to build ML models.
 
 
@@ -169,9 +189,9 @@ Examples of reinforcement learning algorithms:
 [Image credit: Scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 
 
-Scikit-learn is a machine learning library for the Python. It features various [classification](https://en.wikipedia.org/wiki/Statistical_classification), [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis), [cluster analysis](https://en.wikipedia.org/wiki/Cluster_analysis), and efficient tools for [data mining](https://en.wikipedia.org/wiki/Data_mining) and [data analysis](https://en.wikipedia.org/wiki/Data_analysis). It’s built on [NumPy](https://en.wikipedia.org/wiki/NumPy), [SciPy](https://en.wikipedia.org/wiki/SciPy), and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
+Scikit-learn is a machine-learning library for Python. It features various [classification](https://en.wikipedia.org/wiki/Statistical_classification), [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis), [cluster analysis](https://en.wikipedia.org/wiki/Cluster_analysis), and efficient tools for [data mining](https://en.wikipedia.org/wiki/Data_mining) and [data analysis](https://en.wikipedia.org/wiki/Data_analysis). It’s built on [NumPy](https://en.wikipedia.org/wiki/NumPy), [SciPy](https://en.wikipedia.org/wiki/SciPy), and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
 
-#### Steps in building a ML Model
+#### Steps in building an ML Model
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/MLProcess.png?raw=true">
 
@@ -199,7 +219,7 @@ Getting the data ready before the model is fitted.
 
 * [Standarization](https://en.wikipedia.org/wiki/Standard_score)
 
-Standardize’s the features by removing the mean and scaling to unit variance.
+Standardize the features by removing the mean and scaling to unit variance.
 
 _Function:_ [sklearn.preprocessing.StandardScaler](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html)
 
@@ -507,7 +527,7 @@ print(rsearch.best_score_)
 ***
 
 Created: 11/14/2022<br>
-Last update: 01/27/2023
+Last update: 02/01/2023
 
 Carlos Lizárraga
 
