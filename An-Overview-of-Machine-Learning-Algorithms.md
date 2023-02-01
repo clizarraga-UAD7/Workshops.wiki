@@ -6,6 +6,10 @@
 
 ***
 
+### [A Python for Data Science Refresher](https://tinyurl.com/DataAnalysisPython)
+
+***
+
 #### Learning Problems
 
 1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data.
