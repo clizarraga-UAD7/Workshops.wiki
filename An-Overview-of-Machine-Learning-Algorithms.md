@@ -105,7 +105,7 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 [Image credit: Purnasai Gudikandula - Medium](https://purnasaigudikandula.medium.com/deep-view-on-transfer-learning-with-iamge-classification-pytorch-5cf963939575)
 
 13. [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning). This method uses multiple learning algorithms to obtain better [predictive performance](https://en.wikipedia.org/wiki/Predictive_inference) than could be obtained from any of the constituent learning algorithms alone.
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Ensemble_Aggregation.png/800px-Ensemble_Aggregation.png" height=300><br> 
+<p><img src="" height=400><br> 
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Ensemble_learning)
 
