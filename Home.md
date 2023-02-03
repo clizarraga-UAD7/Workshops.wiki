@@ -34,6 +34,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Introduction to Python for Data Science](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Python-for-Data-Science) - RezBaz AZ 2022.  
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
+* [Outlier Detection and Anomalies Detection](https://github.com/clizarraga-UAD7/Workshops/wiki/Outlier-analysis-and-anomalies-detection).
 * [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
 * [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 * [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
