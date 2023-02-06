@@ -81,7 +81,7 @@ In these cases, we can use the [interquartile range IQR](https://en.wikipedia.or
 
 Tukey suggested computing the [_five number summary_](https://en.wikipedia.org/wiki/Five-number_summary) of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution.
 
-Turkey also gives a criteria for defining outlier data. If _Q1_, and _Q3_ are the first and third quartile positions, the interquartile range _IQR = Q3 - Q1_ , then an _outlier value_ will fall below _Q1 - 1.5 IQR_ or above _Q3 + 1.5 IQR_.
+Tukey also gives a criteria for defining outlier data. If _Q1_, and _Q3_ are the first and third quartile positions, the interquartile range _IQR = Q3 - Q1_ , then an _outlier value_ will fall below _Q1 - 1.5 IQR_ or above _Q3 + 1.5 IQR_.
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Boxplot_vs_PDF.svg/704px-Boxplot_vs_PDF.svg.png" width=680>
 
