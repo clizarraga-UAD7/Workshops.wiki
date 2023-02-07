@@ -1,4 +1,6 @@
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/2012_08_05_030_Tomaten.jpg/800px-2012_08_05_030_Tomaten.jpg" width=680>
+<p><img src="https://images.unsplash.com/photo-1501889376319-c566cdb374b4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1473&q=80" width=680>
+
+(Image credit: [Veronica Benavides, Unsplash.com](https://unsplash.com/photos/W6NGECt_yE4))
 
 When modeling, it is important to clean the data sample to ensure that the observations best represent the problem.
 
@@ -86,8 +88,47 @@ Tukey also gives a criteria for defining outlier data. If _Q1_, and _Q3_ are the
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Boxplot_vs_PDF.svg/704px-Boxplot_vs_PDF.svg.png" width=680>
 
 
+We can define an additional Tukey outer fences, lower outer fence _Q1 - 3.0 IQR_ and the upper outer fence above _Q3 + 3.0 IQR_.
 
- 
+```
+#Tukey's method 
+
+def tukeys_method(df, variable):
+    #Takes two parameters: dataframe & variable of interest as string
+    q1 = df[variable].quantile(0.25)
+    q3 = df[variable].quantile(0.75)
+    # Interquartile range
+    iqr = q3-q1
+    # Inner and outer fences
+    inner_fence = 1.5*iqr
+    outer_fence = 3*iqr
+    
+    #inner fence lower and upper end
+    inner_fence_le = q1-inner_fence
+    inner_fence_ue = q3+inner_fence
+    # shorter notation
+    ifl, ifu = inner_fence_le, inner_fence_ue
+    
+    #outer fence lower and upper end
+    outer_fence_le = q1-outer_fence
+    outer_fence_ue = q3+outer_fence
+    # shorter notation
+    ofl, ofu = outer_fence_le, outer_fence_ue
+    
+    # Initial empty lists
+    outliers_prob = []
+    outliers_poss = []
+
+    for index, x in enumerate(df[variable]):
+        if x <= outer_fence_le or x >= outer_fence_ue:
+            outliers_prob.append(index)
+    for index, x in enumerate(df[variable]):
+        if x <= inner_fence_le or x >= inner_fence_ue:
+            outliers_poss.append(index)
+    return outliers_prob, outliers_poss, ifl, ifu, ofl, ofu
+        
+
+```
 
 
 ***
