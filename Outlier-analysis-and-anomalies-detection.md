@@ -130,9 +130,36 @@ def tukeys_method(df, variable):
 
 ```
 
+## Cook's distance
+
+In [statistics](https://en.wikipedia.org/wiki/Statistics), Cook's distance or Cook's D is a commonly used estimate of the [influence](https://en.wikipedia.org/wiki/Influential_observation) of a data point when performing a least-squares [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis). In a practical [ordinary least squares](https://en.wikipedia.org/wiki/Ordinary_least_squares) analysis, Cook's distance can be used in several ways: to indicate influential data points that are particularly worth checking for validity; or to indicate regions of the design space where it would be good to be able to obtain more data points. It is named after the American statistician [R. Dennis Cook](https://en.wikipedia.org/wiki/R._Dennis_Cook), who introduced the concept in 1977.
+
+## Isolation Forest
+
+[Isolation Forest](https://en.wikipedia.org/wiki/Isolation_forest) is an algorithm for data [anomaly detection](https://en.wikipedia.org/wiki/Anomaly_detection). It detects anomalies using isolation (how far a data point is from the rest of the data). This method deviates from the mainstream philosophy that underpinned most existing anomaly detectors at the time. Instead of profiling all normal instances before anomalies are identified, Isolation Forest detects anomalies using [binary trees](https://en.wikipedia.org/wiki/Binary_tree). The algorithm has a linear time complexity with a low constant and a low memory requirement, which works well with high-volume data.
+
 
 ***
 
-Created: 02-02-2023 (C. Lizárraga); Updated: 02-05-2023 (C. Lizárraga).
+## Jupyter Notebook example
+
+Please see: [Outlier Detection](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/OutlierDetection.ipynb)
+
+
+***
+
+## More resources
+
+* [Detecting And Treating Outliers In Python — Part 1](https://towardsdatascience.com/detecting-and-treating-outliers-in-python-part-1-4ece5098b755). Alicia Horsch. 
+* [How to Remove Outliers for Machine Learning](https://machinelearningmastery.com/how-to-use-statistics-to-identify-outliers-in-data/). Jason Brownlee. 
+* [Identify Outliers With Pandas, Statsmodels, and Seaborn](https://medium.com/swlh/identify-outliers-with-pandas-statsmodels-and-seaborn-2766103bf67c). Amanda Iglesias Moreno.
+* [Handbook of Anomaly Detection: With Python Outlier Detection](https://medium.com/dataman-in-ai/handbook-of-anomaly-detection-with-python-outlier-detection-1-introduction-c8f30f71961c). Chris Kuo. 
+* [4 Automatic Outlier Detection Algorithms in Python](https://machinelearningmastery.com/model-based-outlier-detection-and-removal-in-python/). Jason Brownlee. 
+* [5 Ways to Detect Outliers/Anomalies That Every Data Scientist Should Know (https://towardsdatascience.com/5-ways-to-detect-outliers-that-every-data-scientist-should-know-python-code-70a54335a623). Will Badr.
+
+
+***
+
+Created: 02-02-2023 (C. Lizárraga); Updated: 02-09-2023 (C. Lizárraga).
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
