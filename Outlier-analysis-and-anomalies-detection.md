@@ -75,13 +75,15 @@ print('Non-outlier observations: %d' % len(outliers_removed))
 
 ## Interquartile Range Method
 
+
+
 There will be cases when we do not know the type of [probability distribution](https://en.wikipedia.org/wiki/Probability_distribution) of a dataset, or the data does not follow a [Gaussian distribution](https://en.wikipedia.org/wiki/Normal_distribution).
 
 In these cases, we can use the [interquartile range IQR](https://en.wikipedia.org/wiki/Interquartile_range), used extensively in producing [boxplots](https://en.wikipedia.org/wiki/Box_plot) to measure the spread of data by using [quartiles](https://en.wikipedia.org/wiki/Quartile) and defined as _IQR = Q3 - Q1_.
 
 [John W. Tukey](https://en.wikipedia.org/wiki/John_Tukey) wrote the book Exploratory Data Analysis in 1977, where he held that too much emphasis in statistics was placed on statistical hypothesis testing and more emphasis needed to be placed on using data to suggest hypotheses to test. Exploratory Data Analysis does not need any previous assumption on the statistical distribution of the underlying data.
 
-Tukey suggested computing the [_five number summary_](https://en.wikipedia.org/wiki/Five-number_summary) of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution.
+Tukey suggested computing the [_five-number summary_](https://en.wikipedia.org/wiki/Five-number_summary) of numerical data: the two extremes (maximum and minimum), the median, and the quartiles since they are defined for all empirical distribution. There is also a [_Seven-number summary_](https://en.wikipedia.org/wiki/Seven-number_summary), being an extension of the five-number summary.
 
 Tukey also gives a criteria for defining outlier data. If _Q1_, and _Q3_ are the first and third quartile positions, the interquartile range _IQR = Q3 - Q1_ , then an _outlier value_ will fall below _Q1 - 1.5 IQR_ or above _Q3 + 1.5 IQR_.
 
