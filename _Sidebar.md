@@ -17,7 +17,7 @@
 1. [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 1. [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
 1. [Exploratory Data Analysis with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Exploratory-Data-Analysis)
-1. [Outlier Detection and Anomalies Detection](https://github.com/clizarraga-UAD7/Workshops/wiki/Outlier-analysis-and-anomalies-detection).
+1. [Outlier Analysis and Anomalies Detection](https://github.com/clizarraga-UAD7/Workshops/wiki/Outlier-analysis-and-anomalies-detection).
 1. [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 1. [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 1. [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
@@ -26,10 +26,7 @@
 ***
 ## Data Science in Geosciences
 
-* [Introduction to Geospatial Data Science](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-geo-data-sci.md)
-* [Cloud Native Data in Geosciences](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/cloud-native-data.md)
-* [Introduction to Xarray](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/intro-xarray.md) | [Jupyter Notebook](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/JNBooks/XarrayExample1.ipynb)
-* [List of general Geo-Data Science Applications](https://github.com/clizarraga-UAD7/geo-datascience/blob/main/geo-ds-reads.md)
+* [Data Science Tools and Methods in Earth Sciences](https://github.com/clizarraga-UAD7/geo-datascience2)
 
 ***
 
