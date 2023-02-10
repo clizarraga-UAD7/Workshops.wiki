@@ -34,11 +34,11 @@ Machine learning algorithms are used in a wide variety of current applications, 
 
 ![Scikit-learn](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Scikit_learn_logo_small.svg/260px-Scikit_learn_logo_small.svg.png)
 
-In Python there is [Scikit-learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org) and [SciPy](https://scipy.org/).  It features a lot of machine learning algorithms such as support vector machines, random forests, as well as a lot of utilities for general pre- and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
+In Python, there is [Scikit-learn](https://scikit-learn.org/stable/) Library for solving machine learning problems built on top of [Numpy](https://numpy.org) and [SciPy](https://scipy.org/).  It features a lot of machine learning algorithms such as support vector machines, and random forests, as well as a lot of utilities for general pre-and post-processing of data. There is a large set of [worked examples](https://scikit-learn.org/stable/auto_examples/index.html) we can use to adapt them to whatever is our case.
 
 Scikit-learn's implementation of [neural networks](https://en.wikipedia.org/wiki/Neural_network) is limited. Unlike scikit-learn, [TensorFlow](https://www.tensorflow.org) and [PyTorch](https://pytorch.org) allow you to use a custom architecture, and they support [GPUs](https://en.wikipedia.org/wiki/Graphics_processing_unit) for a massive training scale.
 
-There is also a well known specialized Python library dedicated to [digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing) called [scikit-image](https://scikit-image.org/). It includes algorithms for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation), [geometric transformations](https://en.wikipedia.org/wiki/Geometric_transformation), color space manipulation, [image analysis](https://en.wikipedia.org/wiki/Image_analysis), [filtering](https://en.wikipedia.org/wiki/Filter_(signal_processing)), morphology, [feature detection](https://en.wikipedia.org/wiki/Feature_(computer_vision)), and more.
+There is also a well-known specialized Python library dedicated to [digital image processing](https://en.wikipedia.org/wiki/Digital_image_processing) called [scikit-image](https://scikit-image.org/). It includes algorithms for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation), [geometric transformations](https://en.wikipedia.org/wiki/Geometric_transformation), color space manipulation, [image analysis](https://en.wikipedia.org/wiki/Image_analysis), [filtering](https://en.wikipedia.org/wiki/Filter_(signal_processing)), morphology, [feature detection](https://en.wikipedia.org/wiki/Feature_(computer_vision)), and more.
 
 Scikit-Learn also provides a collection of datasets for learning machine learning, that can be accessed thru the function [`sklearn.datasets`](https://scikit-learn.org/stable/datasets.html). 
 
@@ -51,13 +51,13 @@ Scikit-Learn also provides a collection of datasets for learning machine learnin
 Classical Machine Learning Methods can be classified into 3 major classes:
 * [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input. 
 * [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). In [unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html), the algorithms learn to detect regularity or patterns from untagged data.  
-* [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in a supervised training for labeling large amounts of training data. 
+* [Weak Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision). This process lands between supervised and unsupervised learning methods. It occurs when there is only a noisy, limited or imprecise set of data used in supervised training for labeling large amounts of training data. 
 
 ***
 
 ### Supervised Machine Learning Algorithms
 
-1. **Classification**. Classification are algorithms for predicting to which set of items’, class or category an object belongs to.
+1. **Classification**. Classification is an algorithm for predicting to which set of items, class,es or categories an object belongs to.
 > Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
 > [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning) | [Examples](https://scikit-learn.org/stable/modules/tree.html)  <br>
 > [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) | [Examples](https://scikit-learn.org/stable/modules/neighbors.html) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%207.jpg))<br>
@@ -87,7 +87,7 @@ Classical Machine Learning Methods can be classified into 3 major classes:
 * [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall). 
 * Precision = TP/(TP + FP), is the ratio of the correctly identified positive cases to all the predicted positive cases. 
 * Recall = TP/(TP + FN), also known as sensitivity, is the ratio of the correctly identified positive cases to all the actual positive cases.
-* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics).  Accuracy is a statistical measure which is defined as the quotient of correct predictions (both True positives (TP) and True negatives (TN)) made by a classifier divided by the sum of all predictions made by the classifier, including False positves (FP) and False negatives (FN). Accuracy = (TP + TN)/(TP + TN + FP + FN).
+* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics).  Accuracy is a statistical measure that is defined as the quotient of correct predictions (both True positives (TP) and True negatives (TN)) made by a classifier divided by the sum of all predictions made by the classifier, including False positives (FP) and False negatives (FN). Accuracy = (TP + TN)/(TP + TN + FP + FN).
 * [F1-score](https://en.wikipedia.org/wiki/F-score). F1 = 2(Precision * Recall)/(Precision + Recall) = 2TP/(2TP + FP + FN).
 * [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
 * The [Confusion Matrix](https://en.wikipedia.org/wiki/Confusion_matrix), is a specific table layout that allows visualization of the performance of an algorithm
@@ -114,7 +114,7 @@ More on [Evaluation Metrics in Scikit-Learn](https://scikit-learn.org/stable/mod
 
 ### Unsupervised Machine Learning Algorithms
 
-3. **Dimensionality reduction**, is a transformation of data set from a high-dimensional space into a low-dimensional space, so that this representation preserves the meaningful properties of the original data. Dimensionality reduction is common in fields that deal with large numbers of observations and/or large numbers of variables, such as [signal processing](https://en.wikipedia.org/wiki/Signal_processing), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [neuroinformatics](https://en.wikipedia.org/wiki/Neuroinformatics), and [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics).
+3. **Dimensionality reduction**, is a transformation of data set from a high-dimensional space into a low-dimensional space so that this representation preserves the meaningful properties of the original data. Dimensionality reduction is common in fields that deal with large numbers of observations and/or large numbers of variables, such as [signal processing](https://en.wikipedia.org/wiki/Signal_processing), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [neuroinformatics](https://en.wikipedia.org/wiki/Neuroinformatics), and [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics).
 
 Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction): <br>
 > [Linear Discriminant Analysis - LDA](https://en.wikipedia.org/wiki/Linear_discriminant_analysis) | [Examples](https://scikit-learn.org/stable/modules/lda_qda.html) <br>
@@ -160,9 +160,9 @@ Some examples of [Dimensionality Reduction Algorithms](https://en.wikipedia.org/
 
 ## Reinforcement Learning
 
-**Reinforcement learning** is third Machine Learning paradigm, alongside supervised learning and unsupervised learning.
+**Reinforcement learning** is the third Machine Learning paradigm, alongside supervised learning and unsupervised learning.
 
-Reinforcement learning focus is on finding a balance between exploration (of uncharted territory) and exploitation (of current knowledge).
+Reinforcement learning focus on finding a balance between exploration (of uncharted territory) and exploitation (of current knowledge).
 
 > Some examples of [Reinforcement Learning Algorithms](https://en.wikipedia.org/wiki/Reinforcement_learning):  <br>
 > [Monte Carlo method](https://en.wikipedia.org/wiki/Monte_Carlo_method)   <br> 
@@ -180,7 +180,7 @@ Reinforcement learning focus is on finding a balance between exploration (of unc
 
 ## Ensemble Learning
 
-[Ensemble learning](https://en.wikipedia.org/wiki/Ensemble_learning) uses a combination of algorithms to improve its  prediction performance. 
+[Ensemble learning](https://en.wikipedia.org/wiki/Ensemble_learning) uses a combination of algorithms to improve its prediction performance. 
 Examples of [Ensemble learning algorithms](https://scikit-learn.org/stable/modules/ensemble.html):
 * [Random Forest](https://en.wikipedia.org/wiki/Random_forest) ([Examples](https://scikit-learn.org/stable/modules/ensemble.html#forests-of-randomized-trees)) is an ensemble learning algorithm used for classification and regression ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2033.jpg)).
 
