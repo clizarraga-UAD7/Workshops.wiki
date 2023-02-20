@@ -84,7 +84,7 @@ We enlist some functions which are useful in a EDA. We will find some function p
 
 ### Sidetable Library for Pandas 
 <details>
-  <summary>**Optional** (Click me)</summary>
+  <summary>Optional (Click me)</summary>
 
 
 There is another library we can use in doing Exploratory Data Analysis, this is the [Sidetable Library](https://github.com/chris1610/sidetable) written by Chris Moffitt. 
@@ -237,7 +237,7 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 
 ### Seaborn objects interface
 <details>
-  <summary>**Optional** (Click me)</summary>
+  <summary>Optional (Click me)</summary>
   
 The `seaborn.objects` are a new interface for making Seaborn plots. It offers a more consistent and flexible API, comprising a collection of composable classes for transforming and plotting data.
 
