@@ -82,7 +82,10 @@ We enlist some functions which are useful in a EDA. We will find some function p
 
 ***
 
-### Sidetable Library for Pandas
+### Sidetable Library for Pandas 
+<details>
+  <summary>(Optional) Click me</summary>
+
 
 There is another library we can use in doing Exploratory Data Analysis, this is the [Sidetable Library](https://github.com/chris1610/sidetable) written by Chris Moffitt. 
 
@@ -170,6 +173,8 @@ We continue with the Titanic dataset loaded into the dataframe `df`.
 | `df.stb.subtotal()`| Adds a Grand Total label.  |
 
 (Please see more details in the [sidetable documentation](https://github.com/chris1610/sidetable))
+
+</details>
 
 ***
 
@@ -300,7 +305,7 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 ***
 
 Created: 01/30/2022 (C. Lizárraga); 
-Last update: 01/17/2023 (C. Lizárraga)
+Last update: 02/20/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
