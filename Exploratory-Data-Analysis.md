@@ -235,6 +235,8 @@ There are [several types of graphics that we can produce with Seaborn](https://s
 | [sns.pairplot()](https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot) | Plot pairwise relationships in a dataset |
 | [sns.joint.plot()](https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot) | Draw a plot of two variables with bivariate and univariate graphs |
 
+***
+
 ### Seaborn objects interface
 <details>
   <summary>Optional (Click me)</summary>
@@ -276,6 +278,7 @@ The `seaborn.objects`are composed of classes, being  [Plot](https://seaborn.pyda
 </details>
 
 ***
+
 ### Jupyter Notebook Examples
 
 * [Exploratory Data Analysis with Seaborn & Seaborn.objects](https://github.com/clizarraga-UAD7/Notebooks/blob/main/ExploratoryDataAnalysis-Seaborn.ipynb)
