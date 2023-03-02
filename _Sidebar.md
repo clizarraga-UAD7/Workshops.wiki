@@ -32,7 +32,7 @@
 
 ***
 
-[Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki)
+* [Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 
