@@ -23,7 +23,10 @@
 1. [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
 1. [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
-<p>[Machine Learning Resources](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
+***
+
+* [Machine Learning Resources](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
+* [Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki)
 
 ***
 ## Data Science in Geosciences
@@ -32,9 +35,7 @@
 
 ***
 
-* [Digital Learning Resources Library](https://github.com/ua-data7/LearningResources/wiki)
 
-***
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
