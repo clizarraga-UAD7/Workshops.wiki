@@ -31,6 +31,18 @@ Here you will find a collection of getting started Workshops prepared by the sta
 
 ## Python for Data Science
 
+#### Description.
+
+[Python](https://www.python.org/) is the [top programming language](https://www.tiobe.com/tiobe-index/) used in general and in [Data Science](https://www.ibm.com/topics/data-science). This workshop for beginners, focuses in skill development in [data wrangling](https://en.wikipedia.org/wiki/Data_wrangling) for carrying out an [exploratory data analysis](https://en.wikipedia.org/wiki/Exploratory_data_analysis) using the basic Python libraries [NumPy](https://numpy.org/) and [Pandas](https://pandas.pydata.org/) and the visualization libraries [Matplotlib](https://matplotlib.org/) and [Seaborn](https://seaborn.pydata.org/).
+
+#### Learning goals
+* Use [Jupyter Notebooks](https://jupyter.org/) in [Google Colab](https://colab.research.google.com/) as an [integrated development environment](https://en.wikipedia.org/wiki/Integrated_development_environment) for programming in Python. 
+* Recognize a basic [set of Pandas functions](https://pandas.pydata.org/docs/reference/index.html#api) for data manipulation and visualization.
+* Implement basic plots with [Matplotlib](https://matplotlib.org/stable/gallery/index) and [Seaborn](https://seaborn.pydata.org/examples/index.html): relational plots, distribution plots, categorical plots, multiplot grids.
+* Interpret [Time Series](https://en.wikipedia.org/wiki/Time_series) analysis and forecasting limits.
+
+#### Topics covered
+
 * [Introduction to Python for Data Science](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Python-for-Data-Science) - RezBaz AZ 2022.  
 * [Jupyter Notebooks](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
 * [Pandas for Data Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Pandas-for-Data-Analysis)
@@ -38,7 +50,6 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Outlier Analysis and Anomalies Detection](https://github.com/clizarraga-UAD7/Workshops/wiki/Outlier-analysis-and-anomalies-detection).
 * [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 * [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
-* [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
 * [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
 ***
