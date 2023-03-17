@@ -16,7 +16,8 @@ Among all visualization libraries for Python, we enlist some of the most popular
 
 * [**Altair**](https://altair-viz.github.io). Altair is a declarative statistical visualization library for Python, based on [Vega](https://vega.github.io/vega/) and [Vega-Lite](https://vega.github.io/vega-lite/). 
 * [**Bokeh**](https://bokeh.org). Bokeh is a Python library for creating interactive visualizations for modern web browsers.
-* [**Ggplot**](https://github.com/yhat/ggpy). Ggplot is a Python implementation of the grammar of graphics [ggplot2](https://ggplot2.tidyverse.org). Ggplot is not necessary a feature by feature equivalent of ggplot2, but does have some overlap.  
+* [**Ggplot**](https://github.com/yhat/ggpy). Ggplot is a Python implementation of the grammar of graphics [ggplot2](https://ggplot2.tidyverse.org). Ggplot is not necessary a feature by feature equivalent of ggplot2, but does have some overlap. 
+* [**HoloViews**](https://holoviews.org). HoloViews is an [open-source](https://github.com/holoviz/holoviews/blob/main/LICENSE.txt) Python library designed to make data analysis and visualization seamless and simple.
 * [**Matplotlib**](https://matplotlib.org/stable/index.html). Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.
 * [**Plotly**](https://plotly.com/python/). Plotly's Python graphing library makes interactive, publication-quality graphs.
 * [**Plotnine**](https://plotnine.readthedocs.io/en/stable/index.html). plotnine is an implementation of a grammar of graphics in Python, it is based on [ggplot2](https://ggplot2.tidyverse.org) used in R programming language.
@@ -237,10 +238,10 @@ Plotnine has several plotting functions, we will only mention some.
 ***
 
 Created: 04/04/2022 (C. Lizárraga);
-Last Update: 01/27/2023 (C. Lizárraga)
+Last Update: 03/16/2023 (C. Lizárraga)
 
 
-<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
 
