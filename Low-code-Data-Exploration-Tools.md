@@ -17,6 +17,7 @@ There is significant number of these type of tools, that we will review:
 
 * [**DataPrep**](https://github.com/sfu-db/dataprep) | [Documentation](https://docs.dataprep.ai). DataPrep.EDA is the fastest and the easiest EDA (Exploratory Data Analysis) tool in Python. It allows you to understand a Pandas/Dask DataFrame with a few lines of code in seconds.
 
+* [**AutoViz**](https://github.com/AutoViML/AutoViz). Automatically Visualize any dataset, any size with a single line of code. Now you can save these interactive charts as HTML files automatically with the "html" setting.
 
 ***
 
@@ -34,6 +35,7 @@ There is significant number of these type of tools, that we will review:
 * [Lux API Examples](https://lux-api.readthedocs.io/en/latest/source/reference/gallery.html).
 * [DataPrep.EDA: Task-Centric Exploratory Data Analysis for Statistical Modeling in Python (Paper)](https://arxiv.org/pdf/2104.00841.pdf)
 * [DataPrep Demo Jupyter Notebook](https://colab.research.google.com/drive/1U_-pAMcne3hK1HbMB3kuEt-093Np_7Uk?usp=sharing#scrollTo=-WouiN_3bGHF)
+* [Autoviz: The Key to Effortless Data Visualization](https://medium.com/datadriveninvestor/autoviz-the-key-to-effortless-data-visualization-4b930b0c5ad9). Emine Bozkus. DataDrivenInvestor, Medium.
 
 ***
 
