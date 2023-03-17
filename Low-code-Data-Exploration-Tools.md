@@ -21,13 +21,15 @@ There is significant number of these type of tools, that we will review:
 
 ## References:
 
-* [11 Open Source Data Exploration Tools You Need to Know in 2023](https://odsc.medium.com/11-open-source-data-exploration-tools-you-need-to-know-in-2023-f66d212ee077). OSDC - Open Data Science. Medium.
+* [11 Open Source Data Exploration Tools You Need to Know in 2023](https://odsc.medium.com/11-open-source-data-exploration-tools-you-need-to-know-in-2023-f66d212ee077). OSDC - Open Data Science, Medium.
+* [ydata-profiling Examples](https://ydata-profiling.ydata.ai/docs/master/pages/getting_started/examples.html).
+* [Auditing Data Quality with Pandas Profiling](https://medium.com/ydata-ai/auditing-data-quality-with-pandas-profiling-b1bf1919f856). Fabiana Clemente. YData, Medium.
 * [Powerful EDA (Exploratory Data Analysis) in just two lines of code using Sweetviz](https://towardsdatascience.com/powerful-eda-exploratory-data-analysis-in-just-two-lines-of-code-using-sweetviz-6c943d32f34). Francois Bertrand. Towards Data Science, Medium.
 * [Sweetviz Examples in Google Collab](https://colab.research.google.com/drive/1-md6YEwcVGWVnQWTBirQSYQYgdNoeSWg?usp=sharing#scrollTo=G21pkLoO73kK).
 
 ***
 
-Created: 03-16-2023; Updated: 03-16-2023
+Created: 03/16/2023; Updated: 03/16/2023
 
 Carlos Lizárraga <br>
 Data Science Institute<br>
