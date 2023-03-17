@@ -50,6 +50,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Low-code Data Exploration Tools](https://github.com/clizarraga-UAD7/Workshops/wiki/Low-code-Data-Exploration-Tools)
 * [Outlier Analysis and Anomalies Detection](https://github.com/clizarraga-UAD7/Workshops/wiki/Outlier-analysis-and-anomalies-detection)
 * [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
+* [Introduction to Time Series Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Time-Series-Analysis)
 * [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 * [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
@@ -73,7 +74,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 03/16/2023 (C. Lizarraga)
+Last update: 03/17/2023 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
