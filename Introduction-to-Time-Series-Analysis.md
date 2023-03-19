@@ -36,7 +36,7 @@ The difference between _seasonality_ and _cycles_ is that _seasonality_ is alway
 
 If the series is not stationary then we make the data to be stationary with some method or test.
 
-Rolling Statistics and Dickey-Fuller Test.
+### Rolling Statistics and Dickey-Fuller Test.
 
 These two tests are performed to check the stationarity of the time series.
 
