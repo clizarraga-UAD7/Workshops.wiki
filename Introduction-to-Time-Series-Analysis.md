@@ -1,6 +1,6 @@
 ## Time Series 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Random-data-plus-trend-r2.png" width=840>
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Random-data-plus-trend-r2.png" width=640>
 
 ***
 
@@ -18,7 +18,33 @@ Time series analysis comprises methods for analyzing time series data in order t
 Before we begin describing time series, we describe a list of basic concepts:
 * [Trend](https://en.wikipedia.org/wiki/Linear_trend_estimation): It refers to whether data values increase or decrease with time.
 
-<img src="https://miro.medium.com/v2/resize:fit:880/format:webp/1*jnPFDtShRTmusY0Tmp37fA.png" width=300>
+[<img src="https://gml.noaa.gov/webdata/ccgg/trends/co2_data_mlo.png" width=480>](https://gml.noaa.gov/ccgg/trends/)
+
+* [Seasonality](https://en.wikipedia.org/wiki/Seasonality) and [cycles](https://en.wikipedia.org/wiki/Solar_cycle): Seasonality is a repeated behavior of data that occurs on the regular interval of time. It means that there are patterns that repeat themselves after some interval of the period then we call it seasonality.
+
+[<img src="https://gml.noaa.gov/webdata/ccgg/trends/co2_trend_mlo.png" width=480>](https://gml.noaa.gov/ccgg/trends/)
+
+The difference between _seasonality_ and _cycles_ is that _seasonality_ is always has a fixed and a known frequency. The _cycles_ also have rise and fall peaks but not a fixed frequency. The Solar cycle duration is nearly 11 years.
+
+[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Solar_Cycle_25_prediction_and_progression.png/576px-Solar_Cycle_25_prediction_and_progression.png" width=480>](https://en.wikipedia.org/wiki/Solar_cycle_25)
+
+* Variations and Irregularities. The variation and irregular patterns are not fixed frequency patterns and they are or short duration and non-repeating.
+
+* [Stationary and Non-Stationary](https://en.wikipedia.org/wiki/Stationary_process). A stationary process has the property that the mean, variance and autocorrelation structure do not change over time. 
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Stationarycomparison.png/480px-Stationarycomparison.png" width=480>
+
+If the series is not stationary then we make the data to be stationary with some method or test.
+
+Rolling Statistics and Dickey-Fuller Test.
+
+These two tests are performed to check the stationarity of the time series.
+
+The Rolling statistics is that we check of [moving average](https://en.wikipedia.org/wiki/Moving_average) and moving variance of the series that it varies with time or not. It is a kind of visual type test result.
+
+The [Dickey-Fuller test](https://en.wikipedia.org/wiki/Dickey%E2%80%93Fuller_test) is a type of hypothesis test in which the test statistic value is smaller than the p-value then we will reject the null hypothesis. The null hypothesis in this is time series is non-stationary.
+
+
 
 
 ***
