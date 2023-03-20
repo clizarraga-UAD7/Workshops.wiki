@@ -49,6 +49,10 @@ The [Dickey-Fuller test](https://en.wikipedia.org/wiki/Dickey%E2%80%93Fuller_tes
 
 ***
 
+Please see the corresponding [Jupyter Notebook Example for Time Series Analysis](https://github.com/clizarraga-UAD7/Notebooks/blob/main/IntroTimeSeriesAnalysis.ipynb).
+
+***
+
 ## References
 
 * [Understand Time Series Components with Python](https://pub.towardsai.net/understand-time-series-components-with-python-4bc3e2ba1189). Amit Chauhan. Towards AI, Medium.
