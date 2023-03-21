@@ -45,7 +45,22 @@ The Rolling statistics is that we check of [moving average](https://en.wikipedia
 The [Dickey-Fuller test](https://en.wikipedia.org/wiki/Dickey%E2%80%93Fuller_test) is a type of hypothesis test in which the test statistic value is smaller than the p-value then we will reject the null hypothesis. The null hypothesis in this is time series is non-stationary.
 
 
+## Time series Forecasting
 
+
+### Moving Averages
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lissage_sinus_bruite_moyenne_glissante.svg/640px-Lissage_sinus_bruite_moyenne_glissante.svg.png" width=480>
+
+In [statistics](https://en.wikipedia.org/wiki/Statistics), a moving average (rolling average or running average) is a calculation to analyze data points by creating a series of [averages](https://en.wikipedia.org/wiki/Average) of different subsets of the full data set. It is also called a moving mean (MM)[[1]](https://en.wikipedia.org/wiki/Moving_average#cite_note-1) or rolling mean and is a type of [finite impulse response](https://en.wikipedia.org/wiki/Finite_impulse_response) filter. Variations include: [simple](https://en.wikipedia.org/wiki/Moving_average#Simple_moving_average), [cumulative](https://en.wikipedia.org/wiki/Moving_average#Cumulative_moving_average), or [weighted](https://en.wikipedia.org/wiki/Moving_average#Weighted_moving_average) and the [exponential moving average](https://en.wikipedia.org/wiki/Exponential_smoothing) forms. 
+
+### The Moving Average Model
+
+The [moving average model](https://en.wikipedia.org/wiki/Moving-average_model) in time series analysis smoothens the time series curve by computing the average of all the data points in a fixed-width sliding window and replacing those points with the computed value. The sliding window size (w) is fixed, and the window moves with a specified stride over the data, creating a new series from the average values.
+
+Together with the [autoregressive (AR) model](https://en.wikipedia.org/wiki/Autoregressive_model), the moving-average model is a special case and key component of the more general [ARMA](https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model) and [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) models of [time series](https://en.wikipedia.org/wiki/Time_series),[[3]](https://en.wikipedia.org/wiki/Moving-average_model#cite_note-3) which have a more complicated stochastic structure. Contrary to the AR model, the finite MA model is always [stationary](https://en.wikipedia.org/wiki/Stationary_process).
+
+The moving-average model should not be confused with the [moving average](https://en.wikipedia.org/wiki/Moving_average), a distinct concept despite some similarities.
 
 ***
 
@@ -56,6 +71,7 @@ Please see the corresponding [Jupyter Notebook Example for Time Series Analysis]
 ## References
 
 * [Understand Time Series Components with Python](https://pub.towardsai.net/understand-time-series-components-with-python-4bc3e2ba1189). Amit Chauhan. Towards AI, Medium.
+* [A Practical Introduction to Moving Average Time Series Model](https://www.projectpro.io/article/moving-average-time-series-model/716). ProjectPro, Iconiq. 
 
 ***
 
