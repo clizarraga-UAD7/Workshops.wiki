@@ -77,7 +77,19 @@ In [statistics](https://en.wikipedia.org/wiki/Statistics), a moving average (rol
 
 The [moving average model](https://en.wikipedia.org/wiki/Moving-average_model) in time series analysis smoothens the time series curve by computing the average of all the data points in a fixed-width sliding window and replacing those points with the computed value. The sliding window size (w) is fixed, and the window moves with a specified stride over the data, creating a new series from the average values.
 
-Together with the [autoregressive (AR) model](https://en.wikipedia.org/wiki/Autoregressive_model), the moving-average model is a special case and key component of the more general [ARMA](https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model) and [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) models of [time series](https://en.wikipedia.org/wiki/Time_series),[[3]](https://en.wikipedia.org/wiki/Moving-average_model#cite_note-3) which have a more complicated stochastic structure. Contrary to the AR model, the finite MA model is always [stationary](https://en.wikipedia.org/wiki/Stationary_process).
+Together with the [autoregressive (AR) model](https://en.wikipedia.org/wiki/Autoregressive_model), the moving-average model is a special case and key component of the more general [ARMA](https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model) and [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) models of [time series](https://en.wikipedia.org/wiki/Time_series), which have a more complicated stochastic structure. Contrary to the AR model, the finite [MA](https://en.wikipedia.org/wiki/Moving_average) model is always [stationary](https://en.wikipedia.org/wiki/Stationary_process).
+
+The [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) method is similar to a linear regression equation where the prediction depends on the _(p,d,q)_ parameters of the ARIMA model. 
+
+* _p_: is the number of [Auto-Regressive (AR)](https://en.wikipedia.org/wiki/Autoregressive_model) terms. For example, if _p=3_, the predictor for _y(t)_ will be the terms _y(t-1), y(t-2),_ and _y(t-3)_.
+* _q_: is the order of the [Moving Average (MA)](https://en.wikipedia.org/wiki/Moving_average). For example, if _q=3_, the terms for estimating the predictor _y(t)_ will be the terms _y(t-1), y(t-2),_ and _y(t-3)_.
+* _d_: is the number of differentiations to produce a stationary time series. 
+
+To determine the values of _p_ and _q_, a graphic method can be used involving the following:
+* The [Autocorrelation Function (ACF)](https://en.wikipedia.org/wiki/Autocorrelation), which compares the correlation between two consecutive values but with a lag.
+* The [Partial Autocorrelation Function (PACF)](https://en.wikipedia.org/wiki/Partial_autocorrelation_function), which measures the association degree between _y(t)_ and _y(t-p)_.
+ 
+The values of _p_ and _q_ are integer numbers, and they can be obtained from the plots of ACF and PACF. This happens when these graphs cross the _ 1.96 σ_ line, where _σ_ is the standard deviation. The crossing of ACF gives information about _q_ and the PACF gives the information about _p_.
 
 The moving-average model should not be confused with the [moving average](https://en.wikipedia.org/wiki/Moving_average), a distinct concept despite some similarities.
 
