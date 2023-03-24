@@ -23,7 +23,7 @@ Some of the main topics in time series analysis and forecasting include:
 * [Frequency domain analysis](https://en.wikipedia.org/wiki/Frequency_domain): This topic covers the Fourier analysis and other frequency domain techniques to explore and extract the hidden periodicities in time series data.
 * [Stationarity and non-stationarity](https://en.wikipedia.org/wiki/Stationary_process): This topic covers the concepts of stationarity, non-stationarity, and how to test and transform time series data to meet the stationarity assumption.
 * [Autocorrelation](https://en.wikipedia.org/wiki/Autocorrelation) and [cross-correlation](https://en.wikipedia.org/wiki/Cross-correlation): This topic covers the concepts of autocorrelation and cross-correlation functions and how to use them to detect and measure the relationship between lagged values of a time series.
-* [Time series models](https://en.wikipedia.org/wiki/Time_series#Models): This topic covers the different types of time series models such as [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average), SARIMA, and [exponential smoothing models](https://en.wikipedia.org/wiki/Exponential_smoothing) and how to estimate and diagnose them.
+* [Time series models](https://en.wikipedia.org/wiki/Time_series#Models): This topic covers the different types of time series models such as [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average), [Seasonal ARIMA](https://machinelearningmastery.com/sarima-for-time-series-forecasting-in-python/), and [exponential smoothing models](https://en.wikipedia.org/wiki/Exponential_smoothing) and how to estimate and diagnose them.
 * [Forecasting](https://en.wikipedia.org/wiki/Forecasting): This topic covers the various methods and techniques used for forecasting future values of a time series, such as [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average), [exponential smoothing](https://en.wikipedia.org/wiki/Exponential_smoothing), and [neural network models](https://en.wikipedia.org/wiki/Neural_network).
 * Model selection and validation: This topic covers the methods and techniques for selecting the best time series model for a particular data set and how to validate the performance of the selected model.
 * [Multivariate time series analysis](https://en.wikipedia.org/wiki/Multivariate_random_variable): This topic covers the analysis of time series data that involve multiple variables, such as [VAR](https://en.wikipedia.org/wiki/Vector_autoregression) and [VECM](https://en.wikipedia.org/wiki/Error_correction_model) models.
@@ -89,9 +89,17 @@ To determine the values of _p_ and _q_, a graphic method can be used involving t
 * The [Autocorrelation Function (ACF)](https://en.wikipedia.org/wiki/Autocorrelation), which compares the correlation between two consecutive values but with a lag.
 * The [Partial Autocorrelation Function (PACF)](https://en.wikipedia.org/wiki/Partial_autocorrelation_function), which measures the association degree between _y(t)_ and _y(t-p)_.
  
-The values of _p_ and _q_ are integer numbers, and they can be obtained from the plots of ACF and PACF. This happens when these graphs cross the _ 1.96 σ_ line, where _σ_ is the standard deviation. The crossing of ACF gives information about _q_ and the PACF gives the information about _p_.
+The values of _p_ and _q_ are integer numbers, and they can be obtained from the plots of ACF and PACF. This happens when these graphs cross the _1.96 σ_ line, where _σ_ is the standard deviation. The crossing of ACF gives information about _q_ and the PACF gives the information about _p_.
 
-The moving-average model should not be confused with the [moving average](https://en.wikipedia.org/wiki/Moving_average), a distinct concept despite some similarities.
+We will work each case: the autoregression AR and moving averages MA and then integrate them in the ARIMA model. 
+
+The [Akaike Information Criterion (AIC)](https://en.wikipedia.org/wiki/Akaike_information_criterion) will be used to select the best model. The best model is the one that has the lowest AIC value. 
+
+After this, with the best ARIMA model we will construct the Time Series Model (Tmax and Tmin).
+
+If the time series has some seasonality component, then it is better to apply the [SARIMA](https://machinelearningmastery.com/sarima-for-time-series-forecasting-in-python/) model.
+
+📝 The moving-average model should not be confused with the [moving average](https://en.wikipedia.org/wiki/Moving_average), a distinct concept despite some similarities.
 
 ***
 
