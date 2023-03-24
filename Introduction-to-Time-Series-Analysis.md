@@ -13,6 +13,25 @@ A time series is very frequently plotted via a [run chart](https://en.wikipedia.
 Time series analysis comprises methods for analyzing time series data in order to extract meaningful statistics and other characteristics of the data. Time series forecasting is the use of a [model](https://en.wikipedia.org/wiki/Model_(abstract)) to predict future values based on previously observed values.
 
 ***
+
+Time series analysis and forecasting is a branch of statistics that deals with analyzing and predicting the patterns and trends in time series data. 
+
+Some of the main topics in time series analysis and forecasting include:
+
+* Time series data: This topic covers the different types of time series data and how to collect, organize, and visualize them.
+* [Time domain analysis](https://en.wikipedia.org/wiki/Time_domain): This topic covers the basic time domain techniques such as trend analysis, seasonality, and cyclical patterns.
+* [Frequency domain analysis](https://en.wikipedia.org/wiki/Frequency_domain): This topic covers the Fourier analysis and other frequency domain techniques to explore and extract the hidden periodicities in time series data.
+* [Stationarity and non-stationarity](https://en.wikipedia.org/wiki/Stationary_process): This topic covers the concepts of stationarity, non-stationarity, and how to test and transform time series data to meet the stationarity assumption.
+* [Autocorrelation](https://en.wikipedia.org/wiki/Autocorrelation) and [cross-correlation](https://en.wikipedia.org/wiki/Cross-correlation): This topic covers the concepts of autocorrelation and cross-correlation functions and how to use them to detect and measure the relationship between lagged values of a time series.
+* [Time series models](https://en.wikipedia.org/wiki/Time_series#Models): This topic covers the different types of time series models such as [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average), SARIMA, and [exponential smoothing models](https://en.wikipedia.org/wiki/Exponential_smoothing) and how to estimate and diagnose them.
+* [Forecasting](https://en.wikipedia.org/wiki/Forecasting): This topic covers the various methods and techniques used for forecasting future values of a time series, such as [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average), [exponential smoothing](https://en.wikipedia.org/wiki/Exponential_smoothing), and [neural network models](https://en.wikipedia.org/wiki/Neural_network).
+* Model selection and validation: This topic covers the methods and techniques for selecting the best time series model for a particular data set and how to validate the performance of the selected model.
+* [Multivariate time series analysis](https://en.wikipedia.org/wiki/Multivariate_random_variable): This topic covers the analysis of time series data that involve multiple variables, such as [VAR](https://en.wikipedia.org/wiki/Vector_autoregression) and [VECM](https://en.wikipedia.org/wiki/Error_correction_model) models.
+
+Overall, time series analysis and forecasting is a vast and important area of study that has many practical applications in fields such as economics, finance, engineering, and environmental sciences.
+
+***
+
 ### Components of a Time Series
 
 Before we begin describing time series, we describe a list of basic concepts:
