@@ -1,7 +1,7 @@
 ## Low-code Time Series Analysis and Forecasts
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Air_Passenger_numbers_from_1949_to_1961.jpg/640px-Air_Passenger_numbers_from_1949_to_1961.jpg" width=640>
-
+<img src="https://gml.noaa.gov/webdata/ccgg/trends/co2_trend_mlo.png" width=480>
+<img src="https://gml.noaa.gov/webdata/ccgg/trends/co2_data_mlo.png" width=480>
 ***
 Low-code time series analysis refers to using low-code platforms to perform analysis and modeling of time series data. Time series data refers to data that is collected over time, such as stock prices, temperature readings, or web traffic.
 
