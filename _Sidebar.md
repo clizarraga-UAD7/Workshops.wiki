@@ -21,6 +21,7 @@
 1. [Outlier Analysis and Anomalies Detection](https://github.com/clizarraga-UAD7/Workshops/wiki/Outlier-analysis-and-anomalies-detection).
 1. [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 1. [Introduction to Time Series Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Time-Series-Analysis)
+1. [Low-code Time Series Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Low-code-Time-Series-Analysis)
 1. [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 1. [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 1. [Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
