@@ -3,7 +3,9 @@
 <img src="https://gml.noaa.gov/webdata/ccgg/trends/co2_trend_mlo.png" width=480>
 <!-- <img src="https://gml.noaa.gov/webdata/ccgg/trends/co2_data_mlo.png" width=480>
 -->
+
 ***
+
 Low-code time series analysis refers to using low-code platforms to perform analysis and modeling of time series data. Time series data refers to data that is collected over time, such as stock prices, temperature readings, or web traffic.
 
 Low-code platforms provide a visual interface for creating and deploying applications without the need for traditional programming skills. In the context of time series analysis, a low-code platform can provide tools for importing and manipulating time series data, as well as building predictive models based on that data.
