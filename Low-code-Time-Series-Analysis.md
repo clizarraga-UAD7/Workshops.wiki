@@ -20,10 +20,11 @@ There are several low-code Python libraries available for Time Series Analysis. 
 
 * [Darts](https://unit8co.github.io/darts/README.html#): This is a Python library for user-friendly forecasting and anomaly detection on time series. It contains a variety of models, from classics such as ARIMA to deep neural networks.
 
-* [Streamlit Prophet](https://blog.streamlit.io/forecasting-with-streamlit-prophet/): This is a low-code library for building interactive data visualizations, including time-series data. It provides a simple and intuitive interface for building web applications and includes several built-in components for creating charts, tables, and forms.
+* [Streamlit Prophet](https://blog.streamlit.io/forecasting-with-streamlit-prophet/): This is a low-code library for building interactive data visualizations, including time-series data. It provides a simple and intuitive interface for building web applications and includes several built-in components for creating charts, tables, and forms. [Online Resource](https://prophet.streamlit.app/?ref=blog.streamlit.io)
 
 These low-code libraries can significantly speed up the process of building time-series analysis applications, and make it easier for non-experts to work with time-series data.
-
+***
+[**See Jupyter Notebook Example**](https://github.com/clizarraga-UAD7/Notebooks/blob/main/LowCodeTimeSeriesAnalysis.ipynb)
 ***
 
 ## References
