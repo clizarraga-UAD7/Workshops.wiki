@@ -32,7 +32,9 @@ These low-code libraries can significantly speed up the process of building time
 * [Top Python libraries for Time Series Analysis in 2022](https://moez-62905.medium.com/top-python-libraries-for-time-series-analysis-in-2022-eebe95913085). Moez Ali, Medium. 
 * [Time Series 101 - For beginners with PyCaret](https://pycaret.gitbook.io/docs/learn-pycaret/official-blog/time-series-101-for-beginners). 
 * [PyCaret Time Series Forecasting Tutorial](https://github.com/pycaret/pycaret/blob/master/tutorials/Tutorial%20-%20Time%20Series%20Forecasting.ipynb)
-* [DARTS]()
+* [Darts: A New Approach Simplifying Time Series Analysis And Forecasting In Machine Learning](https://medium.com/analytics-vidhya/darts-a-new-approach-simplifying-time-series-analysis-and-forecasting-in-machine-learning-8edcc177ad89). Alekhya Iavu, Medium.
+* [Low Code Time Series Analysis](https://towardsdatascience.com/low-code-time-series-analysis-2d5d02b5474b). Pier Paolo Ippolito, Towards Data Science.
+
 ***
 
 Created: 03/27/2023 (C. Lizárraga); 
