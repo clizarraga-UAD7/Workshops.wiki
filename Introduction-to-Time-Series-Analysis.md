@@ -36,11 +36,11 @@ Overall, time series analysis and forecasting is a vast and important area of st
 
 There are several Python libraries available for Time Series Analysis. Here are some of the most popular ones:
 
-* [Statsmodels](https://www.statsmodels.org/stable/index.html) is a general-purpose statistics library that includes modules for time series analysis (`tsa`, `ARIMA`, `SARIMA`).
+* [Statsmodels](https://www.statsmodels.org/stable/index.html) is a general-purpose statistics library that includes modules for time series analysis. ([statsmodels.tsa](https://www.statsmodels.org/stable/tsa.html), [statsmodels.tsa.arima.model.ARIMA](https://www.statsmodels.org/dev/generated/statsmodels.tsa.arima.model.ARIMA.html))
 
-* [Pandas](https://pandas.pydata.org) is a data analysis library that includes a module for time series analysis.
+* [Pandas](https://pandas.pydata.org) is a data analysis library that includes a module for [time series analysis]((https://pandas.pydata.org/docs/user_guide/timeseries.html)).
 
-* [Scikit-learn](https://scikit-learn.org/stable/) is a machine learning library that includes a module for time series analysis.
+* [Scikit-learn](https://scikit-learn.org/stable/) is a machine learning library that includes a module for [time series analysis].
 
 * [sktime](https://github.com/sktime/sktime) is a library for time series analysis in Python. It provides a unified interface for multiple time series learning tasks. Currently, this includes time series classification, regression, clustering, annotation, and forecasting. It comes with [time series algorithms](https://www.sktime.net/en/stable/estimator_overview.html) and [scikit-learn](https://scikit-learn.org/stable/) compatible tools to build, tune and validate time series models.
 
@@ -151,6 +151,8 @@ Please see the corresponding [Jupyter Notebook Example for Time Series Analysis]
 ## References
 
 * [Understand Time Series Components with Python](https://pub.towardsai.net/understand-time-series-components-with-python-4bc3e2ba1189). Amit Chauhan. Towards AI, Medium.
+* [Forecasting: Principles and Practice (2nd ed)](https://otexts.com/fpp2/). Rob J Hyndman and George Athanasopoulos. Monash University, Australia.
+* [Time Series Forecasting in Python](https://github.com/marcopeix/TimeSeriesForecastingInPython). Marco Peixeiro. 
 * [A Practical Introduction to Moving Average Time Series Model](https://www.projectpro.io/article/moving-average-time-series-model/716). ProjectPro, Iconiq. 
 
 ***
