@@ -32,7 +32,7 @@ Overall, time series analysis and forecasting is a vast and important area of st
 
 ***
 
-## Best-known Python libraries for Time Series Analysis
+### Best-known Python libraries for Time Series Analysis
 
 There are several Python libraries available for Time Series Analysis. Here are some of the most popular ones:
 
@@ -73,7 +73,7 @@ There are many other libraries available for time-series analysis in Python, but
 
 ***
 
-## Components of a Time Series
+### Components of a Time Series
 
 Before we begin describing time series, we describe a list of basic concepts:
 * [Trend](https://en.wikipedia.org/wiki/Linear_trend_estimation): It refers to whether data values increase or decrease with time.
@@ -104,7 +104,7 @@ The Rolling statistics is that we check of [moving average](https://en.wikipedia
 
 The [Dickey-Fuller test](https://en.wikipedia.org/wiki/Dickey%E2%80%93Fuller_test) is a type of hypothesis test in which the test statistic value is smaller than the p-value then we will reject the null hypothesis. The null hypothesis in this is time series is non-stationary.
 
-## Differentiation and Decomposition
+### Differentiation and Decomposition
 
 Differentiation and decomposition are two commonly used techniques in time series analysis:
 
@@ -112,39 +112,17 @@ Differentiation and decomposition are two commonly used techniques in time serie
 
 [Decomposition](https://en.wikipedia.org/wiki/Decomposition_of_time_series): It is the process of separating a time series into its constituent parts, namely [trend](https://en.wikipedia.org/wiki/Linear_trend_estimation), [seasonality](https://en.wikipedia.org/wiki/Seasonal_adjustment), and residual (or noise). The trend is the long-term movement of the series, seasonality is the repeated patterns that occur over a fixed period, and the residual is the random fluctuations in the data. Decomposition is used to understand the underlying patterns and components of a time series and to forecast future values.
 
-## AR, MA, ARMA, ARIMA, SARIMA models
 
-[ARIMA (Autoregressive Integrated Moving Average)]((https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average)) and SARIMA (Seasonal Autoregressive Integrated Moving Average) are more sophisticated time series models that build upon the autoregressive AR and moving averages MA models ([ARMA model](https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model)). They can be used to model non-stationary and seasonal time series data, respectively.
-
-[ARIMA model](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average): An ARIMA(_p, d, q_) model is a generalization of the [ARMA model](https://en.wikipedia.org/wiki/Autoregressive%E2%80%93moving-average_model). In addition to including past values of the time series and past error terms, it also includes differencing to make the time series stationary. The order of differencing is denoted by _d_. A typical ARIMA model includes three components:
-* Autoregressive (AR) component: This component models the relationship between the current value of the time series and its past values, similar to the AR model.
-* Integrated (I) component: This component models the differencing operation used to make the time series stationary.
-* Moving Average (MA) component: This component models the relationship between the current value of the time series and its past error terms, similar to the MA model.
-
-SARIMA model: A SARIMA(_p, d, q_)(_P, D, Q_)_m_ model is a generalization of the ARIMA model that includes seasonal differencing to model seasonal time series data. The order of seasonal differencing is denoted by _D_, and _m_ is the number of time periods in a season. The SARIMA model includes six components:
-* Seasonal Autoregressive (SAR) component: This component models the relationship between the current value of the time series and its past values, taking into account seasonal patterns.
-* Seasonal Integrated (SI) component: This component models the seasonal differencing operation used to make the time series stationary.
-* Seasonal Moving Average (SMA) component: This component models the relationship between the current value of the time series and its past error terms, taking into account seasonal patterns.
-* Autoregressive (AR) component: This component models the relationship between the current value of the time series and its past values, similar to the ARIMA model.
-* Integrated (I) component: This component models the differencing operation used to make the time series stationary, similar to the ARIMA model.
-* Moving Average (MA) component: This component models the relationship between the current value of the time series and its past error terms, similar to the ARIMA model.
-
-# ACF and PACF
-
-* [ACF](https://en.wikipedia.org/wiki/Autocorrelation): It is an auto-correlation function of time series to identifies the order of the MA process. It is the coefficient of correlation between the value of a point at a current time and its value at lag p.
-* [PACF](https://en.wikipedia.org/wiki/Partial_autocorrelation_function): It is a partial autocorrelation function to identifies the order of the AR process.
+### Time-series Forecasting
 
 
-## Time-series Forecasting
-
-
-### Moving Averages
+#### Moving Averages
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Lissage_sinus_bruite_moyenne_glissante.svg/640px-Lissage_sinus_bruite_moyenne_glissante.svg.png" width=480>
 
 In [statistics](https://en.wikipedia.org/wiki/Statistics), a moving average (rolling average or running average) is a calculation to analyze data points by creating a series of [averages](https://en.wikipedia.org/wiki/Average) of different subsets of the full data set. It is also called a moving mean (MM)[[1]](https://en.wikipedia.org/wiki/Moving_average#cite_note-1) or rolling mean and is a type of [finite impulse response](https://en.wikipedia.org/wiki/Finite_impulse_response) filter. Variations include: [simple](https://en.wikipedia.org/wiki/Moving_average#Simple_moving_average), [cumulative](https://en.wikipedia.org/wiki/Moving_average#Cumulative_moving_average), or [weighted](https://en.wikipedia.org/wiki/Moving_average#Weighted_moving_average) and the [exponential moving average](https://en.wikipedia.org/wiki/Exponential_smoothing) forms. 
 
-### The Moving Average Model
+#### The Moving Average Model
 
 The [moving average model](https://en.wikipedia.org/wiki/Moving-average_model) in time series analysis smoothens the time series curve by computing the average of all the data points in a fixed-width sliding window and replacing those points with the computed value. The sliding window size (w) is fixed, and the window moves with a specified stride over the data, creating a new series from the average values.
 
@@ -166,7 +144,7 @@ We will work each case: the autoregression AR and moving averages MA and then in
 
 The [Akaike Information Criterion (AIC)](https://en.wikipedia.org/wiki/Akaike_information_criterion) will be used to select the best model. The best model is the one that has the lowest AIC value. 
 
-After this, with the best ARIMA model we will construct the Time Series Model (Tmax and Tmin).
+After this, with the best ARIMA model, we will construct the Time Series Model (Tmax and Tmin).
 
 If the time series has some seasonality component, then it is better to apply the [SARIMA](https://machinelearningmastery.com/sarima-for-time-series-forecasting-in-python/) model.
 
@@ -188,7 +166,7 @@ Please see the corresponding [Jupyter Notebook Example for Time Series Analysis]
 ***
 
 Created: 03/17/2023 (C. Lizárraga); 
-Last update: 03/18/2023 (C. Lizárraga)
+Last update: 04/04/2023 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
