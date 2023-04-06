@@ -158,7 +158,7 @@ Please see: [Outlier Detection](https://github.com/clizarraga-UAD7/ML-Notebooks/
 * [Identify Outliers With Pandas, Statsmodels, and Seaborn](https://medium.com/swlh/identify-outliers-with-pandas-statsmodels-and-seaborn-2766103bf67c). Amanda Iglesias Moreno.
 * [Handbook of Anomaly Detection: With Python Outlier Detection](https://medium.com/dataman-in-ai/handbook-of-anomaly-detection-with-python-outlier-detection-1-introduction-c8f30f71961c). Chris Kuo. 
 * [4 Automatic Outlier Detection Algorithms in Python](https://machinelearningmastery.com/model-based-outlier-detection-and-removal-in-python/). Jason Brownlee. 
-* [5 Ways to Detect Outliers/Anomalies That Every Data Scientist Should Know] (https://towardsdatascience.com/5-ways-to-detect-outliers-that-every-data-scientist-should-know-python-code-70a54335a623). Will Badr.
+* [5 Ways to Detect Outliers/Anomalies That Every Data Scientist Should Know](https://towardsdatascience.com/5-ways-to-detect-outliers-that-every-data-scientist-should-know-python-code-70a54335a623). Will Badr.
 
 
 ***
