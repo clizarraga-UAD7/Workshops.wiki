@@ -150,6 +150,27 @@ If the time series has some seasonality component, then it is better to apply th
 
 📝 The moving-average model should not be confused with the [moving average](https://en.wikipedia.org/wiki/Moving_average), a distinct concept despite some similarities.
 
+#### SARIMA model
+
+If there is seasonality visible in a time series dataset, a SARIMA (Seasonal ARIMA) model should be used. When applying an ARIMA model, we are ignoring seasonality and using only part of the information in the data. As a consequence, we are not making the best predictions possible.
+
+SARIMA models include extra parameters related to the seasonal part. Indeed, we can see a SARIMA model as two ARIMA models combined: one dealing with non-seasonal part and another dealing with the seasonal part.
+
+The _SARIMA(p,d,q)(P,D,Q,S)_ model has all the parameters described above (non-seasonal parameters) and P,D,Q,S that are the seasonal parameters, i.e.,
+
+Non-seasonal orders
+
+* _p_: Autoregressive order.
+* _d_: Differencing order.
+* _q_: Moving average order.
+
+Seasonal orders
+
+* _P_: Seasonal autoregressive order.
+* _D_: Seasonal differencing order.
+* _Q_: Seasonal moving average order
+* _S_: Length of the seasonal cycle.
+
 ### ARIMA and SARIMAX
 
 [ARIMA (Autoregressive Integrated Moving Average)](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) and [SARIMAX (Seasonal Autoregressive Integrated Moving Average with Exogenous Variables)](https://www.statsmodels.org/v0.13.0/examples/notebooks/generated/statespace_sarimax_stata.html) are both time series models used for forecasting. They both have their own advantages and are commonly used in different scenarios.
