@@ -206,6 +206,7 @@ Please see the corresponding [Jupyter Notebook Example for Time Series Analysis]
 * [Time Series Part 1: An Introduction to Time Series Analysis](https://www.jadsmkbdatalab.nl/an-introduction-to-time-series-analysis/). JADS MKB Datalab. 
 * [Time Series Part 2: Forecasting with SARIMAX models: An Intro](https://www.jadsmkbdatalab.nl/forecasting-with-sarimax-models/). JADS MKB Datalab. 
 * [Time Series Part 3: Forecasting with Facebook Prophet: An Intro](https://www.jadsmkbdatalab.nl/forecasting-with-facebook-prophet-models-an-intro/). JADS MKB Datalab. 
+* [Time Series Forecasting with ARIMA , SARIMA and SARIMAX](https://towardsdatascience.com/time-series-forecasting-with-arima-sarima-and-sarimax-ee61099e78f6). Brendan Artley. Towards Data Science, Medium.
 * [Forecasting: Principles and Practice (2nd ed)](https://otexts.com/fpp2/). Rob J Hyndman and George Athanasopoulos. Monash University, Australia.
 * [Time Series Forecasting in Python](https://github.com/marcopeix/TimeSeriesForecastingInPython). Marco Peixeiro. 
 * [A Practical Introduction to Moving Average Time Series Model](https://www.projectpro.io/article/moving-average-time-series-model/716). ProjectPro, Iconiq. 
