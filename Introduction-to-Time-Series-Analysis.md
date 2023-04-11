@@ -150,6 +150,26 @@ If the time series has some seasonality component, then it is better to apply th
 
 📝 The moving-average model should not be confused with the [moving average](https://en.wikipedia.org/wiki/Moving_average), a distinct concept despite some similarities.
 
+[ARIMA (Autoregressive Integrated Moving Average)](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) and [SARIMAX (Seasonal Autoregressive Integrated Moving Average with Exogenous Variables)](https://www.statsmodels.org/v0.13.0/examples/notebooks/generated/statespace_sarimax_stata.html) are both time series models used for forecasting. They both have their own advantages and are commonly used in different scenarios.
+
+The advantages of ARIMA models include:
+
+* Simplicity: ARIMA models are easy to understand and interpret, making them accessible to non-experts.
+* Flexibility: ARIMA models can be used to model a wide variety of time series data, including non-seasonal and seasonal data.
+* Stationarity: ARIMA models require that the time series data be stationary, which can help to improve the accuracy of the forecasts.
+
+The advantages of SARIMAX models include:
+
+* Incorporation of exogenous variables: SARIMAX models can incorporate external variables that may affect the time series being modeled, providing a more accurate forecast.
+* Seasonality: SARIMAX models can handle seasonal time series data, which is common in many real-world applications.
+* Robustness: SARIMAX models are generally robust to outliers and missing data, making them a good choice for modeling time series data with irregularities.
+
+In summary, ARIMA models are useful for modeling non-seasonal time series data, while SARIMAX models are better suited for seasonal time series data that can be affected by external variables.
+
+
+
+
+
 ***
 
 Please see the corresponding [Jupyter Notebook Example for Time Series Analysis](https://github.com/clizarraga-UAD7/Notebooks/blob/main/IntroTimeSeriesAnalysis.ipynb).
