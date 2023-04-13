@@ -38,6 +38,8 @@ There are several Python libraries available for Time Series Analysis. Here are 
 
 * [Statsmodels](https://www.statsmodels.org/stable/index.html) is a general-purpose statistics library that includes modules for time series analysis. ([statsmodels.tsa](https://www.statsmodels.org/stable/tsa.html), [statsmodels.tsa.arima.model.ARIMA](https://www.statsmodels.org/dev/generated/statsmodels.tsa.arima.model.ARIMA.html))
 
+* [StatsForecast](https://nixtla.github.io/statsforecast/). StatsForecast offers a collection of popular univariate time series forecasting models optimized for high performance and scalability.
+
 * [Pandas](https://pandas.pydata.org) is a data analysis library that includes a module for [time series analysis]((https://pandas.pydata.org/docs/user_guide/timeseries.html)).
 
 * [Scikit-learn](https://scikit-learn.org/stable/) is a machine learning library that includes a module for [time series analysis].
