@@ -52,6 +52,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 * [Data Visualization with Python](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 * [Introduction to Time Series Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Time-Series-Analysis)
 * [Low-code Time Series Analysis](https://github.com/clizarraga-UAD7/Workshops/wiki/Low-code-Time-Series-Analysis)
+* [Time Series Forecasting](https://github.com/clizarraga-UAD7/Workshops/wiki/Time-Series-Forecasting)
 * [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
 * [Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 
@@ -75,7 +76,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 03/28/2023 (C. Lizarraga)
+Last update: 04/17/2023 (C. Lizarraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
