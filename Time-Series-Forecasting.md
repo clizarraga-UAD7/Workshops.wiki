@@ -43,3 +43,13 @@ The main steps for doing time series forecasting are:
 * [Communication](https://en.wikipedia.org/wiki/Communication): This step involves communicating the results of the forecasting process to stakeholders. This includes explaining the assumptions made, the limitations of the forecasts, and the implications of the results.
 
 These are just the main steps involved in time series forecasting. The specific steps involved will vary depending on the application and the data.
+
+
+***
+
+Created: 04/16/2022 (C. Lizárraga); 
+Last update: 04/17/2023 (C. Lizárraga)
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
