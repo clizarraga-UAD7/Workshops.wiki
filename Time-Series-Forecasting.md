@@ -25,8 +25,10 @@ There are many popular Machine Learning Python libraries for doing [time series]
 * [Prophet](https://facebook.github.io/prophet/docs/quick_start.html#python-api): _Prophet_ is a forecasting library developed by [Facebook](https://en.wikipedia.org/wiki/Facebook). It is a [non-linear](https://en.wikipedia.org/wiki/Nonlinear_system) time series forecasting library that is easy to use and can be used to forecast a wide variety of time series data.
 * [DeepAR](https://docs.aws.amazon.com/sagemaker/latest/dg/deepar.html): _DeepAR_ is a forecasting library developed by [Amazon](https://en.wikipedia.org/wiki/Amazon_(company)). It is a deep learning-based forecasting library that can be used to forecast a wide variety of time series data.
 * [pmdarima](http://alkaline-ml.com/pmdarima/): _pmdarima_ is a Python library for statistical analysis of time series data. It is based on the [ARIMA model](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) and provides a variety of tools for analyzing, forecasting, and visualizing time series data.
+8 [pyCaret](https://pycaret.gitbook.io/docs/): _Pycaret_ is an open-source, low-code machine learning library in Python that automates machine learning workflows.
 * [sktime](http://www.sktime.net/en/latest/): _Sktime_ is a Python toolkit for working with time-series data. It provides a set of tools for dealing with time-series data, including tools for processing, visualizing, and analyzing data.
 * [Darts](https://unit8co.github.io/darts/README.html#): _Darts_ is a Python library for easy manipulation and forecasting of time series. It contains a variety of models, from classics such as [ARIMA](https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average) to [deep neural networks](https://en.wikipedia.org/wiki/Deep_learning).
+* [StatsForecast](https://nixtla.github.io/statsforecast/). _StatsForecast_ offers a collection of popular univariate time series forecasting models optimized for high performance and scalability.
 
 These are just a few of the many popular Machine Learning Python libraries for doing time series forecasting. The best library for you will depend on your specific needs and requirements.
 
@@ -43,6 +45,18 @@ The main steps for doing time series forecasting are:
 * [Communication](https://en.wikipedia.org/wiki/Communication): This step involves communicating the results of the forecasting process to stakeholders. This includes explaining the assumptions made, the limitations of the forecasts, and the implications of the results.
 
 These are just the main steps involved in time series forecasting. The specific steps involved will vary depending on the application and the data.
+
+
+***
+
+## References
+
+* [Forecasting with sktime](https://www.sktime.net/en/latest/examples/01_forecasting.html).
+* [Time Series Forecasting with PyCaret Regression](https://pycaret.gitbook.io/docs/learn-pycaret/official-blog/time-series-forecasting-with-pycaret-regression). 
+* [Multiple Time Series Forecasting with PyCaret](https://pycaret.gitbook.io/docs/learn-pycaret/official-blog/multiple-time-series-forecasting-with-pycaret). 
+* [Training Forecasting Models on Multiple Time Series with Darts](https://medium.com/unit8-machine-learning-publication/training-forecasting-models-on-multiple-time-series-with-darts-dc4be70b1844).
+* [Forecast with ARIMA and ETS in StatsForecast](https://nixtla.github.io/statsforecast/examples/getting_started_with_auto_arima_and_ets.html)
+*[Multiple seasonalities forecasting with StatsForecast](https://nixtla.github.io/statsforecast/examples/multipleseasonalities.html)
 
 
 ***
