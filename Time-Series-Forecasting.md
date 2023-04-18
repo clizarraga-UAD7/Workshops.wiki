@@ -18,6 +18,20 @@ These are just a few of the many applications of time series forecasting. As the
 
 ***
 
+### In Time Series Forecasting what is a good choice: Statistical Models or Machine Learning Models?. 
+
+Both statistical and machine learning models have their own advantages and disadvantages for time series forecasting.
+
+* Statistical models are typically easier to understand and interpret than machine learning models. They are also less computationally expensive to train and deploy. However, statistical models can be less accurate than machine learning models, especially for non-linear data.
+
+* Machine learning models can be more accurate than statistical models, especially for non-linear data. However, machine learning models can be more difficult to understand and interpret than statistical models. They are also more computationally expensive to train and deploy.
+
+The best type of model for a particular application will depend on the specific characteristics of the data and the requirements of the forecaster.
+
+Ultimately, the best way to choose between statistical and machine learning models for time series forecasting is to experiment with both types of models and see which one produces the best results for your specific application.
+
+***
+
 ### Most popular libraries for doing Time Series Forecasting using Python.
 
 There are many popular Machine Learning Python libraries for doing [time series](https://en.wikipedia.org/wiki/Time_series) forecasting. Some of the most popular libraries include:
@@ -46,6 +60,21 @@ The main steps for doing time series forecasting are:
 
 These are just the main steps involved in time series forecasting. The specific steps involved will vary depending on the application and the data.
 
+***
+
+### Time Series Forecasting Metrics
+
+There are many different metrics that can be used to evaluate the accuracy of time series forecasts. Some of the most common metrics include:
+
+* [Mean absolute error (MAE)](https://en.wikipedia.org/wiki/Mean_absolute_error): The _MAE_ is the average of the absolute errors between the actual and predicted values.
+* [Mean squared error (MSE)](https://en.wikipedia.org/wiki/Mean_squared_error): The _MSE_ is the average of the squared errors between the actual and predicted values.
+* Root mean squared error (RMSE): The _RMSE_ is the square root of the _MSE_.
+* [Mean absolute percentage error (MAPE)](https://en.wikipedia.org/wiki/Mean_absolute_percentage_error): The _MAPE_ is the average of the absolute percentage errors between the actual and predicted values.
+* [R-squared (R2) or Coefficient of Determination](https://en.wikipedia.org/wiki/Coefficient_of_determination): This is a statistical measure that represents the proportion of the variance in the dependent variable that is explained by the independent variables.
+
+The best metric to use will depend on the specific application. For example, if the forecast is being used to make decisions about production, then the MAE or MSE may be the best metric to use. If the forecast is being used to make decisions about marketing, then the MAPE may be the best metric to use.
+
+It is important to note that no single metric can perfectly capture the accuracy of a time series forecast. It is always best to use multiple metrics and to consider the specific application when evaluating the accuracy of a forecast.
 
 ***
 
@@ -56,8 +85,8 @@ These are just the main steps involved in time series forecasting. The specific 
 * [Multiple Time Series Forecasting with PyCaret](https://pycaret.gitbook.io/docs/learn-pycaret/official-blog/multiple-time-series-forecasting-with-pycaret). 
 * [Training Forecasting Models on Multiple Time Series with Darts](https://medium.com/unit8-machine-learning-publication/training-forecasting-models-on-multiple-time-series-with-darts-dc4be70b1844).
 * [Forecast with ARIMA and ETS in StatsForecast](https://nixtla.github.io/statsforecast/examples/getting_started_with_auto_arima_and_ets.html)
-*[Multiple seasonalities forecasting with StatsForecast](https://nixtla.github.io/statsforecast/examples/multipleseasonalities.html)
-
+* [Multiple seasonalities forecasting with StatsForecast](https://nixtla.github.io/statsforecast/examples/multipleseasonalities.html)
+* [Time-Series Forecasting: Deep Learning vs Statistics — Who Wins?](https://towardsdatascience.com/time-series-forecasting-deep-learning-vs-statistics-who-wins-c568389d02df). Nikos Kafritsas. Towards Data Science, Medium.
 
 ***
 
