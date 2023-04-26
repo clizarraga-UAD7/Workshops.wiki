@@ -73,6 +73,9 @@ It is important to note that no single metric can perfectly capture the accuracy
 
 ***
 
+#### See [Jupyter Notebook Example](https://github.com/clizarraga-UAD7/Notebooks/blob/main/TimeSeriesForecasting.ipynb)
+
+***
 ## References
 
 
