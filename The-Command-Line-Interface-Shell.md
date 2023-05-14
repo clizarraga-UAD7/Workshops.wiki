@@ -53,6 +53,8 @@ If the previous local options are not available, there are cloud accessible CLI 
 
 Codespaces terminal within VSCode is a pre-configured, cloud-based, efficient, secure, and easy-to-use environment that is integrated with VSCode and uses a virtual machine, making it accessible from anywhere and requiring less resources on the user's computer. 
 
+***
+
 ### Google Cloud Shell
 
 <img width="512" alt="Google Cloud Shell" src="https://user-images.githubusercontent.com/97635720/155621942-aae78491-e26f-4981-a7f4-b6a4f60d8d06.png">
