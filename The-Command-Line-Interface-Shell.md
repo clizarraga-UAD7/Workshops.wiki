@@ -165,8 +165,35 @@ The UNIX/Linux Shell handles special symbols:
  `?`  wildcard that matches exactly one character 
  TAB  will autocomplete command/filename, given initial sequence of characters
 ```
- 
+***
 
+### Taking advantages of cursor motion in terminal
+
+One of the advantages of working with these Shells is that, they inherit the some editing commands from the [GNU Emacs Editor](https://en.wikipedia.org/wiki/GNU_Emacs). This allows us to move our cursor to move and "edit" the command line text.
+
+For completeness we [summarize these commands](https://ccrma.stanford.edu/guides/package/emacs/emacs.html), because we will be using them extensively:
+
+| Command | Action |
+| :--     | :--    |
+| **Positioning** |   | 
+| `Ctrl+f`  | Moves the cursor one character **forward** |
+| `ESC`, `f`    | Moves the cursor one word **Forward** |
+| `Ctrl+b`  | Moves the cursor one character **backward** |
+| `ESC`, `b`    | Moves the cursor one word **Backward** |
+| `Ctrl+a`  | Moves the cursor to the **beginning of line** |
+| `Ctrl+e`  | Moves the cursor to the **end of line** |
+| `Ctrl+p`  | Moves the cursor to the **previous line** in commands history|
+| `Ctrl+n`  | Moves the cursor to the **next line** in commands history|
+| **Memory buffer** |         |
+| `Ctrl+k`  | Sends contents of right region after cursor to memory (a.k.a. _Kill_. Memory keeps only last contents if overwritten) |
+| `Ctrl+y` | Flushes the contents in memory into cursor position (a.k.a. _Yank_) |
+
+Having these commands in mind, will ease our job of command line editing when needed. 
+
+Also, take advantage of the _word completion_ capability offered by the Shell, for example in the case of long file/directory names. 
+
+
+***
 ## File ownership & permissions.
 
 <img src="https://pbs.twimg.com/media/FcWdtXLWQAAZwY1?format=jpg" width=640 alt="File permissions">
@@ -285,7 +312,7 @@ Please explore the possible text editors included in your system:
 ***
 
 Created: 02/24/2022 (C. Lizárraga); 
-Updated: 05/12/2022 (C. Lizárraga).
+Updated: 05/14/2023 (C. Lizárraga).
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
