@@ -40,20 +40,27 @@ There are several options to access a CLI on a local computer:
 
 If the previous local options are not available, there are cloud accessible CLI options:
 
+* [**Github Codespaces**](https://github.com/features/codespaces), requires a Github account.
 * [**Google Cloud Shell**](https://shell.cloud.google.com/), requiring a Google account.
-* [**Cyverse Cloud Shell**](https://de.cyverse.org/apps) for Cyverse users.  
+* [**Cyverse Cloud Shell**](https://de.cyverse.org/apps) for CyVerse users.  
 * [**UA HPC Interactive Desktop**](https://ood.hpc.arizona.edu/pun/sys/dashboard/batch_connect/sys/bc_desktop/desktop/session_contexts/new), for UA HPC users.  
 
 ***
 
+### Github Codespaces
+
+<img src="https://github.com/workshops-UAD7/CLI-shell/blob/main/images/VSCodeTerminal.png?raw=true" width=512>
+
+Codespaces terminal within VSCode is a pre-configured, cloud-based, efficient, secure, and easy-to-use environment that is integrated with VSCode and uses a virtual machine, making it accessible from anywhere and requiring less resources on the user's computer. 
+
 ### Google Cloud Shell
 
-<img width="512" alt="Screen Shot 2022-02-24 at 15 58 33" src="https://user-images.githubusercontent.com/97635720/155621942-aae78491-e26f-4981-a7f4-b6a4f60d8d06.png">
+<img width="512" alt="Google Cloud Shell" src="https://user-images.githubusercontent.com/97635720/155621942-aae78491-e26f-4981-a7f4-b6a4f60d8d06.png">
 
 (Image credit: Author, CC)
 
 
-Google offers a Shell for a Command Line Interface. We can connect to it using a Google Account via a Web Browser. Recommended browsers are _Firefox_, _Google Chrome_, bur does not exclude others (?). 
+Google offers a Shell for a Command Line Interface. We can connect to it using a Google Account via a Web Browser. Recommended browsers are _Firefox_, _Google Chrome_, but does not exclude others (?). 
 
 The URL for launching a Google Cloud Shell is: https://shell.cloud.google.com
 
@@ -276,7 +283,7 @@ Please explore the possible text editors included in your system:
 ***
 
 Created: 02/24/2022 (C. Lizárraga); 
-Updated: 10/12/2022 (C. Lizárraga).
+Updated: 05/12/2022 (C. Lizárraga).
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
