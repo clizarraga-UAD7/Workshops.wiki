@@ -59,7 +59,7 @@ Here you will find a collection of getting started Workshops prepared by the sta
 ***
 ## Data Science in Geosciences
 
-* [Data Science Tools and Methods in Environmental and Earth Science](https://github.com/clizarraga-UAD7/geo-datascience2/blob/main/README.md)
+* [Data Science Tools and Methods in Environmental and Earth Science](https://github.com/clizarraga-UAD7/geo-datascience2)
 
 ***
 
