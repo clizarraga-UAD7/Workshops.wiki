@@ -226,7 +226,7 @@ Multi-task learning can train a model to recognize speech and model language by 
 [Image credit: Chris Zhu - Towards Data Science](https://chriszhu12.medium.com/light-bulb-machine-learning-made-easy-43e64f5124bd)
 
 <details>
-<summary> :paperclip: Examples:</summarize>
+<summary> :paperclip: Examples:</summary>
 
 Active learning can be used to train machine learning models for image classification by querying humans for labels of unlabeled images, resulting in improved accuracy.
 
@@ -247,7 +247,7 @@ Active learning in machine learning can improve accuracy, reduce labeling cost, 
 [Image credit: Purnasai Gudikandula - Medium](https://purnasaigudikandula.medium.com/deep-view-on-transfer-learning-with-iamge-classification-pytorch-5cf963939575)
 
 <details>
-<summary> :paperclip: Examples:</summarize>
+<summary> :paperclip: Examples:</summary>
 
 Transfer learning can be used in machine learning for image classification, text classification or speech recognition, by training a pre-trained model on a large dataset of images and fine-tuning it on a smaller dataset specific to the task at hand.
 
@@ -263,7 +263,7 @@ Transfer learning in machine learning can improve accuracy, reduce training time
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Ensemble_learning)
 
 <details>
-<summary> :paperclip: Examples:</summarize>
+<summary> :paperclip: Examples:</summary>
 
 Ensemble learning in machine learning includes methods like bagging, which creates multiple models from bootstrapped samples of training data and combines their predictions to create a final prediction.
 
