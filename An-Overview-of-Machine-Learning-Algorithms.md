@@ -14,15 +14,29 @@
 
 1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data.
 
-There are two main types of supervised learning problems: they are classification which involves predicting a class label and regression which involves predicting a numerical value.
+There are two main types of supervised learning problems: they are _classification_ which involves predicting a class label and _regression_ which involves predicting a numerical value.
 
-* Classification: Supervised learning problem that involves predicting a class label.
-* Regression: Supervised learning problem that involves predicting a numerical label.
+* _Classification_: Supervised learning problem that involves predicting a class label.
+* _Regression_: Supervised learning problem that involves predicting a numerical label.
 
 Both classification and regression problems may have one or more input variables and input variables may be any data type, such as numerical or categorical.
 
+<details>
+<summary>:paperclip: Examples:</summary>
 
-Ex. classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
+</details>
+
+
+
+
+<details>
+<summary>:paperclip: Examples:</summary>
+
+* Credit card fraud detection. The input data would be the features of a credit card transaction, such as the amount of the transaction, the type of card, and the location of the transaction. The output data would be whether the transaction is fraudulent or not. The model would be trained on a dataset of fraudulent and non-fraudulent transactions, and it would learn to predict whether a new transaction is fraudulent or not. 
+
+* Classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
+
+</details>
 
 <p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" height=300><br>
 
@@ -41,13 +55,21 @@ There are many types of unsupervised learning, although there are two main probl
 
 Clustering and density estimation may be performed to learn about the patterns in the data.
 
-Additional unsupervised methods may also be used, such as visualization whichinvolves graphing or plotting data in different ways and projection methods which involves reducing the dimensionality of the data.
+Additional unsupervised methods may also be used, such as visualization which involves graphing or plotting data in different ways and projection methods which involves reducing the dimensionality of the data.
 
 * Visualization: Unsupervised learning problem that involves creating plots of data.
 * Projection: Unsupervised learning problem that involves creating lower-dimensional representations of data.
 
 
-Ex. when you want to divide customers into groups based on common characteristics. For example, order frequency or order amount can be used for this purpose. However, it is up to the model itself to decide which characteristics it uses.
+<details>
+<summary>:paperclip: Examples:</summary>
+
+
+* Customer segmentation is the process of grouping customers based on shared characteristics to understand their behavior and target marketing campaigns effectively.
+* Unsupervised learning can be used for customer segmentation, image clustering, and text clustering to gain insights from data. 
+
+</details>
+
 
 <p><img src="https://miro.medium.com/max/977/1*5f8VujKLQKhQZRafA2t9hw.png" height=300><br>
 
@@ -55,7 +77,14 @@ Ex. when you want to divide customers into groups based on common characteristic
 
 3.[Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). The main difference is that the model does not need much data to train. It learns structures by being rewarded for desired behaviors and punished for bad ones.
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
 The use of an environment means that there is no fixed training dataset, but rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
+
+Reinforcement learning is a powerful tool in machine learning that can be used to train agents to take actions that maximize rewards in complex environments, such as playing games, robotics, and stock trading.
+The agent is given a reward for taking actions that lead to a desired outcome, and over time, the agent learns to take actions that maximize the reward through trial and error.
+</details>
 
 <p><img src="https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/08/Reinforcement-Learning-in-ML-TV.jpg" height= 300><br>
 
