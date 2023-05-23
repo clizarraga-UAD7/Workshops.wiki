@@ -29,14 +29,7 @@ Both classification and regression problems may have one or more input variables
 
 
 
-<details>
-<summary>:paperclip: Examples:</summary>
 
-* Credit card fraud detection. The input data would be the features of a credit card transaction, such as the amount of the transaction, the type of card, and the location of the transaction. The output data would be whether the transaction is fraudulent or not. The model would be trained on a dataset of fraudulent and non-fraudulent transactions, and it would learn to predict whether a new transaction is fraudulent or not. 
-
-* Classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
-
-</details>
 
 <p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" height=300><br>
 
@@ -45,6 +38,15 @@ Both classification and regression problems may have one or more input variables
 <p><img src="https://miro.medium.com/max/1400/1*SS51laVNAHEXIcJDyHk3iw.png" height=300><br>
 
 [Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
+
+<details>
+<summary>:paperclip: Examples:</summary>
+
+* Credit card fraud detection. The input data would be the features of a credit card transaction, such as the amount of the transaction, the type of card, and the location of the transaction. The output data would be whether the transaction is fraudulent or not. The model would be trained on a dataset of fraudulent and non-fraudulent transactions, and it would learn to predict whether a new transaction is fraudulent or not. 
+
+* Classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
+
+</details>
 
 2. [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures in order to be able to classify the data into groups that have the same properties as far as possible. 
 
@@ -60,22 +62,24 @@ Additional unsupervised methods may also be used, such as visualization which in
 * Visualization: Unsupervised learning problem that involves creating plots of data.
 * Projection: Unsupervised learning problem that involves creating lower-dimensional representations of data.
 
-
-<details>
-<summary>:paperclip: Examples:</summary>
-
-
-* Customer segmentation is the process of grouping customers based on shared characteristics to understand their behavior and target marketing campaigns effectively.
-* Unsupervised learning can be used for customer segmentation, image clustering, and text clustering to gain insights from data. 
-
-</details>
-
-
 <p><img src="https://miro.medium.com/max/977/1*5f8VujKLQKhQZRafA2t9hw.png" height=300><br>
 
 [Image credit: Prerna Aditi - Medium](https://aditi22prerna.medium.com/unsupervised-learning-a24caf362e79)
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Customer segmentation is the process of grouping customers based on shared characteristics to understand their behavior and target marketing campaigns effectively.
+
+Unsupervised learning can be used for customer segmentation, image clustering, and text clustering to gain insights from data. 
+
+</details>
+
 3.[Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). The main difference is that the model does not need much data to train. It learns structures by being rewarded for desired behaviors and punished for bad ones.
+
+<p><img src="https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/08/Reinforcement-Learning-in-ML-TV.jpg" height= 300><br>
+
+[Image credit: TechVidvan](https://techvidvan.com/tutorials/reinforcement-learning/) 
 
 <details>
 <summary>:paperclip: Examples:</summary>
@@ -83,20 +87,50 @@ Additional unsupervised methods may also be used, such as visualization which in
 The use of an environment means that there is no fixed training dataset, but rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
 
 Reinforcement learning is a powerful tool in machine learning that can be used to train agents to take actions that maximize rewards in complex environments, such as playing games, robotics, and stock trading.
+
 The agent is given a reward for taking actions that lead to a desired outcome, and over time, the agent learns to take actions that maximize the reward through trial and error.
+
 </details>
-
-<p><img src="https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/08/Reinforcement-Learning-in-ML-TV.jpg" height= 300><br>
-
-[Image credit: TechVidvan](https://techvidvan.com/tutorials/reinforcement-learning/) 
 
 #### Hybrid Learning Problems
 
 4. [Semi-Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision#Semi-supervised_learning). It is a mixture of [supervised](https://en.wikipedia.org/wiki/Supervised_learning) learning and [unsupervised](https://en.wikipedia.org/wiki/Unsupervised_learning) learning. The model has a relatively small data set with labels available and a much larger data set with unlabeled data. The goal is to learn relationships from the small amount of labeled information and test those relationships in the unlabeled data set to learn from them.
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
+
+Semi-supervised learning can be used to train a model to classify images by using a small dataset of labeled images and a large dataset of unlabeled images. This method helps the model to learn important features for classification and generalize to new images, making it a powerful tool for improving prediction accuracy with limited labeled data. 
+
+Semi-supervised learning can be used for text classification and speech recognition. It involves training a model on a small dataset of labeled data and a large dataset of unlabeled data to learn important features and generalize to new data. 
+
+
+</details>
+
+
 5. [Self-Supervised Learning](https://en.wikipedia.org/wiki/Self-supervised_learning). It learns from the unlabeled sample [data](https://en.wikipedia.org/wiki/Data). It can be regarded as an intermediate form between [supervised](https://en.wikipedia.org/wiki/Supervised_learning) and [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning). It is based on an [artificial neural network](https://en.wikipedia.org/wiki/Artificial_neural_network) or other models such as a [decision list](https://en.wikipedia.org/wiki/Decision_list). The model learns in two steps. First, the task is solved based on pseudo-labels which help to initialize the model parameters. Second, the actual task is performed with supervised or unsupervised learning. Self-supervised learning has produced promising results in recent years and has found practical application in [audio processing](https://en.wikipedia.org/wiki/Audio_signal_processing) and is being used by [Facebook](https://en.wikipedia.org/wiki/Facebook) and others for [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition).
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Self-supervised learning can be used to denoise images, such as faces, without the need for labeled data, improving prediction accuracy. The model would be trained on a dataset of noisy images of faces, and it would learn to predict the original, denoised image from the noisy image.
+
+Self-supervised learning can be used for text completion and speech enhancement. Models are trained on datasets to predict the next word in a sentence or enhance speech with high accuracy. For example, a model could be trained to complete text in news articles. The model would be trained on a dataset of news articles, and it would learn to predict the next word in a sentence from the previous words in the sentence. 
+
+</details>
+
+
 6. [Multi-Instance Learning](https://en.wikipedia.org/wiki/Multiple_instance_learning). It is a type of [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning). Instead of receiving a set of instances that are individually labeled, the learner receives a set of labeled bags, each containing many instances. In the simple case of multiple-instance [binary classification](https://en.wikipedia.org/wiki/Binary_classification), a bag may be labeled negative if all the instances in it are negative. On the other hand, a bag is labeled positive if there is at least one instance in it that is positive. From a collection of labeled bags, the learner tries to either (i) induce a concept that will label individual instances correctly or (ii) learn how to label bags without inducing the concept.
+
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Multiple instance learning can be used to classify images by training a model on a dataset of bags of instances. This approach can improve prediction accuracy for a variety of problems where data is in the form of bags of instances. For example, a model could be trained to classify text as spam or not spam. The model would be trained on a dataset of text, where each text is a bag of instances. The instances in a bag could be the words in the text, or they could be features extracted from the text.
+
+Multiple instance learning can be used for text classification and drug discovery. The model is trained on a dataset of bags of instances, where the instances are related to each other, and the model learns to predict the label or activity based on the instances in the bag. The instances in a bag could be the chemical structure of the drug, or they could be features extracted from the chemical structure. 
+
+</details>
+
 
 #### [Statistical Inference](https://en.wikipedia.org/wiki/Statistical_inference). 
 
@@ -110,15 +144,62 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 [Image credit: King's Academy](https://blogs.kcl.ac.uk/aflkings/students-directing-their-own-learning/concept-mapping/)
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Concept mapping can aid in feature selection for machine learning models, as demonstrated in the example of fruit classification. The concept map could be used to identify the most important concepts for fruit classification, such as color, shape, and size. The features that are related to those concepts, such as the red, green, and blue values of the pixels in the image, could be selected for the model.
+
+Concept mapping can aid in visualizing data for machine learning models, allowing for identification of patterns and relationships to improve model accuracy. For example, a model could be trained to predict the price of a house. The concept map could be used to create a visual representation of the data, such as a scatter plot of the price of the house and the square footage of the house. 
+
+Concept mapping can aid in discovering knowledge from data for machine learning models, improving accuracy by identifying patterns and relationships in the data. 
+Sure, here are some examples of concept mapping in machine learning:
+
+* Feature selection. 
+Concept mapping can be used to select features for machine learning models. The concept map can be used to identify the most important concepts for the task at hand, and the features that are related to those concepts can be selected for the model.
+
+For example, a model could be trained to classify images of fruits. The concept map could be used to identify the most important concepts for fruit classification, such as color, shape, and size. The features that are related to those concepts, such as the red, green, and blue values of the pixels in the image, could be selected for the model.
+
+* Data visualization. 
+Concept mapping can be used to visualize data for machine learning models. The concept map can be used to create a visual representation of the data, which can help to identify patterns and relationships in the data.
+
+For example, a model could be trained to predict the price of a house. The concept map could be used to create a visual representation of the data, such as a scatter plot of the price of the house and the square footage of the house. The patterns and relationships in the data can be identified from the visual representation, which can help to improve the accuracy of the model.
+
+* Knowledge discovery. 
+Concept mapping can be used to discover knowledge from data for machine learning models. The concept map can be used to identify patterns and relationships in the data, which can be used to discover new knowledge about the data.
+
+For example, a model could be trained to predict the risk of a patient developing a disease. The concept map could be used to identify patterns and relationships in the data, such as the patient's age, gender, and medical history. 
+
+</details>
+
 9. [Deductive Reasoning](https://en.wikipedia.org/wiki/Deductive_reasoning). It is the mental process of drawing deductive [inferences](https://en.wikipedia.org/wiki/Inference). An inference is deductively [valid](https://en.wikipedia.org/wiki/Validity_(logic)) if its conclusion follows logically from its [premises](https://en.wikipedia.org/wiki/Premise), i.e. if it is impossible for the premises to be true and the conclusion to be false.
 <p><img src="https://oercommons.s3.amazonaws.com/media/courseware/openstax/m49013/CNX_Psych_02_01_Reasoning.jpg" height=300><br> 
 
 [Image credit: OER Commons](https://www.oercommons.org/courseware/module/15299/student/?task=3)
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Deductive reasoning is used in machine learning for spam filtering and fraud detection based on a set of rules. These rules can be based on the content of the email, the sender's address, or other factors. For example, a rule might state that any email that contains the word "free" is likely to be spam.
+
+Deductive reasoning can improve the accuracy of machine learning models in medical diagnosis by classifying patients based on a set of rules. For example, a rule might state that any patient who has a fever, cough, and shortness of breath is likely to have pneumonia. 
+
+</details>
+
+
 10. [Transductive Learning](https://en.wikipedia.org/wiki/Transduction_(machine_learning)). In logic, statistical inference, and supervised learning, transduction or transductive inference is reasoning from observed, specific (training) cases to specific (test) cases. In contrast, induction is reasoning from observed training cases to general rules, which are then applied to the test cases.
 <p><img src="https://machinelearningmastery.com/wp-content/uploads/2017/08/Relationship-between-Induction-Deduction-and-Transduction.png" height=300><br> 
 
 [Image credit: Jason Brownlee - Machine Learning Mastery](https://machinelearningmastery.com/transduction-in-machine-learning/)
+
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Transductive learning trains a model to classify images using both labeled and unlabeled datasets.
+It is a powerful tool that improves prediction accuracy with limited labeled data.
+
+For example, a model could be trained to classify images of cats and dogs. The model would be trained on a dataset of labeled images, such as images of cats with the label "cat" and images of dogs with the label "dog." The model would also be trained on a dataset of unlabeled images, such as images of animals that are not cats or dogs. Over time, the model would learn to classify images of cats and dogs with high accuracy.
+
+</details>
 
 #### Learning Techniques
 
@@ -127,20 +208,72 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 
 [Image credit: Sebastian Ruder](https://ruder.io/multi-task/)
 
+<details>
+<summary>:paperclip: Examples:</summary>
+
+Multi-task learning in machine learning can be used for image classification and object detection, where a model is trained to predict the label of an image and the location of objects within it.
+
+Multi-task learning can train a model to classify text and analyze sentiment, improving accuracy over time.
+
+Multi-task learning can train a model to recognize speech and model language by predicting the transcript of speech and the next word in text, leading to high accuracy in speech recognition and language modeling.
+
+
+</details>
+
 11. [Active Learning](https://en.wikipedia.org/wiki/Active_learning_(machine_learning)). It is the case when a learning algorithm can interactively query a user (or some other information source) to label new data points with the desired outputs.
 <p><img src="https://miro.medium.com/proxy/0*POknmzUrVHynYIZY.png" height=300><br> 
 
 [Image credit: Chris Zhu - Towards Data Science](https://chriszhu12.medium.com/light-bulb-machine-learning-made-easy-43e64f5124bd)
+
+<details>
+<summary> :paperclip: Examples:</summarize>
+
+Active learning can be used to train machine learning models for image classification by querying humans for labels of unlabeled images, resulting in improved accuracy.
+
+Active learning can train a model to classify text by querying a human for labels of unlabeled text and retraining the model on the updated dataset until the desired accuracy is achieved.
+For instance, a model can be trained to classify emails as spam or not spam by learning from labeled and queried text.
+
+Active learning can be used to train a model for medical diagnosis by querying a human for diagnoses of unlabeled data and retraining the model until desired accuracy is achieved.
+
+Active learning in machine learning can improve accuracy, reduce labeling cost, increase efficiency, and improve interpretability. However, it can also be expensive, challenging with limited labeled data, and difficult to use with complex models or to improve interpretability.
+
+</details>
+
+
 
 12. [Transfer Learning](https://en.wikipedia.org/wiki/Transfer_learning). This type of learning focuses on storing knowledge gained while solving one problem and applying it to a different but related problem. 
 <p><img src="https://miro.medium.com/proxy/1*1CxVzTNILTHgDs5yJO4W9A.png" height=300><br> 
 
 [Image credit: Purnasai Gudikandula - Medium](https://purnasaigudikandula.medium.com/deep-view-on-transfer-learning-with-iamge-classification-pytorch-5cf963939575)
 
+<details>
+<summary> :paperclip: Examples:</summarize>
+
+Transfer learning can be used in machine learning for image classification, text classification or speech recognition, by training a pre-trained model on a large dataset of images and fine-tuning it on a smaller dataset specific to the task at hand.
+
+Transfer learning can be used to train a model for  by fine-tuning a pre-trained model on a smaller dataset specific to the task at hand.
+
+Transfer learning in machine learning can improve accuracy, reduce training time, and increase model flexibility, but it also poses challenges such as data compatibility, model complexity, and interpretability. 
+
+</details>
+
 13. [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning). This method uses multiple learning algorithms to obtain better [predictive performance](https://en.wikipedia.org/wiki/Predictive_inference) than could be obtained from any of the constituent learning algorithms alone.
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Ensemble_Aggregation.png" width=800><br> 
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Ensemble_learning)
+
+<details>
+<summary> :paperclip: Examples:</summarize>
+
+Ensemble learning in machine learning includes methods like bagging, which creates multiple models from bootstrapped samples of training data and combines their predictions to create a final prediction.
+
+Boosting is an ensemble learning method that creates multiple models in sequence by training on residuals of the previous model, and the predictions of the individual models are combined to create a final prediction.
+
+Voting is an ensemble learning method that combines the predictions of multiple models to create a final prediction, with weights based on accuracy. 
+
+Ensemble learning can improve accuracy, reduce overfitting, and increase robustness of machine learning models, but challenges include model selection and computational complexity.
+
+</details>
 
 ***
 
@@ -560,7 +693,7 @@ print(rsearch.best_score_)
 ***
 
 Created: 11/14/2022<br>
-Last update: 02/01/2023
+Last update: 05/23/2023
 
 Carlos Lizárraga
 
