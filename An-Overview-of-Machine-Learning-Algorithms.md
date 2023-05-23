@@ -295,14 +295,15 @@ Example problems are [classification](https://en.wikipedia.org/wiki/Statistical_
 
 The most widely used learning algorithms are:
 
-* [Support-vector machines](https://en.wikipedia.org/wiki/Support-vector_machine)
-* [Linear regression](https://en.wikipedia.org/wiki/Linear_regression)
+* [Support-vector machines](https://en.wikipedia.org/wiki/Support-vector_machine) ([Visual example](https://cs.stanford.edu/people/karpathy/svmjs/demo/))
+* [Linear regression](https://en.wikipedia.org/wiki/Linear_regression) ([Visual example](https://setosa.io/ev/ordinary-least-squares-regression/))
 * [Logistic regression](https://en.wikipedia.org/wiki/Logistic_regression)
 * [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
 * [Linear discriminant analysis](https://en.wikipedia.org/wiki/Linear_discriminant_analysis)
-* [Decision trees](https://en.wikipedia.org/wiki/Decision_tree_learning)
+* [Decision trees](https://en.wikipedia.org/wiki/Decision_tree_learning) ([Visual example](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/))
+* [Random Forest](https://en.wikipedia.org/wiki/Random_forest) ([Visual example](https://cs.stanford.edu/~karpathy/svmjs/demo/demoforest.html))
 * [K-nearest neighbor algorithm](https://en.wikipedia.org/wiki/K-nearest_neighbor_algorithm)
-* [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network) ([Multilayer perceptron](https://en.wikipedia.org/wiki/Multilayer_perceptron))
+* [Neural networks](https://en.wikipedia.org/wiki/Artificial_neural_network) ([Multilayer perceptron](https://en.wikipedia.org/wiki/Multilayer_perceptron)) ([Visual example](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/))
 * [Similarity learning](https://en.wikipedia.org/wiki/Similarity_learning)
 
 ## Unsupervised Learning
@@ -328,7 +329,7 @@ Each approach uses several methods as follows:
 [Isolation Forest](https://en.wikipedia.org/wiki/Isolation_Forest)
 
 * Approaches for learning [latent variable models](https://en.wikipedia.org/wiki/Latent_variable_model) such as 
-[Expectation–maximization algorithm](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) (EM),  [Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics)), and  [Blind signal separation](https://en.wikipedia.org/wiki/Blind_signal_separation) techniques ([Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis), [Independent component analysis](https://en.wikipedia.org/wiki/Independent_component_analysis), [Non-negative matrix factorization](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization), [Singular value decomposition](https://en.wikipedia.org/wiki/Singular_value_decomposition))
+[Expectation–maximization algorithm](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) (EM),  [Method of moments](https://en.wikipedia.org/wiki/Method_of_moments_(statistics)), and  [Blind signal separation](https://en.wikipedia.org/wiki/Blind_signal_separation) techniques ([Principal component analysis](https://en.wikipedia.org/wiki/Principal_component_analysis), [Independent component analysis](https://en.wikipedia.org/wiki/Independent_component_analysis), [Non-negative matrix factorization](https://en.wikipedia.org/wiki/Non-negative_matrix_factorization), [Singular value decomposition](https://en.wikipedia.org/wiki/Singular_value_decomposition)) ([Visual example of PCA](https://setosa.io/ev/principal-component-analysis/))
 
 ### Weak Supervised Learning
    
@@ -344,6 +345,12 @@ Examples of reinforcement learning algorithms:
 * [SARSA](https://en.wikipedia.org/wiki/State%E2%80%93action%E2%80%93reward%E2%80%93state%E2%80%93action)
 * [Deep Q-learning](https://en.wikipedia.org/wiki/Q-learning#Deep_Q-learning)
 * [Deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning)
+
+***
+
+### General references
+
+* [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5) ([Github](https://github.com/mdnoorit/letslearnai/blob/master/awesome_machine_learning_visualizations.md)). Mohamed Kedir Noordeen.
 
 ***
 
