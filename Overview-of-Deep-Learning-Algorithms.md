@@ -1,3 +1,10 @@
+## Data Science as a Discipline
+
+<p><img src="https://datascience.usc.edu/wp-content/uploads/2021/09/DS-AI-CS-Graphic-UPDATED-Aug2021.jpg" width=900>
+
+(Image credit: CC [Viterbi School of Engineering, University of Souther California](https://datascience.usc.edu/about/))
+
+
 ## What is Deep Learning?
 
 <p><img src="https://miro.medium.com/max/1400/1*Jw65b47kTwPdC-9qhe5qfQ.jpeg" width=480> 
@@ -741,7 +748,7 @@ Neural Networks are used in every field: data science, cybersecurity, aviation, 
 
 Created: 11/25/2022 
 
-Updated: 11/29/2022
+Updated: 05/25/2022
 
 Carlos Lizárraga
 
