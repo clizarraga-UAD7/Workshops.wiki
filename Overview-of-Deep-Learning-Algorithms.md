@@ -681,6 +681,8 @@ More fast.ai resources:
 * [Practical Deep Learning](https://course.fast.ai/)
 * [fast.ai software documentation](https://docs.fast.ai/)
 * [fast.ai Blog](https://www.fast.ai/)
+* [fast.ai forum](https://forums.fast.ai/)
+* [fast.ai GitHub repository](https://github.com/fastai/fastai)
 
 
 ### Apache MXNet
