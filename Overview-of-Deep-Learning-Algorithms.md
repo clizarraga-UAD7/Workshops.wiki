@@ -621,6 +621,7 @@ but currently, you will find that many applications use one of the following:
 * [Tensorflow](https://www.tensorflow.org). TensorFlow is a free and open-source software library for machine learning and artificial intelligence. It can be used across a range of tasks but has a particular focus on training and inference of deep neural networks. TensorFlow was developed by the Google Brain team for internal Google use in research and production.
 * [Keras](https://keras.io). Keras is an open-source software library that provides a Python interface for artificial neural networks. Keras acts as an interface for the TensorFlow library.
 * [Pytorch](https://pytorch.org). PyTorch is a machine learning framework based on the Torch library, used for applications such as computer vision and natural language processing, originally developed by Meta AI and now part of the Linux Foundation umbrella. It is free and open-source software released under the modified BSD license. 
+* [fast.ai](https://www.fast.ai/). fast.ai is a non-profit research group focused on deep learning and artificial intelligence. It was founded in 2016 by Jeremy Howard and Rachel Thomas with the goal of democratizing deep learning.
 * [Apache MXNet](https://mxnet.apache.org/versions/1.9.1/). Apache MXNet is an open-source deep learning software framework, used to train and deploy deep neural networks. It is scalable, allowing for fast model training and supports a flexible programming model and multiple programming languages. The MXNet library is portable and can scale to multiple GPUs as well as multiple machines. It was co-developed by Carlos Guestrin at University of Washington.
 * [Caffe](http://caffe.berkeleyvision.org). Caffe is a deep learning framework, originally developed at the University of California, Berkeley. It is open source, under a BSD license. It is written in C++, with a Python interface.
 * [Google JAX](https://jax.readthedocs.io/en/latest/). Google JAX is a machine learning framework for transforming numerical functions. It is described as bringing together a modified version of autograd and TensorFlow's XLA. It is designed to follow the structure and workflow of NumPy as closely as possible and works with various existing frameworks such as TensorFlow and PyTorch. 
@@ -656,6 +657,32 @@ More Pytorch resources:
 * [Resources](https://pytorch.org/resources/)
 * [Pytorch Github Repo](https://github.com/pytorch/pytorch)
 
+
+### Fast.ai
+
+[fast.ai](https://docs.fast.ai) is a deep learning library for Python that is designed to be easy to use and powerful. It is built on top of PyTorch, and provides a high-level API that makes it easy to train and deploy deep learning models. fast.ai is used by a wide range of people, from researchers to data scientists to engineers. It is a popular choice for both beginners and experienced users.
+
+Here are some of the things that fast.ai can be used for:
+
+* Image classification
+* Natural language processing
+* Speech recognition
+* Object detection
+* Machine translation
+* Recommender systems
+* Medical image analysis
+* Financial forecasting
+* And much more!
+
+fast.ai is a powerful tool that can be used to solve a wide range of problems. It is easy to learn and use, and it is constantly being updated with new features and improvements. If you are interested in deep learning, fast.ai is a great place to start.
+
+More fast.ai resources:
+
+* [Practical Deep Learning](https://course.fast.ai/)
+* [fast.ai software documentation](https://docs.fast.ai/)
+* [fast.ai Blog](https://www.fast.ai/)
+
+
 ### Apache MXNet
 
 MXNet is another high-level library like [Keras](https://keras.io). It supports distributed computing. MXNet allows users to train networks over multiple GPU/CPU machines. 
@@ -667,6 +694,7 @@ More Apache MXNet resources:
 * [Getting started](https://mxnet.apache.org/versions/1.9.1/get_started?)
 * [Documentation and Tutorials](https://mxnet.apache.org/versions/1.9.1/api)
 * [Apache MXNet Github Repo](https://github.com/apache/mxnet) 
+
 
 ***
 
