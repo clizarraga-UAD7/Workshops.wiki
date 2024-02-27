@@ -184,16 +184,14 @@ Automated EDA packages can perform EDA in a few lines of Python code.
 
 Here is a small list of them:
 
-* [DTale](https://github.com/man-group/dtale). 
 * [Pandas Profiling](https://pandas-profiling.ydata.ai/docs/master/)
 * [sweetviz](https://github.com/fbdesignpro/sweetviz)
 * [autoviz](https://github.com/AutoViML/AutoViz)
 * [dataprep](https://github.com/sfu-db/dataprep)
-* [klib](https://github.com/akanz1/klib)
-* [dabl](https://amueller.github.io/dabl/dev/)
-* [speedML](https://github.com/Speedml/speedml)
-* [eda-viz](https://github.com/ajaymaity/eda-viz)
-* [datatile](https://github.com/polyaxon/datatile)
+* [Lux API](https://github.com/lux-org/lux)
+* [dataprep](https://github.com/sfu-db/dataprep)
+
+[**See Low-code EDA Tools**](https://github.com/ua-datalab/Workshops/wiki/Low%E2%80%90code-Exploratory-Data-Analysis-Tools)
 
 ***
 
