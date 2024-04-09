@@ -464,12 +464,16 @@ In machine learning, a [deep belief network](https://en.wikipedia.org/wiki/Deep_
 </p>
 </details>
 
-<details><summary>Convolutional neural networks (CNN)</summary>
+<details><summary>Convolutional neural networks (CNN)</summary> (*)
 <p>
 
 ### Convolutional neural networks (CNN or deep convolutional neural networks, DCNN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/cnn.png"  height=200>
+
+<p><img src="https://ci3.googleusercontent.com/meips/ADKq_NaJlSRyfuv2B2_uHilrtXIsn-1b69Q7L9EPnRwNYfKoKKg41eAJz0anTTBEm3cAbq7GvUArrRU_dq66eYhSm--Y88EKjNvLdi2sj-XZ68ypePzUqwv3AOSPkMiCqu_7kYeIPPcbBrCWzQ=s0-d-e1-ft#https://learn.educative.io/hs-fs/hubfs/CNN.gif?width=1120&upscale=true&name=CNN.gif" height=200>
+
+(CNN Classification example. Image credit: Fahim at Educative <fahim.u@educative.io> )
 
 In deep learning, a [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) is a class of artificial neural networks, most commonly applied to analyze visual imagery. CNN's are also known as Shift Invariant or Space Invariant Artificial Neural Networks, based on the shared-weight architecture of the convolution kernels or filters that slide along input features and provide translation-equivariant responses known as feature maps.
 
