@@ -19,6 +19,12 @@ From Wikipedia:
 
 > Deep-learning architectures such as [deep neural networks](https://en.wikipedia.org/wiki/Deep_learning#Deep_neural_networks), [deep belief networks](https://en.wikipedia.org/wiki/Deep_belief_network), [deep reinforcement learning](https://en.wikipedia.org/wiki/Deep_reinforcement_learning), [recurrent neural networks](https://en.wikipedia.org/wiki/Recurrent_neural_networks), [convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_networks) and [Transformers](https://en.wikipedia.org/wiki/Transformer_(machine_learning_model)) have been applied to fields including [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition), [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing), [machine translation](https://en.wikipedia.org/wiki/Machine_translation), [bioinformatics](https://en.wikipedia.org/wiki/Bioinformatics), [drug design](https://en.wikipedia.org/wiki/Drug_design), [medical image analysis](https://en.wikipedia.org/wiki/Medical_image_analysis), [climate science](https://en.wikipedia.org/wiki/Climatology), and [board game](https://en.wikipedia.org/wiki/Board_game) programs, where they have produced results comparable to and in some cases surpassing human expert performance.
 
+A [biological neuron](https://en.wikipedia.org/wiki/Neuron) is the basic unit of the nervous system, transmitting information via electrical and chemical signals. It receives and processes signals through its [dendrites](https://en.wikipedia.org/wiki/Dendrite) and cell body, then sends outputs through its [axon](https://en.wikipedia.org/wiki/Axon). This process facilitates critical interactions for thought, sensation, movement, and body function regulation.
+
+An [artificial neuron](https://en.wikipedia.org/wiki/Artificial_neuron) is a mathematical model that behaves like a biological neuron. It takes one or more inputs, each weighted by importance, sums them, and processes the sum through a nonlinear [activation function](https://en.wikipedia.org/wiki/Activation_function). The output can then feed into other neurons. The weight adjustments based on network performance are the basis of learning in artificial neural networks.
+
+When comparing biological neurons to artificial ones, the soma (cell body) is similar to the node, dendrites (signal receivers) correspond to the inputs, synapses (connections between neurons) are equivalent to weights or interconnections, and the axon (signal transmitter) parallels the output.
+
 <p><img src="https://greydanus.github.io/assets/what-is/bio_vs_dl.png" width=640>
 
 [Image credit: Sam Greydanus.](https://greydanus.github.io/2016/08/05/what-is/)
@@ -28,6 +34,15 @@ From Wikipedia:
 <p><img src="https://miro.medium.com/max/1400/1*WwcRvBluU8YXligP8Rhzvg.png" width=640>
 
 [Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
+
+The evolution of neural networks, a captivating journey through AI progression, introduced sophisticated models for complex problems. Here are the key milestones and their contributions:
+
+- The [perceptron model](https://en.wikipedia.org/wiki/Perceptron)
+- The multilayer perceptron (MLP)
+- [Convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) (CNNs)
+- Sequential models
+- [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture))
+- [Large language models](https://en.wikipedia.org/wiki/Large_language_model) (LLMs)
 
 The process of training a model in Deep Learning is directly inputting the data into the model. The model will learn and perform the classification. 
 
