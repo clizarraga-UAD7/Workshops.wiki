@@ -308,7 +308,8 @@ In the field of mathematical modeling, a [radial basis function network](https:/
 <details><summary>Recurrent neural networks (RNN)</summary>
 <p>
 
-### Recurrent neural networks (RNN)
+### Sequential Models
+#### Recurrent neural networks (RNN)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/rnn.png" height=200>
 
@@ -321,7 +322,7 @@ A [recurrent neural network](https://en.wikipedia.org/wiki/Recurrent_neural_netw
 <details><summary>Long / short-term memory (LSTM)</summary>
 <p>
 
-### Long / short-term memory (LSTM)
+#### Long / short-term memory (LSTM)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/lstm.png" height=200>
 
@@ -334,7 +335,7 @@ A [recurrent neural network](https://en.wikipedia.org/wiki/Recurrent_neural_netw
 <details><summary>Gated recurrent units (GRU)</summary>
 <p>
 
-### Gated recurrent units (GRU)
+#### Gated recurrent units (GRU)
 
 <p><img src="https://www.asimovinstitute.org/wp-content/uploads/2016/09/gru.png"  height=200>
 
@@ -624,6 +625,27 @@ In artificial neural networks, [attention](https://en.wikipedia.org/wiki/Attenti
 </p>
 </details>
 
+<details><summary>Transformers</summary>
+<p>
+### Transformers
+
+<p><img src="https://ci3.googleusercontent.com/meips/ADKq_NZ9MnACJ4jFJ5DoiElMbyzJyFaOje3aXtwtfJCSJSwEPsxrPHg_bZarxvvDJHgTMnLGh2Liff45x-2_jVQVnLENgPIVEAs4z5B3osgji5s21y1r1dOjQOWAYFrTp89SoQbfG7Gi-arSZdDDIp51t_9MCaPwvLoxnU4=s0-d-e1-ft#https://learn.educative.io/hs-fs/hubfs/Transformer.gif?width=1120&upscale=true&name=Transformer.gif" height=200>
+
+Transformers, with their attention mechanism, revolutionized sequential data handling and greatly improved language processing tasks like translation, text generation, and complex question answering. Their flexibility and efficiency have made them a leader in AI research and applications.
+
+</p>
+</details>
+
+<details><summary>Large Language Models (LLM)</summary>
+<p>
+### Large Language Models (LLM)
+
+<p><img src="https://camo.githubusercontent.com/99b95b32dcf8f08817f9a651e05295c256e7841551c49481871e27d3d35bd69d/68747470733a2f2f6d616368696e656c6561726e696e676d6173746572792e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032312f30382f617474656e74696f6e5f72657365617263685f312d37363878313038322e706e67" height=200>
+
+LLMs such as GPT, BERT, and T5 stand at the forefront of neural network research, revolutionizing natural language processing and extending their use across diverse fields. Trained on extensive textual data, they generate relevant text, answer questions, summarize, translate, and create human-like content. They aid legal research, healthcare inquiries, and personalized education. Their scalability and adaptability set new AI benchmarks in understanding and generating human language, offering previously unreachable big data insights. As LLMs evolve, focus grows on ethical considerations and bias mitigation to ensure AI's positive, equitable societal impact.
+
+</p>
+</details>
 
 <p><img src="https://www.mdpi.com/diagnostics/diagnostics-11-01523/article_deploy/html/images/diagnostics-11-01523-g003-550.jpg" width=480>
 
