@@ -357,7 +357,7 @@ Examples of reinforcement learning algorithms:
 ### Using the Scikit-Learn to build ML models.
 
 
-<p><img src="https://camo.githubusercontent.com/e6b52020035786abc6a3a7f9811df7f46d1eb85ce153513c4e6d4df110d6f398/68747470733a2f2f7363696b69742d6c6561726e2e6f72672f312e342f5f7374617469632f6d6c5f6d61702e706e67">
+<p><img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/Scikit-learn-lib.png?raw=true">
 
 [Image credit: Scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 
