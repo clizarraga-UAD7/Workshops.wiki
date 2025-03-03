@@ -14,7 +14,7 @@
 
 In other words, Docker is a platform used to containerize your software. With it, you can build your application,  packaging it with all dependencies required for your application into a container. These containers can then be easily shipped to run on other machines
 
-<p><img src="https://docs.docker.com/engine/images/architecture.svg" title="Docker Architecture" width=640></p>
+<p><img src="https://docs.docker.com/get-started/images/docker-architecture.webp" title="Docker Architecture" width=640></p>
 
 [Representation of Docker Architecture](https://docs.docker.com/get-started/overview/)
 
