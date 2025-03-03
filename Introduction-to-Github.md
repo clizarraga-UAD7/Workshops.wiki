@@ -1,6 +1,6 @@
 ## Introduction to Github Repositories
 
-<img src="https://github.githubassets.com/images/modules/logos_page/Octocat.png" alt="Github Octocat" width='512'>
+<img src="https://info.orcid.org/wp-content/uploads/2019/11/github-logo.jpg" alt="Github Octocat" width='512'>
 
 (Octocat. Image Credit: [Github.com](https://github.com/logos))
 
